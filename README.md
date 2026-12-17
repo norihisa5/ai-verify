@@ -2,7 +2,7 @@
 
 Deterministic checks for quotes, numeric fields, and dates against source text you provide.
 
-**[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** · **[Beta feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語の使い方](docs/getting-started-ja.md) · [日本語](#日本語)
+**[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** · **[For AI agents](docs/agents.md)** · **[Beta feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語の使い方](docs/getting-started-ja.md) · [日本語](#日本語)
 
 The public demo runs in your browser. It does not send the source text you enter to the AI VERIFY server. Use public material or fictional examples for this beta.
 
@@ -57,6 +57,8 @@ The browser demo uses `execution_mode: "browser_local"`. Hosted results use `"ho
 
 ## MCP and API beta
 
+Browser agents can start with the [agent guide](docs/agents.md), [llms.txt](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/llms.txt), and [input schemas](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/schemas/browser-tool-input.schema.json). Compatible browsers may discover the experimental `ai_verify_check_text` WebMCP tool while the demo page is open. It uses the same local engine and displays the result in the page. Incompatible browsers can use the form. This is separate from a hosted MCP server; browser-agent compatibility must be checked before integration.
+
 Read [MCP beta access](docs/MCP_BETA.md). There is no general API-key signup, public hosted endpoint access, or production SLA. Do not paste a private credential into a GitHub Issue.
 
 We are looking for the first **five developers or researchers** who already check AI output against public material. Try one real task, measure the whole workflow, and tell us whether you would use it on a different day. Use this repository's [beta feedback and bug report forms](https://github.com/norihisa5/ai-verify/issues) for information you can discuss publicly. You can also [contact @kinshicho555](https://x.com/kinshicho555?s=11) with your use case.
@@ -74,6 +76,8 @@ AI VERIFYは、AIが出力した引用・数値・日付を、提供された原
 PASSは原文との一致を表し、情報の真偽・意味・出典の真正性を保証しません。UNKNOWNは確認済みとして扱えません。数値には単位・通貨を含め、対象の直前・直後の文字列を指定します。URL・PDFからの原文取得や任意の単位換算は未対応です。
 
 このリポジトリは導入文書と架空JSONの公開用です。MCP/APIの業務利用は招待制で、環境ごとに接続を確認します。汎用APIキー・自動課金・SDKはまだ提供していません。
+
+**[AIエージェント向けの入口](docs/agents.md)**も用意しています。機械可読の案内・入力スキーマ・架空3例を公開し、対応ブラウザ向けにはWebMCPによるローカル照合を実験実装しています。ページを開いている間だけ利用でき、非対応環境では通常の画面から試せます。サーバー型MCP/APIの一般開放ではありません。
 
 公開資料の確認業務で試せる開発者・リサーチ担当者を、最初の5名募集しています。まず1件を10分ほど試し、入力準備・再確認を含む所要時間と、別の日にも使いたい作業を教えてください。[GitHubのβ参加・不具合報告フォーム](https://github.com/norihisa5/ai-verify/issues)で、公開できる用途や感想を受け付けています。[X @kinshicho555](https://x.com/kinshicho555?s=11)の募集投稿への返信、または利用可能なDMでも相談できます。原文や機密情報の送付は不要です。
 
