@@ -50,3 +50,10 @@ No source fetching, semantic support, truth, source authenticity, automatic bill
 Use the [reusable caller request and UNKNOWN next steps](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#workflow) after connecting. Reuse the available source/draft and ask only for missing inputs. Report the actual returned verification ID, candidate and checked counts, unchecked scope and draft hash when returned; do not fabricate an execution. Keep UNKNOWN unverified. Never edit the source to obtain PASS. Check an accepted revision as new input and distinguish its result from the original. This is caller guidance, not a new engine capability or proof of a target-client installation.
 
 接続後はリンク先の日英依頼文を使えます。会話内の公開原文と回答案を再利用し、不足分だけ確認します。実行できなければ未実行と伝え、修正後は別入力で再照合します。原文や秘密を公開Issueへ貼らず、現在の方法と準備・確認・再確認を含む負担を比べてください。
+
+
+## Check records / 照合記録
+
+Both public MCP tools now include `receipt` (`ai-verify-receipt/1`) containing the request fingerprint, raw supplied-source SHA-256, tool and engine version, outcome, and PASS/FAIL/UNKNOWN counts. A repeated identical input has the same fingerprint; a revised draft has a distinct fingerprint. `no_checks` means nothing was checked, and `mismatch` may coexist with unknown checks. The record is unsigned and does not prove source authenticity or truth. No stored receipt lookup or new source retrieval is available. See the [check-record guidance](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#workflow).
+
+公開MCPの2ツールで、検査0件・不一致・未確認の件数と入力ハッシュを確認できます。修正案は別入力で照合してください。署名付き証明や真偽判定ではなく、記録保存・取得機能も追加していません。
