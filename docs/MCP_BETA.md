@@ -43,3 +43,10 @@ No source fetching, semantic support, truth, source authenticity, automatic bill
 [Open a public feedback Issue](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml). Share the AI/client, whether setup and a tool call succeeded, the kind of public-material task, preparation/rechecking time and whether you return on another day. No source documents, account email or credentials are needed. A feedback Issue does not grant access or certify a client integration.
 
 公開MCPβは招待やAPIキーの申請なしで接続を試せます。公開資料・架空例のみが対象です。各AIの実際の追加・呼出は、配布済みの設定例とは別に確認してください。秘密は送らず、未接続・UNKNOWNを確認済みにしないでください。
+
+
+## Check, revise and recheck in the same conversation / 同じ会話で修正・再照合
+
+Use the [reusable caller request and UNKNOWN next steps](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#workflow) after connecting. Reuse the available source/draft and ask only for missing inputs. Report the actual returned verification ID, candidate and checked counts, unchecked scope and draft hash when returned; do not fabricate an execution. Keep UNKNOWN unverified. Never edit the source to obtain PASS. Check an accepted revision as new input and distinguish its result from the original. This is caller guidance, not a new engine capability or proof of a target-client installation.
+
+接続後はリンク先の日英依頼文を使えます。会話内の公開原文と回答案を再利用し、不足分だけ確認します。実行できなければ未実行と伝え、修正後は別入力で再照合します。原文や秘密を公開Issueへ貼らず、現在の方法と準備・確認・再確認を含む負担を比べてください。
