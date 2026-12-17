@@ -1,0 +1,37 @@
+name: Bug report / 不具合報告
+description: Report a reproducible check using fictional or public material.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: This Issue is public. Do not post credentials, account email, personal data, or confidential text. Use a short fictional reproduction.
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment / 利用環境
+      options:
+        - Public browser demo
+        - Invited hosted Web
+        - Invited MCP
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Engine version / バージョン
+      placeholder: 0.4.2-beta
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Fictional input and steps / 架空の再現例
+      description: Include the source text and check values needed to reproduce. Do not include a full receipt or normalized source hash from private material.
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected and actual result / 期待結果と実際の結果
+    validations:
+      required: true
