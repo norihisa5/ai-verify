@@ -66,3 +66,12 @@ Both public MCP tools may include `quote_repair` on a failed quotation. A bounde
 公開MCPの引用FAILに限り、原文中の実在する候補と位置を返す補助です。曖昧な場合は候補を出しません。類似度は事実の確信度ではなく、最も近い全ての部分文字列を探索するものでもありません。原文は変更せず、修正案を再照合してください。ブラウザ内照合や数値・日付の判定は従来どおりです。
 
 [Repair guide / 修正手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#repair) · [Release history / 更新履歴](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#updates)
+
+
+## First task guide (Web release 21) / 最初の1工程
+
+[English quote-checking workflow](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-ai-quotes.html) · [日本語の実用ガイド](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/ai-quote-check-ja.html) · [Fictional tool arguments](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/first-check.json). The guides include a source passage and draft so the first check does not require source retrieval. Inspect the mismatch, revise the draft and recheck the revised input. Compare setup, source preparation, correction and rechecking with your current Find/grep or AI workflow.
+
+The [connection page](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html) provides copy buttons for the endpoint, Claude Code command and reusable workflow request. Run setup only with your normal client approvals and preserve existing settings. These are instructions, not verified installations in each target AI. Public or fictional text only; remote processing and the existing beta limits still apply.
+
+原文・回答案を含む架空例から、不一致の確認・修正・再照合を試せます。接続URL・Claude Code用コマンド・日英の依頼文をコピーできます。対象AIでの実機導入、実務時短、利用者数や競合優位は未確認です。
