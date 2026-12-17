@@ -57,3 +57,12 @@ Use the [reusable caller request and UNKNOWN next steps](https://ai-verify-web-b
 Both public MCP tools now include `receipt` (`ai-verify-receipt/1`) containing the request fingerprint, raw supplied-source SHA-256, tool and engine version, outcome, and PASS/FAIL/UNKNOWN counts. A repeated identical input has the same fingerprint; a revised draft has a distinct fingerprint. `no_checks` means nothing was checked, and `mismatch` may coexist with unknown checks. The record is unsigned and does not prove source authenticity or truth. No stored receipt lookup or new source retrieval is available. See the [check-record guidance](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#workflow).
 
 公開MCPの2ツールで、検査0件・不一致・未確認の件数と入力ハッシュを確認できます。修正案は別入力で照合してください。署名付き証明や真偽判定ではなく、記録保存・取得機能も追加していません。
+
+
+## Quote repair advisory (Web release 20) / 引用の修正候補
+
+Both public MCP tools may include `quote_repair` on a failed quotation. A bounded lexical search over source sentences, lines and adjacent pairs returns an actual contiguous source snippet and zero-based, end-exclusive Unicode code-point offsets when a sufficiently distinct candidate is found. Queries and candidates are bounded to 8–1,000 code points. Weak, insufficient or ambiguous matches do not return a proposed snippet. The overlap score is not confidence in factual correctness. This search is not exhaustive. A FAIL remains FAIL; the caller may propose a correction separately and recheck it, without changing the original source. The existing engine, browser-local results and numeric/date checks are unchanged.
+
+公開MCPの引用FAILに限り、原文中の実在する候補と位置を返す補助です。曖昧な場合は候補を出しません。類似度は事実の確信度ではなく、最も近い全ての部分文字列を探索するものでもありません。原文は変更せず、修正案を再照合してください。ブラウザ内照合や数値・日付の判定は従来どおりです。
+
+[Repair guide / 修正手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#repair) · [Release history / 更新履歴](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#updates)
