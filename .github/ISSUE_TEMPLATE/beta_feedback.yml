@@ -18,6 +18,7 @@ body:
       label: Intended environment / 希望環境
       options:
         - Browser demo
+        - Browser agent / experimental WebMCP
         - ChatGPT MCP beta
         - Another client or server (setup unverified)
     validations:
@@ -27,5 +28,17 @@ body:
     attributes:
       label: What you tried and learned / 試した内容・手間
       description: Mention preparation and rechecking time, and any task you would use it for on another day. No source text is required.
+    validations:
+      required: false
+  - type: dropdown
+    id: browser_tool_result
+    attributes:
+      label: Browser agent result / エージェントからの利用結果
+      description: Optional. Describe the browser/agent in the comments; never include credentials.
+      options:
+        - Not tried / 未実施
+        - Tool discovered and called / 呼び出せた
+        - Tool not available / 検出されない
+        - Request rejected or failed / 入力エラー・実行失敗
     validations:
       required: false
