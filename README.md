@@ -2,7 +2,7 @@
 
 Deterministic checks for quotes, numeric fields, and dates against source text you provide.
 
-**[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** · **[Beta feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語](#日本語)
+**[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** · **[Beta feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語の使い方](docs/getting-started-ja.md) · [日本語](#日本語)
 
 The public demo runs in your browser. It does not send the source text you enter to the AI VERIFY server. Use public material or fictional examples for this beta.
 
@@ -77,4 +77,4 @@ PASSは原文との一致を表し、情報の真偽・意味・出典の真正�
 
 公開資料の確認業務で試せる開発者・リサーチ担当者を、最初の5名募集しています。まず1件を10分ほど試し、入力準備・再確認を含む所要時間と、別の日にも使いたい作業を教えてください。[GitHubのβ参加・不具合報告フォーム](https://github.com/norihisa5/ai-verify/issues)で、公開できる用途や感想を受け付けています。[X @kinshicho555](https://x.com/kinshicho555?s=11)の募集投稿への返信、または利用可能なDMでも相談できます。原文や機密情報の送付は不要です。
 
-AI INFRA LAB · Project 001 · Engine 0.4.2-beta
+AI INFRA LAB · Project 001 · Engine 0.4.3-beta
