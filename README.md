@@ -94,3 +94,14 @@ PASSは原文との一致を表し、情報の真偽・意味・出典の真正�
 AIで記事・提案書・比較表・学習メモを作り、公開情報を見直している方を募集しています。個人・法人、職種は問いません。まず5名のいつもの作業で、入力準備・再確認まで含めて手間が減るか、別の日にも使いたいか、使いにくい点を確かめたいと考えています。[GitHubのβ参加・不具合報告フォーム](https://github.com/norihisa5/ai-verify/issues)で、公開できる用途や感想を受け付けています。[X @kinshicho555](https://x.com/kinshicho555?s=11)の募集投稿への返信、または利用可能なDMでも相談できます。原文や機密情報の送付は不要です。
 
 AI INFRA LAB · Project 001 · Engine 0.4.3-beta
+
+
+## Using connected ChatGPT / ChatGPT内からの利用
+
+Once your invitation and connection have been confirmed, you can ask:
+
+> Use AI VERIFY to compare the quotations and supported numeric/date fields in this draft with the original public source passages. Show what matches, what differs, and what remains unchecked.
+
+The AI caller still has to obtain the source text and prepare the checks. You do not need to open the demo page to run a connected hosted tool. This is not automatic inspection of all conversations or every answer. Use public or fictional text only; the hosted tool processes supplied text on a server, unlike the browser-local demo.
+
+接続済みのChatGPTでは、サイトを開かずに「この回答の引用・対応する数値と日付を、公開の原文とAI VERIFYで照合して。未確認も示して」と依頼できます。原文の取得と確認項目の準備は呼出側のAIが行い、原文が得られなければ確認できません。外部は招待と環境ごとの接続確認が必要です。公開資料・架空例のみを使い、サーバーで処理する接続版とブラウザ内で処理するWeb版を区別してください。
