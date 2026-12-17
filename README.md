@@ -2,7 +2,9 @@
 
 Deterministic checks for quotes, numeric fields, and dates against source text you provide.
 
-**[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** · **[For AI agents](docs/agents.md)** · **[Beta feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語の使い方](docs/getting-started-ja.md) · [日本語](#日本語)
+Check selected details before using AI-written articles, proposals, comparison tables or study notes. For example, compare a fictional price page saying 3,000円 with an AI-written amount of 30,000円. These are use cases to test, not proven customer outcomes.
+
+**[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** · **[For AI agents](docs/agents.md)** · **[Try from ChatGPT — invitation beta](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/#plugin)** · **[Beta feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語の使い方](docs/getting-started-ja.md) · [日本語](#日本語)
 
 The public demo runs in your browser. It does not send the source text you enter to the AI VERIFY server. Use public material or fictional examples for this beta.
 
@@ -22,7 +24,7 @@ PASS does not establish that the information is true, that a source is authentic
 
 1. Open the [browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site). No sign-in or card is required.
 2. Try the matching, mismatching, and unknown examples.
-3. Paste a short excerpt from a public document you use in your work.
+3. Choose the option to start with your own text, then paste a short excerpt from a public article, price page or announcement you use. A URL alone is not fetched.
 4. Add a quote, number including its unit/currency, or a complete date. Numbers and dates require the literal text immediately before and after the target.
 5. Compare the result with the original. Include input preparation and rechecking when judging whether it saves time.
 
@@ -61,7 +63,7 @@ Browser agents can start with the [agent guide](docs/agents.md), [llms.txt](http
 
 Read [MCP beta access](docs/MCP_BETA.md). There is no general API-key signup, public hosted endpoint access, or production SLA. Do not paste a private credential into a GitHub Issue.
 
-We are looking for the first **five developers or researchers** who already check AI output against public material. Try one real task, measure the whole workflow, and tell us whether you would use it on a different day. Use this repository's [beta feedback and bug report forms](https://github.com/norihisa5/ai-verify/issues) for information you can discuss publicly. You can also [contact @kinshicho555](https://x.com/kinshicho555?s=11) with your use case.
+We are looking for the first **five people**, working individually or in a team, who already check AI-written articles, proposals, comparison tables or notes against public material. Try one real task, measure the whole workflow, and tell us whether you would use it on a different day. Use this repository's [beta feedback and bug report forms](https://github.com/norihisa5/ai-verify/issues) for information you can discuss publicly. You can also [contact @kinshicho555](https://x.com/kinshicho555?s=11) with your use case.
 
 ## Privacy
 
@@ -69,16 +71,20 @@ The browser demo has no analytics tag, input upload, or app-side persistent stor
 
 ## 日本語
 
-AI VERIFYは、AIが出力した引用・数値・日付を、提供された原文と機械的に照合するツールです。
+**AIが書いた数字や引用を、使う前に確かめる。**
+
+例えば、料金ページには「月額3,000円」、AIの比較表には「30,000円」。AI VERIFYは、引用元の記事・ページの文章と、あなたが指定した数字・日付・引用が一致するかを確認するツールです。本文をコピーして貼り付け、確認したい項目を入力します。指定していない箇所や、内容の真偽は判定しません。
 
 **[無料Web体験版はこちら](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)**。ログイン不要でブラウザ内で処理し、入力原文をAI VERIFYサーバーへ送信しません。βでは公開資料・架空サンプルのみをお使いください。
 
 PASSは原文との一致を表し、情報の真偽・意味・出典の真正性を保証しません。UNKNOWNは確認済みとして扱えません。数値には単位・通貨を含め、対象の直前・直後の文字列を指定します。URL・PDFからの原文取得や任意の単位換算は未対応です。
 
+[ChatGPTからの試用相談・接続済みAIへの依頼文](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/#plugin)も公開しています。接続済みの本人環境で動作を確認していますが、外部は招待と環境ごとの確認が必要です。誰でも追加できる公開プラグインではなく、接続だけで全回答を自動検査するものではありません。
+
 このリポジトリは導入文書と架空JSONの公開用です。MCP/APIの業務利用は招待制で、環境ごとに接続を確認します。汎用APIキー・自動課金・SDKはまだ提供していません。
 
 **[AIエージェント向けの入口](docs/agents.md)**も用意しています。機械可読の案内・入力スキーマ・架空3例を公開し、対応ブラウザ向けにはWebMCPによるローカル照合を実験実装しています。ページを開いている間だけ利用でき、非対応環境では通常の画面から試せます。サーバー型MCP/APIの一般開放ではありません。
 
-公開資料の確認業務で試せる開発者・リサーチ担当者を、最初の5名募集しています。まず1件を10分ほど試し、入力準備・再確認を含む所要時間と、別の日にも使いたい作業を教えてください。[GitHubのβ参加・不具合報告フォーム](https://github.com/norihisa5/ai-verify/issues)で、公開できる用途や感想を受け付けています。[X @kinshicho555](https://x.com/kinshicho555?s=11)の募集投稿への返信、または利用可能なDMでも相談できます。原文や機密情報の送付は不要です。
+AIで記事・提案書・比較表・学習メモを作り、公開情報を見直している方を募集しています。個人・法人、職種は問いません。まず5名のいつもの作業で、入力準備・再確認まで含めて手間が減るか、別の日にも使いたいか、使いにくい点を確かめたいと考えています。[GitHubのβ参加・不具合報告フォーム](https://github.com/norihisa5/ai-verify/issues)で、公開できる用途や感想を受け付けています。[X @kinshicho555](https://x.com/kinshicho555?s=11)の募集投稿への返信、または利用可能なDMでも相談できます。原文や機密情報の送付は不要です。
 
 AI INFRA LAB · Project 001 · Engine 0.4.3-beta
