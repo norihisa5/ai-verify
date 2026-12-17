@@ -1,0 +1,31 @@
+name: Beta feedback / β参加・感想
+description: Tell us about a public-material workflow and what you tried.
+title: "[Beta] "
+body:
+  - type: markdown
+    attributes:
+      value: This Issue is public. Describe only a workflow you can discuss publicly. Do not include account email, private documents, or credentials. Hosted access is invitation-only and is not granted automatically.
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow / 確認している業務
+      description: What public material and AI output do you compare?
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Intended environment / 希望環境
+      options:
+        - Browser demo
+        - ChatGPT MCP beta
+        - Another client or server (setup unverified)
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you tried and learned / 試した内容・手間
+      description: Mention preparation and rechecking time, and any task you would use it for on another day. No source text is required.
+    validations:
+      required: false
