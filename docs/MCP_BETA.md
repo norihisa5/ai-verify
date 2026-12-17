@@ -1,33 +1,45 @@
-# Hosted MCP/API beta access
+# Public MCP beta / 公開MCPβ
 
-The public browser demo is available without an invitation:
-https://ai-verify-web-beta.pointypivot1024.chatgpt.site
+[Choose your AI and download its setup kit](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Public-directory approval is not complete.
 
-The hosted Web/MCP/API service is a separate invitation-only beta. The owner has used it from connected ChatGPT and the hosted Web UI. Access from a new external account or an independent server must be checked before any integration is promised.
+## Connection
 
-## Request a small pilot
+- Endpoint: `https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp`
+- Transport: Streamable HTTP
+- Authentication: none; no AI VERIFY API key or payment signup
+- Tools: `verify_draft_quotes`, `verify_source_text` (read-only)
+- Input: public or fictional source text only; no personal, confidential or credential data
 
-Open a beta feedback Issue at https://github.com/norihisa5/ai-verify/issues with information you can discuss publicly, or contact https://x.com/kinshicho555?s=11. Include:
+Configure this exact endpoint using your client's [setup steps](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads). Preserve existing settings and normal tool approvals. Your AI provider's own plan, permissions and organization policy still apply. A configuration file alone does not confirm a working connection.
 
-- Your workflow: what public source and AI output you compare.
-- Your intended environment: browser / ChatGPT MCP / another client or server.
-- What happened when you tried one public document in the browser demo.
-- The recurring task you would use it for on a different day.
+## One fictional check
 
-Do not include source text, account email, access tokens, or confidential material in a public Issue. If hosted access is suitable, we will agree on an appropriate way to confirm the actual account and connection before an invitation is granted.
+After tool discovery, call `verify_draft_quotes` with:
 
-## Connection details for invited users
+```json
+{
+  "public_or_synthetic": true,
+  "source_text": "The fictional plan costs 3000 yen.",
+  "draft": "The page says “The fictional plan costs 30000 yen.”"
+}
+```
 
-Hosted beta: https://ai-verify-lab-001.pointypivot1024.chatgpt.site
+Expected: `status: "fail"`, one quoted candidate and one checked quotation. It does not check the truth or meaning of the whole draft. If the client cannot call the tool, report that limitation rather than claiming a verification.
 
-MCP endpoint: `https://ai-verify-lab-001.pointypivot1024.chatgpt.site/mcp`
+For `verify_source_text`, pass one request from [examples/requests.json](../examples/requests.json): use its `request` value, including `public_or_synthetic: true`, as the tool arguments. This file is an example catalog, not a JSON-RPC message. On the wire an MCP call uses `method: "tools/call"` and `params: {"name": "verify_source_text", "arguments": ...}` after the client's normal initialization and discovery.
 
-Tool name: `verify_source_text`
+`verify_draft_quotes` prepares at most 12 explicitly double-quoted spans. No quoted spans, unbalanced delimiters or overflow return UNKNOWN with zero checks. Quoted titles/examples/code strings are also candidates. It does not choose which source a quotation belongs to.
 
-REST route: `POST /api/v1/verify/text` on the hosted beta.
+## Limits and processing
 
-The URL alone does not grant access. There is no generic API key available. We have not established a universal authentication recipe for arbitrary external servers; there is no supported unauthenticated curl quickstart. Do not use the browser demo URL as an MCP endpoint.
+One source per call; 60,000 source Unicode code points; 1–12 selected checks; draft up to 20,000 code points; HTTP body up to 260,000 bytes. Quote checks are limited to 1,000 code points, numeric/date values and each anchor to 120. Complete units/currency and unique before/after anchors are required for numeric/date fields. UNKNOWN is unverified.
 
-Requests use the shape shown in [examples/requests.json](../examples/requests.json). A single request is one object's `request` value, not the surrounding example catalog. REST JSON bodies are limited to 260,000 bytes. Result data includes status, per-check reasons/evidence, engine version, verification ID, timestamp, normalized text hash, and `execution_mode: "hosted"`.
+Remote tools process text on the server and return `execution_mode: "hosted"`. App code does not persist inputs; hosting-log retention is not established. The separate [browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/) processes inputs locally. See [privacy and result interpretation](PRIVACY.md).
 
-Hosted beta log retention, customer-level volume management, paid service terms, and external client setup must be resolved before a paid integration. No availability or verification-accuracy SLA is offered in this beta.
+No source fetching, semantic support, truth, source authenticity, automatic billing, SDK or production SLA is provided. The separate owner-only development instance and evidence-handoff alpha are outside this public setup; their access is unchanged.
+
+## Feedback / 利用した結果
+
+[Open a public feedback Issue](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml). Share the AI/client, whether setup and a tool call succeeded, the kind of public-material task, preparation/rechecking time and whether you return on another day. No source documents, account email or credentials are needed. A feedback Issue does not grant access or certify a client integration.
+
+公開MCPβは招待やAPIキーの申請なしで接続を試せます。公開資料・架空例のみが対象です。各AIの実際の追加・呼出は、配布済みの設定例とは別に確認してください。秘密は送らず、未接続・UNKNOWNを確認済みにしないでください。

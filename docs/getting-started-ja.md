@@ -6,6 +6,12 @@ AIで調査やレポート作成をするとき、引用した文章、金額、
 
 **[無料Web体験版](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** はログイン不要です。入力した原文はブラウザ内で処理し、AI VERIFYのサーバーへ送信しません。βでは公開資料・架空サンプルのみを使ってください。
 
+## 普段のAIから使う
+
+[使うAIを選ぶ・導入手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)でChatGPT・Claude・Claude Code・Copilot CLI・Gemini CLI向けの案内を確認できます。ChatGPT用は手動追加βパッケージ、他のAI用は設定・手順ZIPです。ZIP取込・各AIでの実機導入と呼出は未確認で、公開ディレクトリの審査・掲載も未完了です。
+
+公開MCPβは認証・APIキー・支払登録なしで接続を試せます。接続版はサーバーで処理するため、公開・架空資料のみを渡してください。原文と引用を含む回答案があれば、verify_draft_quotesで最大12の明示引用候補を準備できます。接続だけで全回答を自動検査する機能ではありません。
+
 ## まず、架空のレポートで試す
 
 次の原文をWeb体験版に貼り付けます。実在する会社の業績ではありません。
@@ -29,6 +35,7 @@ Sample Company
 
 ```json
 {
+  "public_or_synthetic": true,
   "text": "Sample Company\n売上高：500百万円。公表日：2026年12月17日。",
   "checks": [
     {"type": "quote", "expected": "Sample Company"},
@@ -68,4 +75,5 @@ PASSは、指定した引用または対象の値が、渡された原文と対�
 
 開発者・リサーチ担当者を最初の5名募集しています。[GitHubのβ参加・感想フォーム](https://github.com/norihisa5/ai-verify/issues/new/choose)へ、公開できる用途や感想をお知らせください。記入内容は公開されます。個人情報・機密資料・認証情報を書かないでください。
 
-Web体験版は無料です。AIエージェントから使うhosted MCP/APIは別の招待制βで、環境ごとに接続を確認します。汎用APIキーやSDKはまだ提供していません。[MCPの利用条件](MCP_BETA.md)と[データ処理の説明](PRIVACY.md)も参照できます。
+Web体験版と公開MCPβは無料です。公開MCPβも公開/架空資料だけが対象で、接続版はサーバーで処理します。別の開発用本体と工程検査alphaは本人限定です。SDK・自動課金は提供していません。[MCPの利用条件](MCP_BETA.md)と[データ処理の説明](PRIVACY.md)も参照できます。
+

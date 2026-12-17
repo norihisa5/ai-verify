@@ -6,7 +6,7 @@ Use AI VERIFY after collecting public source text and before delivering a report
 |---|---|---|
 | A human or browser agent tries one document | [Public verification page](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/) | Free, no login; works through the visible form. |
 | A compatible browser agent calls a structured tool | `ai_verify_check_text` on the open verification page | Experimental WebMCP; availability is shown on the page. Not verified with every client. |
-| An unattended server calls MCP/REST | [Hosted access](MCP_BETA.md) | Invitation-only, actual account/client setup checked individually. No generic API-key signup or SDK. |
+| An AI client or server calls the public MCP | [Public MCP setup](MCP_BETA.md) · [Choose your AI](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) | Two read-only tools, Streamable HTTP, no API key. Target-client installation/calls remain unverified; no SDK or automatic billing. |
 
 ## Discover the interface
 
@@ -48,12 +48,17 @@ PASS means literal/field agreement only, not truth, entailment or authenticity.
 }
 ```
 
-The synthetic example returns `status: "pass"` and `execution_mode: "browser_local"`, with per-check evidence shown in the same page. The browser tool requires the acknowledgement field; the engine/hosted payload uses only `text` and `checks`. Changing the number to `600百万円` returns `fail`. Passing only `500` with `after: "百万円。公表日："` returns `unknown`.
+The synthetic example returns `status: "pass"` and `execution_mode: "browser_local"`, with per-check evidence shown in the same page. The browser tool and public MCP `verify_source_text` require `public_or_synthetic: true`; the lower-level engine input schema describes only `text` and `checks`. Changing the number to `600百万円` returns `fail`. Passing only `500` with `after: "百万円。公表日："` returns `unknown`.
 
-No URL/PDF retrieval or arbitrary unit conversion. Limits: 60,000 source Unicode code points, 1–12 checks, quote 1,000, numeric/date values and each anchor 120. Inputs/results stay in the page; the page does not submit them to AI VERIFY servers. Your agent or extension provider may process tool inputs independently. See [privacy](PRIVACY.md).
+No URL/PDF retrieval or arbitrary unit conversion. Limits: 60,000 source Unicode code points, 1–12 checks, quote 1,000, numeric/date values and each anchor 120. For this browser tool, inputs/results stay in the page and the page does not submit them to AI VERIFY servers. Public MCP calls process supplied inputs on the server. Your agent or extension provider may process tool inputs independently. See [privacy](PRIVACY.md).
+
+## Public MCP draft-quote preparation
+
+Use [client-specific guides and ZIPs](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) for ChatGPT, Claude, Claude Code, GitHub Copilot CLI or Gemini CLI. `verify_draft_quotes` receives `source_text`, `draft` and `public_or_synthetic: true`, prepares up to 12 explicit double-quoted spans, and returns their draft positions and checked/unchecked scope. No quotes, malformed quotes or overflow return UNKNOWN/zero checks. This does not choose source attribution or check unquoted claims. See [the fictional example](MCP_BETA.md#one-fictional-check).
 
 ## Pilot acceptance
 
 Try one actual public-material workflow, measure preparation + checking + rechecking, then try it on a different day. Report the browser/agent, whether the tool was discovered, expected/actual status and whole-workflow effort. [Open the beta form](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml). This is public: no private source, account email or credentials.
 
-Browser tool checks are not proof that an external server integration has been authorized or tested. An actual hosted pilot needs an individual connection check first.
+Browser tool checks are not proof of a hosted call or a tested client integration. After adding the public endpoint, check tool discovery and an actual fictional call in that client before using a public-material workflow.
+
