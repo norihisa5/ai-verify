@@ -120,3 +120,8 @@ After adding the public connection in your client, ask:
 The caller must obtain the actual source text. `verify_draft_quotes` prepares up to 12 explicitly quoted spans from one source and a draft; it does not verify attribution, unquoted claims or meaning. `verify_source_text` checks selected quotes and complete anchored numeric/date fields. Both public tools require `public_or_synthetic: true`.
 
 接続済みのAIでは、サイトのフォームへ貼り直さず「この公開原文と回答案の引用を照合して。不一致と未確認の範囲も示して」と依頼します。原文取得・出典の選択・修正後の再確認は呼出側の作業です。原文が得られなければ未確認のままにします。入力はサーバーで処理するため、秘密や個人情報は送らないでください。
+
+
+## Latest public beta updates / 更新履歴
+
+[Latest public beta updates / 最新の更新内容](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#updates) — Web release 18 added unsigned check records to both remote tools: request fingerprint, source-text hash, counts and explicit zero-check outcomes. A check record is not proof of truth or source authenticity. No record lookup or storage is provided. 公開MCPの照合記録を追加しました。入力・原文のハッシュ、検査件数、未検査の区別を返します。署名付き証明ではありません。
