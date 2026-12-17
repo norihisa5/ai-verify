@@ -8,6 +8,8 @@
 
 The browser build uses a restrictive content security policy, including `connect-src 'none'`. Development checks observed no new document resource requests during input and verification. That observation is not a packet capture or a guarantee about browser extensions, the operating system, or hosting infrastructure.
 
+The experimental WebMCP browser tool calls the same local verification engine and updates the visible page. It requires acknowledgement that the source is public or synthetic. It adds no input-upload or persistence operation. The caller's AI agent, extension or browser provider may process tool inputs/results independently; review that provider's policy. Tools are available only in compatible environments while the verification page is open.
+
 ## What results cannot prove
 
 A quote can appear inside a denial, a different context, or an untrusted document. Literal presence alone does not support the surrounding claim. Confirm the right entity, period, unit, and meaning yourself.

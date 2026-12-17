@@ -1,0 +1,59 @@
+# AI VERIFY for AI agents / エージェント向け導入
+
+Use AI VERIFY after collecting public source text and before delivering a report. It checks literal quotations, full numeric fields and calendar dates. It does not decide truth, semantic support, or source authenticity.
+
+| Need | Entry point | Current access |
+|---|---|---|
+| A human or browser agent tries one document | [Public verification page](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/) | Free, no login; works through the visible form. |
+| A compatible browser agent calls a structured tool | `ai_verify_check_text` on the open verification page | Experimental WebMCP; availability is shown on the page. Not verified with every client. |
+| An unattended server calls MCP/REST | [Hosted access](MCP_BETA.md) | Invitation-only, actual account/client setup checked individually. No generic API-key signup or SDK. |
+
+## Discover the interface
+
+- [Bilingual agent guide](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html)
+- [llms.txt](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/llms.txt)
+- [Custom service description JSON](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/ai-verify.json)
+- [Browser tool input schema](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/schemas/browser-tool-input.schema.json)
+- [Engine input schema](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/schemas/verify-input.schema.json)
+- [Three synthetic browser-tool requests](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/verify-requests.json)
+
+These static files describe the service. They are not an MCP Registry entry, an A2A agent card or a promise that a crawler has indexed the site. The guide itself does not register a tool; open the main verification page.
+
+## Give this task to a browser agent
+
+```text
+Open https://ai-verify-web-beta.pointypivot1024.chatgpt.site/ .
+Check the quotations, complete numeric fields and dates from my public-source report.
+If available, call ai_verify_check_text with public_or_synthetic=true.
+Otherwise use the visible form, or report that browser access is unavailable.
+Use complete units/currency and unique before/after anchors for numbers and dates.
+Do not rewrite source material merely to get PASS.
+Recheck FAIL and UNKNOWN; do not label either as verified.
+PASS means literal/field agreement only, not truth, entailment or authenticity.
+```
+
+公開資料や架空サンプルに限り、原文と照合項目を渡します。`public_or_synthetic: true` は機密・個人情報・認証情報を含まない確認です。WebMCPの実装は実験的で、対応環境かどうかを実際に確認してから組み込んでください。
+
+## Browser tool example
+
+```json
+{
+  "text": "Sample Company\n売上高：500百万円。公表日：2026年12月17日。",
+  "checks": [
+    {"type": "quote", "expected": "Sample Company"},
+    {"type": "number", "expected": "500百万円", "before": "売上高：", "after": "。公表日："},
+    {"type": "date", "expected": "2026-12-17", "before": "公表日：", "after": "。"}
+  ],
+  "public_or_synthetic": true
+}
+```
+
+The synthetic example returns `status: "pass"` and `execution_mode: "browser_local"`, with per-check evidence shown in the same page. The browser tool requires the acknowledgement field; the engine/hosted payload uses only `text` and `checks`. Changing the number to `600百万円` returns `fail`. Passing only `500` with `after: "百万円。公表日："` returns `unknown`.
+
+No URL/PDF retrieval or arbitrary unit conversion. Limits: 60,000 source Unicode code points, 1–12 checks, quote 1,000, numeric/date values and each anchor 120. Inputs/results stay in the page; the page does not submit them to AI VERIFY servers. Your agent or extension provider may process tool inputs independently. See [privacy](PRIVACY.md).
+
+## Pilot acceptance
+
+Try one actual public-material workflow, measure preparation + checking + rechecking, then try it on a different day. Report the browser/agent, whether the tool was discovered, expected/actual status and whole-workflow effort. [Open the beta form](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml). This is public: no private source, account email or credentials.
+
+Browser tool checks are not proof that an external server integration has been authorized or tested. An actual hosted pilot needs an individual connection check first.
