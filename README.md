@@ -1,19 +1,28 @@
 # AI VERIFY
 
-> **Public MCP beta — December 17, 2026:** [ChatGPT ZIP and setup](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/plugin.html) · [Download ai-verify-0.1.0.zip](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/plugins/ai-verify-0.1.0.zip) · [Processing and privacy](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/plugin-privacy.html). The public endpoint is `https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp`, with no API key or payment signup. It exposes two read-only tools for public/fictional text: selected-field checks and quoted-span preparation. Remote inputs are processed on the server. Public-directory review/listing and ChatGPT ZIP-import verification are not complete. Earlier invitation-only references below describe the separate developer instance; its evidence-handoff alpha remains private.
->
-> **公開MCPβを追加しました。** 上のZIPはChatGPTでの手動追加用です。公開ディレクトリ掲載・このブラウザでのZIP追加確認は未完了です。APIキー・支払登録は不要。原文と回答案をAIから渡す方式で、公開資料・架空例のみをサーバーで処理します。Webのブラウザ内処理とは区別してください。従来の招待制という記述は別の開発用インスタンスの説明です。
-
-
 Deterministic checks for quotes, numeric fields, and dates against source text you provide.
 
 Does a quotation in an AI-written draft actually occur in the source passage? Paste a public article and check up to 12 selected quotations together. You can also check full numeric fields and dates. These are workflows to test, not proven customer outcomes. A paraphrase can fail the literal check even when its meaning is similar.
 
-**[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/)** · **[For AI agents](docs/agents.md)** · **[Try from ChatGPT — invitation beta](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#plugin)** · **[Beta feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語の使い方](docs/getting-started-ja.md) · [日本語](#日本語)
+**[Choose your AI and setup](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)** · **[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/)** · **[For AI agents](docs/agents.md)** · **[Feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語の使い方](docs/getting-started-ja.md) · [日本語](#日本語)
 
 The public demo runs in your browser. It does not send the source text you enter to the AI VERIFY server. Use public material or fictional examples for this beta.
 
-This repository contains documentation and fictional request examples. The verification engine, an installable package, and an SDK are not distributed in this repository. Hosted MCP/API access is invitation-only; external client onboarding is being validated individually. The owner's connected ChatGPT environment has been tested.
+This repository contains documentation and fictional request examples. Verification-engine source and an SDK are not distributed here. The public MCP beta exposes two read-only tools without an API key or payment signup. Remote inputs are processed on a server; use public or fictional material only. The separate development instance and evidence-handoff alpha remain owner-only.
+
+## Choose your AI
+
+| AI client | Available setup |
+|---|---|
+| ChatGPT | [Manual beta plugin ZIP and steps](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/plugin.html) |
+| Claude / Claude Desktop | [Remote-connector URL and setup ZIP](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) |
+| Claude Code | [Project settings entry and setup ZIP](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) |
+| GitHub Copilot CLI | [CLI settings entry and setup ZIP](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) |
+| Gemini CLI | [Streamable HTTP settings entry and setup ZIP](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) |
+
+The guides and downloads are published. ZIP import and calls in these target clients remain unverified; an available guide is not a tested integration. Follow the client-specific steps, preserve existing settings, and check actual tool output. This describes Gemini CLI, not the consumer Gemini chat app. Copilot CLI settings are separate from VS Code settings. Public-directory submission/approval is not complete.
+
+Public MCP endpoint: `https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp`. Tools: `verify_source_text` and `verify_draft_quotes`. See [connection details and examples](docs/MCP_BETA.md) and [processing/privacy](docs/PRIVACY.md).
 
 ## What a result means
 
@@ -33,10 +42,11 @@ PASS does not establish that the information is true, that a source is authentic
 4. Add a quote, number including its unit/currency, or a complete date. Numbers and dates require the literal text immediately before and after the target.
 5. Compare the result with the original. Include input preparation and rechecking when judging whether it saves time.
 
-For the fictional source `Revenue: 500万円。`, use:
+For the fictional source `Revenue: 500万円。`, use these public MCP `verify_source_text` arguments:
 
 ```json
 {
+  "public_or_synthetic": true,
   "text": "Revenue: 500万円。",
   "checks": [
     {
@@ -72,13 +82,13 @@ The browser demo uses `execution_mode: "browser_local"`. Hosted results use `"ho
 
 Browser agents can start with the [agent guide](docs/agents.md), [llms.txt](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/llms.txt), and [input schemas](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/schemas/browser-tool-input.schema.json). Compatible browsers may discover the experimental `ai_verify_check_text` WebMCP tool while the demo page is open. It uses the same local engine and displays the result in the page. Incompatible browsers can use the form. This is separate from a hosted MCP server; browser-agent compatibility must be checked before integration.
 
-Read [MCP beta access](docs/MCP_BETA.md). There is no general API-key signup, public hosted endpoint access, or production SLA. Do not paste a private credential into a GitHub Issue.
+Read [public MCP setup](docs/MCP_BETA.md). The public endpoint uses no authentication; there is no separate API-key signup, automatic billing or production SLA. Do not paste credentials or private material into a GitHub Issue.
 
 We are looking for the first **five people**, working individually or in a team, who already check AI-written articles, proposals, comparison tables or notes against public material. Try one real task, measure the whole workflow, and tell us whether you would use it on a different day. Use this repository's [beta feedback and bug report forms](https://github.com/norihisa5/ai-verify/issues) for information you can discuss publicly. You can also [contact @kinshicho555](https://x.com/kinshicho555?s=11) with your use case.
 
 ## Privacy
 
-The browser demo has no analytics tag, input upload, or app-side persistent storage. The hosting provider still serves the page and may keep access logs. The hosted invitation beta processes requests on a server; its platform log retention has not been established. See [privacy and results](docs/PRIVACY.md).
+The browser demo has no analytics tag, input upload, or app-side persistent storage. The hosting provider still serves the page and may keep access logs. The public MCP beta processes requests on a server; its platform log retention has not been established. See [privacy and results](docs/PRIVACY.md).
 
 ## 日本語
 
@@ -90,23 +100,23 @@ AIの下書きにある引用文が、公開記事の原文にあるか。出典
 
 PASSは原文との一致を表し、情報の真偽・意味・出典の真正性を保証しません。UNKNOWNは確認済みとして扱えません。数値には単位・通貨を含め、対象の直前・直後の文字列を指定します。URL・PDFからの原文取得や任意の単位換算は未対応です。
 
-[ChatGPTからの試用相談・接続済みAIへの依頼文](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/#plugin)も公開しています。接続済みの本人環境で動作を確認していますが、外部は招待と環境ごとの確認が必要です。誰でも追加できる公開プラグインではなく、接続だけで全回答を自動検査するものではありません。
+[使うAIを選ぶ・導入手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)から、ChatGPT・Claude・Claude Code・Copilot CLI・Gemini CLI向けの配布ファイルと接続方法を確認できます。ChatGPT用は手動追加βパッケージ、他のAI用は設定・手順ZIPです。ZIP取込や各AIでの実機導入・呼出は未確認で、公開ディレクトリ審査・掲載も未完了です。接続だけで全回答を自動検査するものではありません。
 
-このリポジトリは導入文書と架空JSONの公開用です。MCP/APIの業務利用は招待制で、環境ごとに接続を確認します。汎用APIキー・自動課金・SDKはまだ提供していません。
+このリポジトリは導入文書と架空JSONの公開用です。公開MCPβは認証・APIキー・支払登録なしで、公開/架空の原文だけを受け付けます。接続版はサーバーで処理します。別の開発用本体と工程検査alphaは本人限定のままです。自動課金・SDKは提供していません。
 
-**[AIエージェント向けの入口](docs/agents.md)**も用意しています。機械可読の案内・入力スキーマ・架空3例を公開し、対応ブラウザ向けにはWebMCPによるローカル照合を実験実装しています。ページを開いている間だけ利用でき、非対応環境では通常の画面から試せます。サーバー型MCP/APIの一般開放ではありません。
+**[AIエージェント向けの入口](docs/agents.md)**も用意しています。機械可読の案内・入力スキーマ・架空3例を公開し、対応ブラウザ向けにはWebMCPによるローカル照合を実験実装しています。ページを開いている間だけ利用でき、非対応環境では通常の画面から試せます。このブラウザ向け機能と、公開MCPβのサーバー処理は別です。
 
 AIで記事・提案書・比較表・学習メモを作り、公開情報を見直している方を募集しています。個人・法人、職種は問いません。まず5名のいつもの作業で、入力準備・再確認まで含めて手間が減るか、別の日にも使いたいか、使いにくい点を確かめたいと考えています。[GitHubのβ参加・不具合報告フォーム](https://github.com/norihisa5/ai-verify/issues)で、公開できる用途や感想を受け付けています。[X @kinshicho555](https://x.com/kinshicho555?s=11)の募集投稿への返信、または利用可能なDMでも相談できます。原文や機密情報の送付は不要です。
 
 AI INFRA LAB · Project 001 · Engine 0.4.3-beta
 
 
-## Using connected ChatGPT / ChatGPT内からの利用
+## Use an already connected AI / 接続済みのAIから依頼する
 
-Once your invitation and connection have been confirmed, you can ask:
+After adding the public connection in your client, ask:
 
-> Use AI VERIFY to compare the quotations and supported numeric/date fields in this draft with the original public source passages. Show what matches, what differs, and what remains unchecked.
+> Use AI VERIFY to compare the explicit quotations in this draft with the supplied public source passage. Show matches, mismatches and unchecked scope. Recheck the revised draft after a correction.
 
-The AI caller still has to obtain the source text and prepare the checks. You do not need to open the demo page to run a connected hosted tool. This is not automatic inspection of all conversations or every answer. Use public or fictional text only; the hosted tool processes supplied text on a server, unlike the browser-local demo.
+The caller must obtain the actual source text. `verify_draft_quotes` prepares up to 12 explicitly quoted spans from one source and a draft; it does not verify attribution, unquoted claims or meaning. `verify_source_text` checks selected quotes and complete anchored numeric/date fields. Both public tools require `public_or_synthetic: true`.
 
-接続済みのChatGPTでは、サイトを開かずに「この回答の引用・対応する数値と日付を、公開の原文とAI VERIFYで照合して。未確認も示して」と依頼できます。原文の取得と確認項目の準備は呼出側のAIが行い、原文が得られなければ確認できません。外部は招待と環境ごとの接続確認が必要です。公開資料・架空例のみを使い、サーバーで処理する接続版とブラウザ内で処理するWeb版を区別してください。
+接続済みのAIでは、サイトのフォームへ貼り直さず「この公開原文と回答案の引用を照合して。不一致と未確認の範囲も示して」と依頼します。原文取得・出典の選択・修正後の再確認は呼出側の作業です。原文が得られなければ未確認のままにします。入力はサーバーで処理するため、秘密や個人情報は送らないでください。
