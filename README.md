@@ -1,5 +1,10 @@
 # AI VERIFY
 
+> **Public MCP beta — December 17, 2026:** [ChatGPT ZIP and setup](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/plugin.html) · [Download ai-verify-0.1.0.zip](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/plugins/ai-verify-0.1.0.zip) · [Processing and privacy](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/plugin-privacy.html). The public endpoint is `https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp`, with no API key or payment signup. It exposes two read-only tools for public/fictional text: selected-field checks and quoted-span preparation. Remote inputs are processed on the server. Public-directory review/listing and ChatGPT ZIP-import verification are not complete. Earlier invitation-only references below describe the separate developer instance; its evidence-handoff alpha remains private.
+>
+> **公開MCPβを追加しました。** 上のZIPはChatGPTでの手動追加用です。公開ディレクトリ掲載・このブラウザでのZIP追加確認は未完了です。APIキー・支払登録は不要。原文と回答案をAIから渡す方式で、公開資料・架空例のみをサーバーで処理します。Webのブラウザ内処理とは区別してください。従来の招待制という記述は別の開発用インスタンスの説明です。
+
+
 Deterministic checks for quotes, numeric fields, and dates against source text you provide.
 
 Does a quotation in an AI-written draft actually occur in the source passage? Paste a public article and check up to 12 selected quotations together. You can also check full numeric fields and dates. These are workflows to test, not proven customer outcomes. A paraphrase can fail the literal check even when its meaning is similar.
