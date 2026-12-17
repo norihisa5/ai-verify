@@ -3,6 +3,7 @@
     "name": "matching_number",
     "expected_status": "PASS",
     "request": {
+      "public_or_synthetic": true,
       "text": "Revenue: 500万円。",
       "checks": [
         {
@@ -18,6 +19,7 @@
     "name": "mismatching_number",
     "expected_status": "FAIL",
     "request": {
+      "public_or_synthetic": true,
       "text": "Revenue: 500万円。",
       "checks": [
         {
@@ -33,6 +35,7 @@
     "name": "unit_outside_checked_value",
     "expected_status": "UNKNOWN",
     "request": {
+      "public_or_synthetic": true,
       "text": "Revenue: 500万円。",
       "checks": [
         {
