@@ -1,0 +1,47 @@
+[
+  {
+    "name": "matching_number",
+    "expected_status": "PASS",
+    "request": {
+      "text": "Revenue: 500万円。",
+      "checks": [
+        {
+          "type": "number",
+          "expected": "500万円",
+          "before": "Revenue:",
+          "after": "。"
+        }
+      ]
+    }
+  },
+  {
+    "name": "mismatching_number",
+    "expected_status": "FAIL",
+    "request": {
+      "text": "Revenue: 500万円。",
+      "checks": [
+        {
+          "type": "number",
+          "expected": "600万円",
+          "before": "Revenue:",
+          "after": "。"
+        }
+      ]
+    }
+  },
+  {
+    "name": "unit_outside_checked_value",
+    "expected_status": "UNKNOWN",
+    "request": {
+      "text": "Revenue: 500万円。",
+      "checks": [
+        {
+          "type": "number",
+          "expected": "500",
+          "before": "Revenue:",
+          "after": "万円。"
+        }
+      ]
+    }
+  }
+]
