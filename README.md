@@ -2,9 +2,9 @@
 
 Deterministic checks for quotes, numeric fields, and dates against source text you provide.
 
-Check selected details before using AI-written articles, proposals, comparison tables or study notes. For example, compare a fictional price page saying 3,000円 with an AI-written amount of 30,000円. These are use cases to test, not proven customer outcomes.
+Does a quotation in an AI-written draft actually occur in the source passage? Paste a public article and check up to 12 selected quotations together. You can also check full numeric fields and dates. These are workflows to test, not proven customer outcomes. A paraphrase can fail the literal check even when its meaning is similar.
 
-**[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** · **[For AI agents](docs/agents.md)** · **[Try from ChatGPT — invitation beta](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/#plugin)** · **[Beta feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語の使い方](docs/getting-started-ja.md) · [日本語](#日本語)
+**[Try the free browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/)** · **[For AI agents](docs/agents.md)** · **[Try from ChatGPT — invitation beta](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#plugin)** · **[Beta feedback and questions](https://github.com/norihisa5/ai-verify/issues)** · [日本語の使い方](docs/getting-started-ja.md) · [日本語](#日本語)
 
 The public demo runs in your browser. It does not send the source text you enter to the AI VERIFY server. Use public material or fictional examples for this beta.
 
@@ -20,9 +20,9 @@ This repository contains documentation and fictional request examples. The verif
 
 PASS does not establish that the information is true, that a source is authentic, or that a quote supports an answer's meaning. UNKNOWN must not be treated as verified. The JSON `status` uses lowercase values: `pass`, `fail`, or `unknown`.
 
-## Try it in a minute
+## Try one task
 
-1. Open the [browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site). No sign-in or card is required.
+1. Open the [browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/). No sign-in or card is required.
 2. Try the matching, mismatching, and unknown examples.
 3. Choose the option to start with your own text, then paste a short excerpt from a public article, price page or announcement you use. A URL alone is not fetched.
 4. Add a quote, number including its unit/currency, or a complete date. Numbers and dates require the literal text immediately before and after the target.
@@ -45,6 +45,12 @@ For the fictional source `Revenue: 500万円。`, use:
 ```
 
 This returns PASS. Changing the expected value to `600万円` returns FAIL. Moving `万円` into `after` and checking only `500` returns UNKNOWN: that omits part of the value. See [three complete requests](examples/requests.json).
+
+## Several quotations from one source
+
+Open [Add multiple quotations](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#quotes), paste one quotation per line without outer quotation marks, then choose **Set these quotations as checks**. This replaces the current checks. Use one source passage at a time, confirm it is public or fictional, and run the check. Up to 12 quotations, each up to 1,000 Unicode code points.
+
+Compare the full task with your current method: browser Find, your existing assertions or trace, or the AI’s own citation/grounding checks. Include finding and pasting the source, choosing checks, and rechecking results. If it adds work or misses the problem you care about, tell us. It does not find sources, assess whether a quotation is used in context, or judge whether a claim is true.
 
 ## Scope and limits
 
@@ -71,9 +77,9 @@ The browser demo has no analytics tag, input upload, or app-side persistent stor
 
 ## 日本語
 
-**AIが書いた数字や引用を、使う前に確かめる。**
+**AIが作った引用文、原文と同じ？**
 
-例えば、料金ページには「月額3,000円」、AIの比較表には「30,000円」。AI VERIFYは、引用元の記事・ページの文章と、あなたが指定した数字・日付・引用が一致するかを確認するツールです。本文をコピーして貼り付け、確認したい項目を入力します。指定していない箇所や、内容の真偽は判定しません。
+AIの下書きにある引用文が、公開記事の原文にあるか。出典ごとに最大12件の引用文をまとめて照合できます。言い換えでも不一致になり、意味が誤りだとは断定しません。AI VERIFYは、引用元の記事・ページの文章と、あなたが指定した数字・日付・引用が一致するかを確認するツールです。本文をコピーして貼り付け、確認したい項目を入力します。指定していない箇所や、内容の真偽は判定しません。
 
 **[無料Web体験版はこちら](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)**。ログイン不要でブラウザ内で処理し、入力原文をAI VERIFYサーバーへ送信しません。βでは公開資料・架空サンプルのみをお使いください。
 
