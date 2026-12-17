@@ -125,3 +125,8 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 ## Latest public beta updates / 更新履歴
 
 [Latest public beta updates / 最新の更新内容](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#updates) — Web release 18 added unsigned check records to both remote tools: request fingerprint, source-text hash, counts and explicit zero-check outcomes. A check record is not proof of truth or source authenticity. No record lookup or storage is provided. 公開MCPの照合記録を追加しました。入力・原文のハッシュ、検査件数、未検査の区別を返します。署名付き証明ではありません。
+
+
+**Web release 20 (2026-12-17):** Both public MCP tools may now return a `quote_repair` advisory for a failed quotation: an actual nearby text candidate and its source offsets, when a bounded lexical search finds a sufficiently distinct match. Ambiguous or weak matches are not suggested. The result remains FAIL; revise and recheck separately. This is not a semantic or factual check, and is not added to the browser-local demo. [Repair guide](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#repair).
+
+公開MCP版20では、不一致の引用に対し、原文に実在する修正候補を返せるようになりました。曖昧な候補は出さず、判定はFAILのままです。修正・再照合は別操作です。ブラウザ内照合は従来どおりです。
