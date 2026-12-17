@@ -130,3 +130,10 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 **Web release 20 (2026-12-17):** Both public MCP tools may now return a `quote_repair` advisory for a failed quotation: an actual nearby text candidate and its source offsets, when a bounded lexical search finds a sufficiently distinct match. Ambiguous or weak matches are not suggested. The result remains FAIL; revise and recheck separately. This is not a semantic or factual check, and is not added to the browser-local demo. [Repair guide](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#repair).
 
 公開MCP版20では、不一致の引用に対し、原文に実在する修正候補を返せるようになりました。曖昧な候補は出さず、判定はFAILのままです。修正・再照合は別操作です。ブラウザ内照合は従来どおりです。
+
+
+## First connected task / 接続後の最初の1工程
+
+**Web release 21 (2026-12-18):** [English practical guide](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-ai-quotes.html) · [日本語の実用ガイド](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/ai-quote-check-ja.html). Start with an included fictional source and draft, inspect a mismatch, revise the quotation and check again. The [connection page](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html) now offers copy buttons for the endpoint, Claude Code setup command and the workflow request. These are setup aids; installation and tool calls in each target AI client remain unverified. Public or fictional material only; remote checks run on a server.
+
+公開原文の準備・引用の修正・再照合までを、普段使うAI内で試すための案内です。接続案内のコピー機能と、原文・回答案入りの架空例を追加しました。現在のFind/grep等と、導入・入力準備・修正後の確認を含む全工程で比べてください。時短・利用人数・競合優位は未測定です。
