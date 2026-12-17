@@ -4,7 +4,7 @@ title: "[Beta] "
 body:
   - type: markdown
     attributes:
-      value: This Issue is public. Describe only a workflow you can discuss publicly. Do not include account email, private documents, or credentials. Hosted access is invitation-only and is not granted automatically.
+      value: This Issue is public. Describe only a workflow you can discuss publicly. Do not include account email, private documents, or credentials. Public MCP setup needs no invitation or AI VERIFY API key. Setup guides are available; a client integration is not certified by this Issue.
   - type: textarea
     id: workflow
     attributes:
@@ -19,8 +19,12 @@ body:
       options:
         - Browser demo
         - Browser agent / experimental WebMCP
-        - ChatGPT MCP beta
-        - Another client or server (setup unverified)
+        - ChatGPT / manual beta plugin ZIP
+        - Claude / Claude Desktop remote connector
+        - Claude Code
+        - GitHub Copilot CLI
+        - Gemini CLI
+        - Other public MCP client or server (setup unverified)
     validations:
       required: true
   - type: textarea
@@ -42,3 +46,4 @@ body:
         - Request rejected or failed / 入力エラー・実行失敗
     validations:
       required: false
+

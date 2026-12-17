@@ -11,15 +11,19 @@ body:
       label: Environment / 利用環境
       options:
         - Public browser demo
-        - Invited hosted Web
-        - Invited MCP
+        - Public MCP / ChatGPT
+        - Public MCP / Claude or Claude Desktop
+        - Public MCP / Claude Code
+        - Public MCP / GitHub Copilot CLI
+        - Public MCP / Gemini CLI
+        - Other public MCP client
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: Engine version / バージョン
-      placeholder: 0.4.2-beta
+      placeholder: 0.4.3-beta
     validations:
       required: true
   - type: textarea
@@ -35,3 +39,4 @@ body:
       label: Expected and actual result / 期待結果と実際の結果
     validations:
       required: true
+
