@@ -1,5 +1,5 @@
 name: Beta feedback / β参加・感想
-description: Tell us about a pre-publication quote check against public source text.
+description: Tell us about a pre-publication quote or numeric-field check against public source text.
 title: "[Beta] "
 body:
   - type: markdown
@@ -9,7 +9,7 @@ body:
     id: workflow
     attributes:
       label: Workflow / 確認している業務
-      description: What were you preparing to publish, and what public source/selected quotes did you check? Describe the task; do not paste the source.
+      description: What were you preparing to publish, and what public source/selected quotes or fields did you check? Describe the task; do not paste the source.
     validations:
       required: true
   - type: dropdown
@@ -31,7 +31,14 @@ body:
     id: tried
     attributes:
       label: What you tried and learned / 試した内容・手間
-      description: Describe preparation, correction and rechecking effort versus Find/grep or your usual AI. Timings, quote counts and return visits are optional. No source text is required.
+      description: Describe preparation, correction and rechecking effort versus Find/grep or your usual AI. If used, describe whether source context, candidate selection, manual correction and recheck helped or added work. Timings, quote counts and return visits are optional. No source text is required.
+    validations:
+      required: false
+  - type: textarea
+    id: field_preparation
+    attributes:
+      label: Selected scope and number/date preparation / 選択範囲と数値・日付の準備
+      description: Optional. Did anchor assistance preserve the AI-written value? Were selected and unchecked quote counts clear? Describe ambiguity or unexpected results without posting source text.
     validations:
       required: false
   - type: dropdown
