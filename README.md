@@ -2,6 +2,12 @@
 
 **Check quotes, numbers and dates before delivering AI work.**
 
+**Web49 — input-format recovery:** The browser form identifies invalid check item numbers and leaves the batch unchecked. Lower bounds, approximations and ranges (e.g. `44,900+`) are not supported numeric fields. Keep the complete expression as a quotation for literal agreement only, or review manually. The engine and public MCP contract are unchanged.
+
+**Web49更新：** 非対応の数値表記を含む入力の問題項目番号を表示し、未照合を明示。下限・近似・範囲は記号を削らず、引用として文字列を照合するか手動で確認してください。意味・大小関係は保証しません。
+
+[Try one real task and share feedback / 実務1件のβ募集](https://github.com/norihisa5/ai-verify/issues/1)
+
 For AI-written articles, reports and release notes, use AI VERIFY as a small source-check step immediately before publishing or delivering each revision. Compare up to 12 selected quotations or complete anchored numeric/date fields against supplied public or fictional source text. Review mismatches and unknowns, revise the draft rather than the source, and run a separate check.
 
 **[Try in your browser](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#try)** · [日本語](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/#try) · [When should an AI call it?](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call)
