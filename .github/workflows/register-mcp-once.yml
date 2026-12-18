@@ -1,0 +1,37 @@
+name: Register AI VERIFY 0.4.4-beta (one-time)
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ai-verify-registry-0-4-4-beta
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'norihisa5/ai-verify' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Validate pinned public metadata and publisher
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --proto '=https' -fSsL --max-time 50 'https://raw.githubusercontent.com/norihisa5/ai-verify/2ab1200b2366d219f90051a05d2ca53a9a73c8ab/server.json' -o server.json
+          printf '%s  %s\n' '164f4ba864f89b108127d4650b3f4107920956e0a2946a3ca2db16a0b31eb955' 'server.json' | sha256sum -c
+          curl --proto '=https' -fSsL --max-time 80 'https://github.com/modelcontextprotocol/registry/releases/download/v1.8.37/mcp-publisher_linux_amd64.tar.gz' -o publisher.tar.gz
+          printf '%s  %s\n' 'b02fb3df0a3ae35a1ebcf66cf64f367890360ac7a143c8a2a597f541586be4e4' 'publisher.tar.gz' | sha256sum -c
+          tar -xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate server.json
+      - name: Publish one approved version
+        shell: bash
+        run: |
+          set -euo pipefail
+          trap './mcp-publisher logout >/dev/null 2>&1 || true' EXIT
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish server.json
