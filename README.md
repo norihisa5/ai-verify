@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Correct and recheck / 修正後の再照合 (Web43):** [Use the multi-source browser checker](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). Matched or mismatched anchored values display the supplied and observed fields locally. Revise the actual draft, edit the expected fields and run a separate check. With identical supplied passages and positional check structure, compare previous/current counts; this is not proof of the draft correction or unchanged claims. No persistent history or billing.
+
 **Real-source pricing exercise / 公開料金の照合例 (Web42):** [Try two short public pricing excerpts](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). The dated example contains an intentional incorrect rate and a quote assigned to the wrong source. Review, then run separate checks. This is not pricing advice, a Stripe partnership, or a payment integration.
 
 **Source pack quickstart / 複数資料の依頼文と件数確認 (Web41):** Open the [browser-local source pack](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html), copy a Japanese or English preparation prompt into your usual AI, review each actual public passage and the selected item count, then run separate checks. Result counts and the text-free record describe checked scope only; there is no billing or persistent usage tracking.
