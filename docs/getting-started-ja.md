@@ -1,14 +1,14 @@
-# AIの引用・数値・日付を、原文で確かめる
+# 公開前に、AIの引用を原文の言葉と照合
 
-2026年12月17日 / AI VERIFY 0.4.3 beta
+2026年12月18日 / AI VERIFY 0.4.3 beta
 
-AIで調査やレポート作成をするとき、引用した文章、金額、日付を元の資料へ戻って確認する工程があります。AI VERIFYは、提供された原文に対するこの照合を試すためのツールです。
+記事・レポートの直接引用に言い換えが紛れていないか、公開前に確認します。手元の公開原文と最大12件の指定引用をまとめて照合し、引用側を直して同じ原文で再確認できます。まずは[接続不要の引用ガイド](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/ai-quote-check-ja.html)から試せます。原典の探索・参考文献管理・意味や帰属の判断は、既存のリサーチ工程で行ってください。
 
 **[無料Web体験版](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** はログイン不要です。入力した原文はブラウザ内で処理し、AI VERIFYのサーバーへ送信しません。βでは公開資料・架空サンプルのみを使ってください。
 
 ## 普段のAIから使う
 
-[使うAIを選ぶ・導入手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)でChatGPT・Claude・Claude Code・Copilot CLI・Gemini CLI向けの案内を確認できます。ChatGPT用は手動追加βパッケージ、他のAI用は設定・手順ZIPです。ZIP取込・各AIでの実機導入と呼出は未確認で、公開ディレクトリの審査・掲載も未完了です。
+[使うAIを選ぶ・導入手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)でChatGPT・Claude・Claude Code・Copilot CLI・Gemini CLI向けの案内を確認できます。ChatGPT用は手動追加βパッケージ、他のAI用は設定・手順ZIPです。ZIP取込・会話内実呼出は未確認です。[Claude Codeの限定接続確認とtimeout診断](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#claude-status)を参照してください。AIAnytime・Better Than HTML・Sitecubeへの掲載は確認済み、公式MCP Registryは未登録、他の申請は審査待ちです。掲載は実務利用の証明ではありません。
 
 公開MCPβは認証・APIキー・支払登録なしで接続を試せます。接続版はサーバーで処理するため、公開・架空資料のみを渡してください。原文と引用を含む回答案があれば、verify_draft_quotesで最大12の明示引用候補を準備できます。接続だけで全回答を自動検査する機能ではありません。
 
@@ -65,9 +65,9 @@ PASSは、指定した引用または対象の値が、渡された原文と対�
 
 現時点ではURL・PDFからの原文取得に対応していません。公開資料を自分で開いて本文を用意します。原文は1回60,000文字、確認項目は12個までです。
 
-## いつもの業務で、10分だけ試してほしい
+## いつもの作業で、公開原文1件を試す
 
-架空サンプルを確認したら、普段使っている公開資料1件で3〜5項目を試してください。次の点を教えていただけると、改善と提供方法の判断に使えます。
+架空サンプルを確認したら、普段使っている公開資料1件で試してください。時間計測・項目数・別日利用は参加条件にしません。次の点を教えていただけると、改善と提供方法の判断に使えます。
 
 - どんな資料・AI出力を確認しているか。
 - 入力準備と再確認を含めた時間が、従来の確認時間と比べてどう変わったか。
