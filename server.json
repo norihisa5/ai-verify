@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.norihisa5/ai-verify",
+  "title": "AI VERIFY",
+  "description": "Check selected quotes, numeric fields and dates against supplied public or synthetic text.",
+  "version": "0.4.4-beta",
+  "websiteUrl": "https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp"
+    }
+  ]
+}
