@@ -79,3 +79,14 @@ Web31 (engine 0.4.4-beta): Select a full source value to prepare surrounding num
 Web32: [Historical public earnings example](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-financial-figures.html) and [machine-readable input](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/public-financial-figure.json). Load intentionally mixed checks in the browser or use the JSON with the existing public MCP tool. Selected-field agreement only; no source authentication, metric calculation, conversion or investment advice. Two public remote tools and five existing ZIPs unchanged.
 
 Web26–29は引用の前後・原文候補・手動修正後の別照合を追加。候補だけでFAILを変更せず、編集後は未照合。Web30は明示引用候補の選択・未照合の内訳。Web31は原文中の完全値選択から前後を補助入力（AIの値は不変）、分割値はUNKNOWN。Web32は過去の公開決算資料の抜粋を用いた数値照合例。原文取得・真偽・意味・換算・計算は対象外。実務の利用・時短は未測定。
+
+
+## Web33 — shareable selected-check summary / 原文を含まない照合記録
+
+After an actual browser-local check, choose **Copy check summary without source text**. The Markdown summary contains the current verification ID, engine, UTC timestamp, normalized supplied-text SHA-256 (Unicode NFC and normalized whitespace), selected counts and each item's type/status/reason. Raw source, expected/observed values, anchors and excerpts are omitted. Input edits invalidate it until a fresh check. The hash can correlate a known normalized passage; this record is unsigned, not proof of authenticity, truth, meaning or independent verification. Retain original input separately to reproduce. Review before sharing in a note, PR or agent log. No new network request, persistent storage or tracking. Hosted MCP tools, the existing JSON output and five setup ZIPs are unchanged.
+
+原文・値・抜粋を含めず、現在の照合判定・件数・理由・ID・時刻・エンジン・正規化原文のSHA-256をMarkdownでコピーできます。入力を編集すると旧記録は無効となり、再照合が必要です。署名なし、出典真正性・真偽・意味の証明ではありません。再現には元入力が別途必要です。ハッシュで既知の原文と照合可能なため共有前に内容を確認してください。入力送信・永続保存・追跡の追加なし。実務での利用・継続への効果は未確認です。
+
+[Shareable check summary guide / 共有用照合記録の説明](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#share-record).
+
+For the two hosted MCP tools, use the existing structured receipt and actual returned per-item statuses. A browser summary is not proof of a hosted call. Do not reconstruct an omitted field or turn UNKNOWN into a verified claim.
