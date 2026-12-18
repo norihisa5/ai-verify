@@ -1,5 +1,11 @@
 # Privacy and interpreting results
 
+## Optional usage feedback (Web44) / 任意の利用報告
+
+The browser checker still processes verification inputs and results locally. After a single-source check, the optional feedback link opens a separate page. Only when you explicitly submit a response does that page send one of four fixed response categories and one broad channel label. The application stores aggregate counts by UTC day, category and channel; it does not store source text, expected values, verification results, names, emails, user IDs, IP addresses or click IDs in the feedback table. No advertising pixel or cookie is used by the feedback form. Normal platform/access logging remains separate. Responses are self-reported and not unique-user counts or verified retention. You may skip feedback without affecting verification.
+
+照合入力・結果は引き続きブラウザ内処理です。別ページの任意報告を送信した場合のみ、用途の選択肢と流入元分類を送り、UTC日別の件数を集計します。原文、値、結果、名前、メール、個人識別子は集計表に保存しません。広告追跡タグは使用せず、報告を省略しても照合に影響しません。通常のホスティングログは別です。
+
 | Path | Processing | Storage and access |
 |---|---|---|
 | Public browser demo | The downloaded JavaScript checks the text inside your browser. No input-upload operation or analytics tag is included. | No app-side persistent history. The hosting provider serves the page and may keep access logs. |
