@@ -157,9 +157,9 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 
 A limited provider-side Claude Code 2.1.352/Linux check saved the configuration and fetched the public tool list with a one-process legacy handshake. The default remote probe/list timed out; its cause remains unresolved. Chat-driven calls, ZIP imports and third-party workflows are unverified. See [connection diagnostics](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#claude-status); normal approvals and TLS checks remain enabled.
 
-Independent listings are confirmed at [AIAnytime](https://mcp.aianytime.net/s/ai-verify/), [Better Than HTML](https://betterthanhtml.com/mcp-registry.html), [Sitecube](https://sitecube.com/site/ai-verify-web-beta.pointypivot1024.chatgpt.site), and [mcptest.io](https://mcptest.io/servers/ai-verify/). Official MCP Registry registration and other submissions remain incomplete. Listing does not establish client installation or external usage.
+Independent listings are confirmed at [AIAnytime](https://mcp.aianytime.net/s/ai-verify/), [Better Than HTML](https://betterthanhtml.com/mcp-registry.html), [Sitecube](https://sitecube.com/site/ai-verify-web-beta.pointypivot1024.chatgpt.site), and [mcptest.io](https://mcptest.io/servers/ai-verify/). The [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify) (`io.github.norihisa5/ai-verify`, `0.4.4-beta`) was verified active on December 19, 2026 JST. Other submissions remain under review. Registry listing is not safety certification. Listing does not establish client installation or external usage.
 
-Claude Codeは限定条件での一覧取得まで確認、会話内呼出・第三者実務は未確認です。独立4媒体の掲載と、公式MCP Registry未登録・他の審査待ちを区別しています。
+Claude Codeは限定条件での一覧取得まで確認、会話内呼出・第三者実務は未確認です。独立4媒体に加え、2026年12月19日に公式MCP Registryに登録済み（active）と確認しました。他の申請は審査待ちです。掲載は実機導入・安全性認証・実利用を意味しません。
 
 **Web release 25:** The public English/Japanese introduction and guides focus on pre-publication quote checks, starting with public source text already in hand. Correct the quotation and recheck; compare total effort with your current method. No engine, tool, processing, limit or ZIP changes. This is a positioning hypothesis, with no measured adoption or time-saving claim. [Shared release history](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#updates).
 
