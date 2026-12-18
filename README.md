@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Multiple supplied sources / 複数資料の照合 (Web39):** [Review and check up to five passages separately](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). Browser-local; input labels are unverified, no source fetching or whole-answer verdict. Free beta helper, not a new MCP tool.
+
 **When should an AI call AI VERIFY? / AI自身の呼び出しルール (Web37):** [Copy optional English or Japanese guidance](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call) into existing project instructions or task prompts after connecting and obtaining permission. Keep sources separate; leave items unchecked if the source or tool is unavailable. No automatic installation or execution.
 
 **For agent developers / AI開発者向け (Web36):** [Test the public MCP connection and verification workflow](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#smoke-test) · [Download the synthetic Node.js smoke-check script](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/mcp-smoke-check.mjs). Review it before running with Node.js 20+. No dependencies, credentials or real documents. The script checks actual tool results (PASS/FAIL/UNKNOWN, then separately corrected PASS), with unchanged source and distinct IDs. This is a bounded provider-side connection/contract test, not a tested third-party AI client or adoption claim.
