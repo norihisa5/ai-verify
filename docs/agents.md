@@ -62,3 +62,20 @@ Start with one public-material task and compare preparation, checking, correctio
 
 Browser tool checks are not proof of a hosted call or a tested client integration. After adding the public endpoint, check tool discovery and an actual fictional call in that client before using a public-material workflow.
 
+
+
+## Source context and corrected rechecks / 原文の前後と修正再照合
+
+**Web releases 26–29:** Browser-local results show surrounding source text. Failed quotations may show a bounded advisory candidate from the supplied source. Review the context, explicitly select a candidate or manually edit the quotation, then run a new check. An edited quotation is unchecked until a separate run; the previous verdict and ID are reference-only. Source/structure changes clear the reference. No persistent storage or input transmission was added. Weak or ambiguous candidates abstain. Meaning and attribution require human review.
+
+**Listing update:** [mcptest.io](https://mcptest.io/servers/ai-verify/) also lists AI VERIFY after [PR 877](https://github.com/integry/mcptest/pull/877) merged. Four independent media confirmed; listings are not proof of installation or real usage.
+
+## Web releases 30–32 / 最新更新
+
+Web30: Browser shows explicit draft quotation candidates, selected and unchecked candidates, and includes the scope in a recheck request. See [mixed verification workflow](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/agent-review-workflow.json).
+
+Web31 (engine 0.4.4-beta): Select a full source value to prepare surrounding number/date anchors without changing the expected value. Check separately. Numeric fragments cut after a grouping or decimal separator return UNKNOWN. The 422-case internal regression corpus is not a production accuracy score.
+
+Web32: [Historical public earnings example](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-financial-figures.html) and [machine-readable input](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/public-financial-figure.json). Load intentionally mixed checks in the browser or use the JSON with the existing public MCP tool. Selected-field agreement only; no source authentication, metric calculation, conversion or investment advice. Two public remote tools and five existing ZIPs unchanged.
+
+Web26–29は引用の前後・原文候補・手動修正後の別照合を追加。候補だけでFAILを変更せず、編集後は未照合。Web30は明示引用候補の選択・未照合の内訳。Web31は原文中の完全値選択から前後を補助入力（AIの値は不変）、分割値はUNKNOWN。Web32は過去の公開決算資料の抜粋を用いた数値照合例。原文取得・真偽・意味・換算・計算は対象外。実務の利用・時短は未測定。
