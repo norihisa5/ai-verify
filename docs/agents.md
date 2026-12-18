@@ -1,6 +1,6 @@
 # AI VERIFY for AI agents / エージェント向け導入
 
-Use AI VERIFY after collecting public source text and before delivering a report. It checks literal quotations, full numeric fields and calendar dates. It does not decide truth, semantic support, or source authenticity.
+Before publishing an AI-written article or report, compare selected quotes with public source text already in hand, correct the quotation and recheck against the same source. The browser entry needs no signup or AI setup. Explicit anchored numeric/date checks remain available. Source discovery, reference management, attribution and judgement of meaning remain in your research workflow. It does not decide truth or source authenticity.
 
 | Need | Entry point | Current access |
 |---|---|---|
@@ -58,7 +58,7 @@ Use [client-specific guides and ZIPs](https://ai-verify-web-beta.pointypivot1024
 
 ## Pilot acceptance
 
-Try one actual public-material workflow, measure preparation + checking + rechecking, then try it on a different day. Report the browser/agent, whether the tool was discovered, expected/actual status and whole-workflow effort. [Open the beta form](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml). This is public: no private source, account email or credentials.
+Start with one public-material task and compare preparation, checking, correction and rechecking with your existing method. Timings and a return visit are optional. Report the browser/agent, whether the tool was discovered, expected/actual status and whole-workflow effort. [Open the beta form](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml). This is public: no private source, account email or credentials.
 
 Browser tool checks are not proof of a hosted call or a tested client integration. After adding the public endpoint, check tool discovery and an actual fictional call in that client before using a public-material workflow.
 
