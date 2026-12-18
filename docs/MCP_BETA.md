@@ -2,7 +2,7 @@
 
 Start with public source text already in hand. Compare selected quotations, correct the quotation and recheck against the same source. [Try the browser checker without signup or AI setup](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#try), or connect your AI below. Source discovery, reference management and judgement of meaning stay in your existing research workflow.
 
-[Choose your AI and download its setup kit](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML and Sitecube are confirmed; official MCP Registry registration and other reviews remain incomplete. Listing does not establish use. See [the limited Claude Code connection status](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#claude-status).
+[Choose your AI and download its setup kit](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML, Sitecube and mcptest.io are confirmed; official MCP Registry registration and other reviews remain incomplete. Listing does not establish use. See [the limited Claude Code connection status](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#claude-status).
 
 ## Connection
 
@@ -63,9 +63,9 @@ Both public MCP tools now include `receipt` (`ai-verify-receipt/1`) containing t
 
 ## Quote repair advisory (Web release 20) / 引用の修正候補
 
-Both public MCP tools may include `quote_repair` on a failed quotation. A bounded lexical search over source sentences, lines and adjacent pairs returns an actual contiguous source snippet and zero-based, end-exclusive Unicode code-point offsets when a sufficiently distinct candidate is found. Queries and candidates are bounded to 8–1,000 code points. Weak, insufficient or ambiguous matches do not return a proposed snippet. The overlap score is not confidence in factual correctness. This search is not exhaustive. A FAIL remains FAIL; the caller may propose a correction separately and recheck it, without changing the original source. The existing engine, browser-local results and numeric/date checks are unchanged.
+Both public MCP tools may include `quote_repair` on a failed quotation. A bounded lexical search over source sentences, lines and adjacent pairs returns an actual contiguous source snippet and zero-based, end-exclusive Unicode code-point offsets when a sufficiently distinct candidate is found. Queries and candidates are bounded to 8–1,000 code points. Weak, insufficient or ambiguous matches do not return a proposed snippet. The overlap score is not confidence in factual correctness. This search is not exhaustive. A FAIL remains FAIL; the caller may propose a correction separately and recheck it, without changing the original source. At release 20, the existing engine and numeric/date checks were unchanged. Browser advisory candidates and source context were added in release 26.
 
-公開MCPの引用FAILに限り、原文中の実在する候補と位置を返す補助です。曖昧な場合は候補を出しません。類似度は事実の確信度ではなく、最も近い全ての部分文字列を探索するものでもありません。原文は変更せず、修正案を再照合してください。ブラウザ内照合や数値・日付の判定は従来どおりです。
+公開MCPの引用FAILに限り、原文中の実在する候補と位置を返す補助です。曖昧な場合は候補を出しません。類似度は事実の確信度ではなく、最も近い全ての部分文字列を探索するものでもありません。原文は変更せず、修正案を再照合してください。ブラウザには版26で限定候補と原文前後の表示を追加しました。
 
 [Repair guide / 修正手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#repair) · [Release history / 更新履歴](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#updates)
 
@@ -77,3 +77,20 @@ Both public MCP tools may include `quote_repair` on a failed quotation. A bounde
 The [connection page](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html) provides copy buttons for the endpoint, Claude Code command and reusable workflow request. Run setup only with your normal client approvals and preserve existing settings. These are instructions, not verified installations in each target AI. Public or fictional text only; remote processing and the existing beta limits still apply.
 
 原文・回答案を含む架空例から、不一致の確認・修正・再照合を試せます。接続URL・Claude Code用コマンド・日英の依頼文をコピーできます。対象AIでの実機導入、実務時短、利用者数や競合優位は未確認です。
+
+
+## Source context and corrected rechecks / 原文の前後と修正再照合
+
+**Web releases 26–29:** Browser-local results show surrounding source text. Failed quotations may show a bounded advisory candidate from the supplied source. Review the context, explicitly select a candidate or manually edit the quotation, then run a new check. An edited quotation is unchecked until a separate run; the previous verdict and ID are reference-only. Source/structure changes clear the reference. No persistent storage or input transmission was added. Weak or ambiguous candidates abstain. Meaning and attribution require human review.
+
+**Listing update:** [mcptest.io](https://mcptest.io/servers/ai-verify/) also lists AI VERIFY after [PR 877](https://github.com/integry/mcptest/pull/877) merged. Four independent media confirmed; listings are not proof of installation or real usage.
+
+## Web releases 30–32 / 最新更新
+
+Web30: Browser shows explicit draft quotation candidates, selected and unchecked candidates, and includes the scope in a recheck request. See [mixed verification workflow](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/agent-review-workflow.json).
+
+Web31 (engine 0.4.4-beta): Select a full source value to prepare surrounding number/date anchors without changing the expected value. Check separately. Numeric fragments cut after a grouping or decimal separator return UNKNOWN. The 422-case internal regression corpus is not a production accuracy score.
+
+Web32: [Historical public earnings example](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-financial-figures.html) and [machine-readable input](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/public-financial-figure.json). Load intentionally mixed checks in the browser or use the JSON with the existing public MCP tool. Selected-field agreement only; no source authentication, metric calculation, conversion or investment advice. Two public remote tools and five existing ZIPs unchanged.
+
+Web26–29は引用の前後・原文候補・手動修正後の別照合を追加。候補だけでFAILを変更せず、編集後は未照合。Web30は明示引用候補の選択・未照合の内訳。Web31は原文中の完全値選択から前後を補助入力（AIの値は不変）、分割値はUNKNOWN。Web32は過去の公開決算資料の抜粋を用いた数値照合例。原文取得・真偽・意味・換算・計算は対象外。実務の利用・時短は未測定。
