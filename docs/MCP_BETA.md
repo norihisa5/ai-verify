@@ -1,6 +1,8 @@
-# Public MCP beta / 公開MCPβ
+# Check AI quotes before publishing / 公開前の引用照合
 
-[Choose your AI and download its setup kit](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Public-directory approval is not complete.
+Start with public source text already in hand. Compare selected quotations, correct the quotation and recheck against the same source. [Try the browser checker without signup or AI setup](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#try), or connect your AI below. Source discovery, reference management and judgement of meaning stay in your existing research workflow.
+
+[Choose your AI and download its setup kit](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML and Sitecube are confirmed; official MCP Registry registration and other reviews remain incomplete. Listing does not establish use. See [the limited Claude Code connection status](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#claude-status).
 
 ## Connection
 
@@ -40,7 +42,7 @@ No source fetching, semantic support, truth, source authenticity, automatic bill
 
 ## Feedback / 利用した結果
 
-[Open a public feedback Issue](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml). Share the AI/client, whether setup and a tool call succeeded, the kind of public-material task, preparation/rechecking time and whether you return on another day. No source documents, account email or credentials are needed. A feedback Issue does not grant access or certify a client integration.
+[Open a public feedback Issue](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml). Share the AI/client, whether setup and a tool call succeeded, the kind of public-material task, preparation/rechecking effort and any task you might use it for again. Timings and return visits are optional. No source documents, account email or credentials are needed. A feedback Issue does not grant access or certify a client integration.
 
 公開MCPβは招待やAPIキーの申請なしで接続を試せます。公開資料・架空例のみが対象です。各AIの実際の追加・呼出は、配布済みの設定例とは別に確認してください。秘密は送らず、未接続・UNKNOWNを確認済みにしないでください。
 
