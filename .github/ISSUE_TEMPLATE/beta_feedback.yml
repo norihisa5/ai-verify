@@ -31,7 +31,7 @@ body:
     id: tried
     attributes:
       label: What you tried and learned / 試した内容・手間
-      description: Describe preparation, correction and rechecking effort versus Find/grep or your usual AI. If used, describe whether source context, candidate selection, manual correction and recheck helped or added work. Timings, quote counts and return visits are optional. No source text is required.
+      description: Describe preparation, correction and rechecking effort versus Find/grep or your usual AI. If used, describe whether source context, candidate selection, manual correction and recheck helped or added work. If you used the shareable check summary, did it help in a real note, PR or agent log? Do not paste source text, hashes or verification IDs here. Timings, quote counts and return visits are optional. No source text is required.
     validations:
       required: false
   - type: textarea
