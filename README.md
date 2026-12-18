@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Source pack quickstart / 複数資料の依頼文と件数確認 (Web41):** Open the [browser-local source pack](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html), copy a Japanese or English preparation prompt into your usual AI, review each actual public passage and the selected item count, then run separate checks. Result counts and the text-free record describe checked scope only; there is no billing or persistent usage tracking.
+
 **Multiple supplied sources / 複数資料の照合 (Web39):** [Review and check up to five passages separately](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). Browser-local; input labels are unverified, no source fetching or whole-answer verdict. Free beta helper, not a new MCP tool.
 
 **When should an AI call AI VERIFY? / AI自身の呼び出しルール (Web37):** [Copy optional English or Japanese guidance](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call) into existing project instructions or task prompts after connecting and obtaining permission. Keep sources separate; leave items unchecked if the source or tool is unavailable. No automatic installation or execution.
