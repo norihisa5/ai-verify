@@ -1,5 +1,5 @@
 name: Beta feedback / β参加・感想
-description: Tell us about a public-material workflow and what you tried.
+description: Tell us about a pre-publication quote check against public source text.
 title: "[Beta] "
 body:
   - type: markdown
@@ -9,7 +9,7 @@ body:
     id: workflow
     attributes:
       label: Workflow / 確認している業務
-      description: What public material and AI output do you compare?
+      description: What were you preparing to publish, and what public source/selected quotes did you check? Describe the task; do not paste the source.
     validations:
       required: true
   - type: dropdown
@@ -31,7 +31,7 @@ body:
     id: tried
     attributes:
       label: What you tried and learned / 試した内容・手間
-      description: Mention preparation and rechecking time, and any task you would use it for on another day. No source text is required.
+      description: Describe preparation, correction and rechecking effort versus Find/grep or your usual AI. Timings, quote counts and return visits are optional. No source text is required.
     validations:
       required: false
   - type: dropdown
