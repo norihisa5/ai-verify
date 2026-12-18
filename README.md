@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**For agent developers / AI開発者向け (Web36):** [Test the public MCP connection and verification workflow](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#smoke-test) · [Download the synthetic Node.js smoke-check script](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/mcp-smoke-check.mjs). Review it before running with Node.js 20+. No dependencies, credentials or real documents. The script checks actual tool results (PASS/FAIL/UNKNOWN, then separately corrected PASS), with unchanged source and distinct IDs. This is a bounded provider-side connection/contract test, not a tested third-party AI client or adoption claim.
+
 **Before you publish AI quotes, check the source wording.**
 
 Did a paraphrase slip into your article or report as a direct quote? Compare up to 12 selected quotations with one public source you already have. Correct the quotation and check it against the unchanged source again.
