@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Real-source pricing exercise / 公開料金の照合例 (Web42):** [Try two short public pricing excerpts](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). The dated example contains an intentional incorrect rate and a quote assigned to the wrong source. Review, then run separate checks. This is not pricing advice, a Stripe partnership, or a payment integration.
+
 **Source pack quickstart / 複数資料の依頼文と件数確認 (Web41):** Open the [browser-local source pack](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html), copy a Japanese or English preparation prompt into your usual AI, review each actual public passage and the selected item count, then run separate checks. Result counts and the text-free record describe checked scope only; there is no billing or persistent usage tracking.
 
 **Multiple supplied sources / 複数資料の照合 (Web39):** [Review and check up to five passages separately](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). Browser-local; input labels are unverified, no source fetching or whole-answer verdict. Free beta helper, not a new MCP tool.
