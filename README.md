@@ -174,3 +174,10 @@ After an actual browser-local check, choose **Copy check summary without source 
 原文・値・抜粋を含めず、現在の照合判定・件数・理由・ID・時刻・エンジン・正規化原文のSHA-256をMarkdownでコピーできます。入力を編集すると旧記録は無効となり、再照合が必要です。署名なし、出典真正性・真偽・意味の証明ではありません。再現には元入力が別途必要です。ハッシュで既知の原文と照合可能なため共有前に内容を確認してください。入力送信・永続保存・追跡の追加なし。実務での利用・継続への効果は未確認です。
 
 [Shareable check summary guide / 共有用照合記録の説明](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#share-record).
+
+
+## Web release 34 — AI-to-browser JSON handoff / 接続なしで照合依頼を渡す
+
+If your AI cannot connect to MCP or WebMCP, [copy a preparation prompt and load the resulting JSON in the browser](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#request-import). Review source text and checks, confirm public or fictional material, then run a separate verification. Loading replaces form inputs, not a verdict. Invalid requests leave current checks unchanged; no additional data transmission or persistence. This is not an automatic AI integration.
+
+[日本語の入力画面](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/#request-import)で、接続できないAIが作った照合依頼JSONを読み込めます。読み込みだけでは未照合です。公開原文と確認項目を見直し、確認チェックを入れて照合してください。
