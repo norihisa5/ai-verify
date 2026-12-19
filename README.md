@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Web71 — [Proposed hosted credit calculation](https://verify.aiinfralab.dev/pricing.html):** Reserve selected items; the illustrative proposal consumes PASS and FAIL, releases UNKNOWN, and considers a hard cap instead of automatic overages. Current free beta unchanged. No purchases, production metering or billing.
+
 **Web70 — [Selected-field CI gate example](https://verify.aiinfralab.dev/guides/ci-gate.html):** Download a Node.js example with five exit codes: PASS 0, FAIL 1, UNKNOWN 2, missing required scope 3, error 4. Offline simulation, or explicit calls to public MCP with fixed fictional input; no credentials. Tested against the provider-local Worker; no production CI integration or whole-answer guarantee. 固定架空例で開発工程の判定ゲートを試せます。
 
 **Web69 — [Try PASS, FAIL and UNKNOWN together](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#try):** Run three selected checks on one fictional report, then try your own public source, connect MCP, or report usage voluntarily. Browser-local, explicit execution; no new telemetry. [Planned pricing and interest](https://verify.aiinfralab.dev/pricing.html): Free beta unchanged; Pro/Team/API tiers are proposals only. No purchases or billing.
