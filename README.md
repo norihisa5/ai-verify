@@ -2,6 +2,10 @@
 
 **Check quotes, numbers and dates before delivering AI work.**
 
+**AI INFRA LAB · Project 001 | CEO: Sakamoto Norihisa.**
+
+We build tools for trustworthy AI workflows, starting with deterministic checks against supplied source text.
+
 **Official website / 公式サイト:** [English](https://verify.aiinfralab.dev/en/#try) · [日本語](https://verify.aiinfralab.dev/#try). The existing site and MCP endpoint remain available; use the current connection guide for MCP. 既存の接続先は変更していません。
 
 **Web49 — input-format recovery:** The browser form identifies invalid check item numbers and leaves the batch unchecked. Lower bounds, approximations and ranges (e.g. `44,900+`) are not supported numeric fields. Keep the complete expression as a quotation for literal agreement only, or review manually. The engine and public MCP contract are unchanged.
@@ -12,7 +16,7 @@
 
 For AI-written articles, reports and release notes, use AI VERIFY as a small source-check step immediately before publishing or delivering each revision. Compare up to 12 selected quotations or complete anchored numeric/date fields against supplied public or fictional source text. Review mismatches and unknowns, revise the draft rather than the source, and run a separate check.
 
-**[Try in your browser](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#try)** · [日本語](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/#try) · [When should an AI call it?](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call)
+**[Try in your browser](https://verify.aiinfralab.dev/en/#try)** · [日本語](https://verify.aiinfralab.dev/#try) · [When should an AI call it?](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call)
 
 **公開・提出前の原文照合。** AIが作った記事・レポート・リリースノートの指定引用・数値・日付を、取得済みの公開原文と照合。不一致・未確認は文脈を見て成果物を修正し、別の照合で再確認します。
 
