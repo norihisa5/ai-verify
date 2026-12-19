@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Web65 — [12 agent tool-choice and abstention probes](https://verify.aiinfralab.dev/guides/agent-choice-eval.html):** Copy fictional tasks into a permitted connected AI without naming a tool; inspect actual calls, item statuses and unchecked scope. The eight prescribed calls passed provider-local Worker tests; four no-call boundary scenarios are authored expectations, not model results. Download the [structured cases](https://verify.aiinfralab.dev/guides/agent-choice-eval.json). AIの照合呼出・見送りを12の架空課題で確認するガイドです。実際のモデルの自動呼出率は未測定。
+
 **Web64 — [Check required warning wording](https://verify.aiinfralab.dev/required-text.html):** A separate browser-local helper compares 1–12 human-selected exact warnings against a supplied source and draft. It distinguishes literal presence, missing in the draft and missing in the source. Edit and run again. No guarantee of context, completeness, paraphrase or truth; no new MCP tool or input transmission. 原文から選んだ重要な注意文が下書きにそのまま存在するかを確認します。意味・網羅性は保証しません。
 
 **Web63 — Identify ambiguous numeric/date anchors:** The browser now shows up to four candidate positions from normalized source text when a selected field has a missing or repeated anchor. Candidates remain unverified; narrow the source boundary and run a separate check. [Guide](https://verify.aiinfralab.dev/connect.html#anchor-diagnostics). 数値・日付の前後指定が曖昧な場合、候補位置をブラウザ内で表示し、手動で絞り込んで再照合します。候補は未照合です。
