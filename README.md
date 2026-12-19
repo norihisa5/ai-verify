@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Web61: Try the wrong-month example:** [English](https://verify.aiinfralab.dev/en/?example=monthly&utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?example=monthly&utm_source=github#try). Opens a prepared fictional report; run the check to see April fail (81 vs 18) and May pass (81 vs 81). No signup, verification-input transmission or automatic verification. 月別の数値取り違えをすぐ体験できます。リンクは架空例を入力するだけで、照合は明示操作です。
+
 **Check quotes, numbers and dates before delivering AI work.**
 
 **New: reproducible monthly-field check (Web60) / 月別数値の照合例.** Try this fictional source in the [browser](https://verify.aiinfralab.dev/en/#try) or send the JSON below as the arguments of `verify_source_text` after connecting ([MCP quickstart](https://verify.aiinfralab.dev/connect.html#curl-quickstart)). No signup for the browser; remote MCP sends the public/fictional input to the server.
