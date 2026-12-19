@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Web64 — [Check required warning wording](https://verify.aiinfralab.dev/required-text.html):** A separate browser-local helper compares 1–12 human-selected exact warnings against a supplied source and draft. It distinguishes literal presence, missing in the draft and missing in the source. Edit and run again. No guarantee of context, completeness, paraphrase or truth; no new MCP tool or input transmission. 原文から選んだ重要な注意文が下書きにそのまま存在するかを確認します。意味・網羅性は保証しません。
+
 **Web63 — Identify ambiguous numeric/date anchors:** The browser now shows up to four candidate positions from normalized source text when a selected field has a missing or repeated anchor. Candidates remain unverified; narrow the source boundary and run a separate check. [Guide](https://verify.aiinfralab.dev/connect.html#anchor-diagnostics). 数値・日付の前後指定が曖昧な場合、候補位置をブラウザ内で表示し、手動で絞り込んで再照合します。候補は未照合です。
 
 **Directory update:** [mcpHQ](https://mcphq.org/) accepted AI VERIFY ([catalog entry](https://github.com/mcpHQ/awesome-mcp-servers/blob/main/catalog/ai-agents-and-memory.md)). Listing is not certification, installation or evidence of production use.
