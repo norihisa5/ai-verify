@@ -4,6 +4,8 @@
 
 **AI INFRA LAB · Project 001 | CEO: Sakamoto Norihisa.**
 
+**Business inquiries / お問い合わせ:** [contact@aiinfralab.dev](mailto:contact@aiinfralab.dev). Please do not send confidential material, source text, or credentials.
+
 We build tools for trustworthy AI workflows, starting with deterministic checks against supplied source text.
 
 **Official website / 公式サイト:** [English](https://verify.aiinfralab.dev/en/#try) · [日本語](https://verify.aiinfralab.dev/#try). The existing site and MCP endpoint remain available; use the current connection guide for MCP. 既存の接続先は変更していません。
