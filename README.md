@@ -1,5 +1,9 @@
 # AI VERIFY
 
+**Web69 — [Try PASS, FAIL and UNKNOWN together](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#try):** Run three selected checks on one fictional report, then try your own public source, connect MCP, or report usage voluntarily. Browser-local, explicit execution; no new telemetry. [Planned pricing and interest](https://verify.aiinfralab.dev/pricing.html): Free beta unchanged; Pro/Team/API tiers are proposals only. No purchases or billing.
+
+**Web68 — [Export a status-only revision summary](https://verify.aiinfralab.dev/revision-compare.html):** Download a summary of manually paired results without source, values, excerpts, source fingerprint, IDs or timestamps; unsigned, not new verification.
+
 **Web66 — [Compare verification revisions](https://verify.aiinfralab.dev/revision-compare.html):** Compare two separate, unsigned AI VERIFY result JSON records with the same normalized source fingerprint and engine version. Confirm the same intended item order manually. See newly passing, no longer passing, changed and unresolved selected items. Browser-local comparison only; no new verification, authenticity or truth guarantee, no input upload or new MCP tool. 修正前後の記録を比較できます。同じ対象・順番は手動確認が必要です。
 
 **Web65 — [12 agent tool-choice and abstention probes](https://verify.aiinfralab.dev/guides/agent-choice-eval.html):** Copy fictional tasks into a permitted connected AI without naming a tool; inspect actual calls, item statuses and unchecked scope. The eight prescribed calls passed provider-local Worker tests; four no-call boundary scenarios are authored expectations, not model results. Download the [structured cases](https://verify.aiinfralab.dev/guides/agent-choice-eval.json). AIの照合呼出・見送りを12の架空課題で確認するガイドです。実際のモデルの自動呼出率は未測定。
