@@ -1,5 +1,9 @@
 # AI VERIFY
 
+**Web63 — Identify ambiguous numeric/date anchors:** The browser now shows up to four candidate positions from normalized source text when a selected field has a missing or repeated anchor. Candidates remain unverified; narrow the source boundary and run a separate check. [Guide](https://verify.aiinfralab.dev/connect.html#anchor-diagnostics). 数値・日付の前後指定が曖昧な場合、候補位置をブラウザ内で表示し、手動で絞り込んで再照合します。候補は未照合です。
+
+**Directory update:** [mcpHQ](https://mcphq.org/) accepted AI VERIFY ([catalog entry](https://github.com/mcpHQ/awesome-mcp-servers/blob/main/catalog/ai-agents-and-memory.md)). Listing is not certification, installation or evidence of production use.
+
 **Web62 — Recheck revised numeric and date values:** In the monthly example below, revise the April value to 18 orders and run again. The browser displays the previous FAIL, revised value marked unchecked until a new run, and the new PASS with a separate verification ID. Reference comparison requires identical supplied source, item order and anchors; changing the source or check structure clears it. No persistent history or new transmission. 数値・日付の修正前後の判定を表示します。原文・対象指定が同じ場合のみ。実際の成果物の修正や真偽を保証しません。
 
 **Web61: Try the wrong-month example:** [English](https://verify.aiinfralab.dev/en/?example=monthly&utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?example=monthly&utm_source=github#try). Opens a prepared fictional report; run the check to see April fail (81 vs 18) and May pass (81 vs 81). No signup, verification-input transmission or automatic verification. 月別の数値取り違えをすぐ体験できます。リンクは架空例を入力するだけで、照合は明示操作です。
