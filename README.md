@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Web75 — [Public-source review trial](https://verify.aiinfralab.dev/guides/public-source-pilot.html):** Engine 0.4.5-beta adds bounded complete abbreviated English dates and four exact multiword units (no conversion; cross-format abbreviated dates remain UNKNOWN). Try a provider-authored public NASA excerpt: revise one wrong distance and keep an unsupported date UNKNOWN. No customer adoption or truth guarantee.
+
 **Web74 — [Optional workflow feedback note](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&via=github):** After trying one public-source task, describe the use case, friction, comparison with your normal process, and potential reuse. The optional note is assembled locally, can be copied after review, and is not submitted automatically. The existing anonymous category-only report stays separate.
 
 **Web73/72 — [Browser-first CI guide and fictional two-gate cases](https://verify.aiinfralab.dev/guides/ci-gate.html):** No-install starting point for three source-check outcomes plus five illustrative evidence/action-policy cases. Policy outcomes are mock values, not external integration or action authorization. No actions are executed.
