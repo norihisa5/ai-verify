@@ -2,6 +2,26 @@
 
 **Check quotes, numbers and dates before delivering AI work.**
 
+**New: reproducible monthly-field check (Web60) / 月別数値の照合例.** Try this fictional source in the [browser](https://verify.aiinfralab.dev/en/#try) or send the JSON below as the arguments of `verify_source_text` after connecting ([MCP quickstart](https://verify.aiinfralab.dev/connect.html#curl-quickstart)). No signup for the browser; remote MCP sends the public/fictional input to the server.
+
+```json
+{
+  "public_or_synthetic": true,
+  "text": "April: 18 orders.\nMay: 81 orders.",
+  "checks": [
+    {"type":"number","expected":"18 orders","before":"May:","after":"."},
+    {"type":"number","expected":"81 orders","before":"May:","after":"."},
+    {"type":"number","expected":"81","before":"May:","after":"orders."}
+  ]
+}
+```
+
+Provider-side hosted test (2026-12-19, engine 0.4.4-beta): FAIL / PASS / UNKNOWN. Both complete-field checks point to `May: 81 orders.`; the third splits off the unit. Adding another `May: 18 orders.` makes the original May boundary ambiguous and returns UNKNOWN. Check the actual `checks` array and evidence; the overall result is not a whole-report verdict. These are fictional test results, not customer usage.
+
+Web60: after completing a browser check, explicitly choose the MCP replay option to preview/copy the same request JSON; review it and save it as `request.json` before running the documented curl command. No automatic sending. Public/fictional only.
+
+架空資料で4月18件・5月81件を照合。5月18件はFAIL、5月81件はPASS、単位を外した数値はUNKNOWN。月の前後指定が重複すればUNKNOWNです。原文を変えず下書きを直して再照合してください。Web60ではブラウザの結果から同じMCP依頼JSONを明示的にコピーできます。真偽や意味は保証しません。
+
 **AI INFRA LAB · Project 001 | CEO: Sakamoto Norihisa.**
 
 **Business inquiries / お問い合わせ:** [contact@aiinfralab.dev](mailto:contact@aiinfralab.dev). Please do not send confidential material, source text, or credentials.
