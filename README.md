@@ -1,5 +1,7 @@
 # AI VERIFY
 
+**Web66 — [Compare verification revisions](https://verify.aiinfralab.dev/revision-compare.html):** Compare two separate, unsigned AI VERIFY result JSON records with the same normalized source fingerprint and engine version. Confirm the same intended item order manually. See newly passing, no longer passing, changed and unresolved selected items. Browser-local comparison only; no new verification, authenticity or truth guarantee, no input upload or new MCP tool. 修正前後の記録を比較できます。同じ対象・順番は手動確認が必要です。
+
 **Web65 — [12 agent tool-choice and abstention probes](https://verify.aiinfralab.dev/guides/agent-choice-eval.html):** Copy fictional tasks into a permitted connected AI without naming a tool; inspect actual calls, item statuses and unchecked scope. The eight prescribed calls passed provider-local Worker tests; four no-call boundary scenarios are authored expectations, not model results. Download the [structured cases](https://verify.aiinfralab.dev/guides/agent-choice-eval.json). AIの照合呼出・見送りを12の架空課題で確認するガイドです。実際のモデルの自動呼出率は未測定。
 
 **Web64 — [Check required warning wording](https://verify.aiinfralab.dev/required-text.html):** A separate browser-local helper compares 1–12 human-selected exact warnings against a supplied source and draft. It distinguishes literal presence, missing in the draft and missing in the source. Edit and run again. No guarantee of context, completeness, paraphrase or truth; no new MCP tool or input transmission. 原文から選んだ重要な注意文が下書きにそのまま存在するかを確認します。意味・網羅性は保証しません。
