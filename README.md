@@ -2,6 +2,8 @@
 
 **Check quotes, numbers and dates before delivering AI work.**
 
+**Official website / 公式サイト:** [English](https://verify.aiinfralab.dev/en/#try) · [日本語](https://verify.aiinfralab.dev/#try). The existing site and MCP endpoint remain available; use the current connection guide for MCP. 既存の接続先は変更していません。
+
 **Web49 — input-format recovery:** The browser form identifies invalid check item numbers and leaves the batch unchecked. Lower bounds, approximations and ranges (e.g. `44,900+`) are not supported numeric fields. Keep the complete expression as a quotation for literal agreement only, or review manually. The engine and public MCP contract are unchanged.
 
 **Web49更新：** 非対応の数値表記を含む入力の問題項目番号を表示し、未照合を明示。下限・近似・範囲は記号を削らず、引用として文字列を照合するか手動で確認してください。意味・大小関係は保証しません。
