@@ -28,6 +28,8 @@ Free public beta. No signup or AI connection for the browser check; verification
 
 This public repository contains documentation and fictional examples. The verification engine is private; this is not an open-source engine release. Real-work savings and repeat use remain unverified.
 
+**Community beta / コミュニティでのβ募集:** [AI VERIFY on AI Lounge](https://ai.lounge.ai/@aiinfralab/ai-verify) · [Try one task and volunteer feedback](https://ai.lounge.ai/beta?tab=submit#b-a82ae9b8-4d0f-49ef-9dce-ffb4db58cb21). Try one public-source or fictional workflow; no confidential material. Participation is voluntary and listing does not demonstrate actual usage. 無料βの実務フィードバック募集を公開しました。掲載・募集通知は実利用の証拠ではありません。
+
 ## Choose your AI
 
 | AI client | Available setup |
@@ -166,7 +168,7 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 [Latest public beta updates / 最新の更新内容](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#updates) — Web release 18 added unsigned check records to both remote tools: request fingerprint, source-text hash, counts and explicit zero-check outcomes. A check record is not proof of truth or source authenticity. No record lookup or storage is provided. 公開MCPの照合記録を追加しました。入力・原文のハッシュ、検査件数、未検査の区別を返します。署名付き証明ではありません。
 
 
-**Web release 20 (2026-12-17):** Both public MCP tools may now return a `quote_repair` advisory for a failed quotation: an actual nearby text candidate and its source offsets, when a bounded lexical search finds a sufficiently distinct match. Ambiguous or weak matches are not suggested. The result remains FAIL; revise and recheck separately. This is not a semantic or factual check, ; browser advisory candidates were added later in Web release 26. [Repair guide](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#repair).
+**Web release 20 (2026-12-17):** Both public MCP tools may now return a `quote_repair` advisory for a failed quotation: an actual nearby text candidate and its source offsets, when a bounded lexical search finds a sufficiently distinct match. Ambiguous or weak matches are not suggested. The result remains FAIL; revise and recheck separately. This is not a semantic or factual check; browser advisory candidates were added later in Web release 26. [Repair guide](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#repair).
 
 公開MCP版20では、不一致の引用に対し、原文に実在する修正候補を返せるようになりました。曖昧な候補は出さず、判定はFAILのままです。修正・再照合は別操作です。ブラウザにも版26で限定候補と明示操作の再照合を追加しました。
 
@@ -182,9 +184,9 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 
 A limited provider-side Claude Code 2.1.352/Linux check saved the configuration and fetched the public tool list with a one-process legacy handshake. The default remote probe/list timed out on December 18. A fresh local configuration on Linux/Claude Code 2.1.352 returned Connected twice using default settings on December 19 JST; debug confirmed HTTP connection and tools capability. The earlier timeout cause remains unresolved. Chat-driven calls, ZIP imports and third-party workflows are unverified. See [connection diagnostics](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#claude-status); normal approvals and TLS checks remain enabled.
 
-Independent listings are confirmed at [AIAnytime](https://mcp.aianytime.net/s/ai-verify/), [Better Than HTML](https://betterthanhtml.com/mcp-registry.html), [Sitecube](https://sitecube.com/site/ai-verify-web-beta.pointypivot1024.chatgpt.site), [mcptest.io](https://mcptest.io/servers/ai-verify/), [TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=23211) and [Toolgrep](https://toolgrep.com/p/ai-verify). The [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify) (`io.github.norihisa5/ai-verify`, `0.4.4-beta`) was verified active on December 19, 2026 JST. Other submissions remain under review. Registry listing is not safety certification. Listing does not establish client installation or external usage.
+Independent listings are confirmed at [AIAnytime](https://mcp.aianytime.net/s/ai-verify/), [Better Than HTML](https://betterthanhtml.com/mcp-registry.html), [Sitecube](https://sitecube.com/site/ai-verify-web-beta.pointypivot1024.chatgpt.site), [mcptest.io](https://mcptest.io/servers/ai-verify/), [TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=23211) [Toolgrep](https://toolgrep.com/p/ai-verify) and [Wever Labs](https://weverlabs.com/directory/listings/dir_0efda62fc200d97e256612e73fd5921ffaeb9ff7b0400c9f7af0cd1d17f7c0c1/). The [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify) (`io.github.norihisa5/ai-verify`, `0.4.4-beta`) was verified active on December 19, 2026 JST. Other submissions remain under review. Registry listing is not safety certification. Listing does not establish client installation or external usage.
 
-Claude Codeは12月19日の新規設定・既定方式で2回Connectedを確認。以前の限定条件での一覧取得に加えた接続確認で、会話内呼出・第三者実務は未確認です。独立6媒体に加え、2026年12月19日に公式MCP Registryに登録済み（active）と確認しました。他の申請は審査待ちです。掲載は実機導入・安全性認証・実利用を意味しません。
+Claude Codeは12月19日の新規設定・既定方式で2回Connectedを確認。以前の限定条件での一覧取得に加えた接続確認で、会話内呼出・第三者実務は未確認です。独立7媒体に加え、2026年12月19日に公式MCP Registryに登録済み（active）と確認しました。他の申請は審査待ちです。掲載は実機導入・安全性認証・実利用を意味しません。
 
 **Web release 25:** The public English/Japanese introduction and guides focus on pre-publication quote checks, starting with public source text already in hand. Correct the quotation and recheck; compare total effort with your current method. No engine, tool, processing, limit or ZIP changes. This is a positioning hypothesis, with no measured adoption or time-saving claim. [Shared release history](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#updates).
 
