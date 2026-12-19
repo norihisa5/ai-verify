@@ -1,5 +1,9 @@
 # AI VERIFY
 
+**Web74 — [Optional workflow feedback note](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&via=github):** After trying one public-source task, describe the use case, friction, comparison with your normal process, and potential reuse. The optional note is assembled locally, can be copied after review, and is not submitted automatically. The existing anonymous category-only report stays separate.
+
+**Web73/72 — [Browser-first CI guide and fictional two-gate cases](https://verify.aiinfralab.dev/guides/ci-gate.html):** No-install starting point for three source-check outcomes plus five illustrative evidence/action-policy cases. Policy outcomes are mock values, not external integration or action authorization. No actions are executed.
+
 **Web71 — [Proposed hosted credit calculation](https://verify.aiinfralab.dev/pricing.html):** Reserve selected items; the illustrative proposal consumes PASS and FAIL, releases UNKNOWN, and considers a hard cap instead of automatic overages. Current free beta unchanged. No purchases, production metering or billing.
 
 **Web70 — [Selected-field CI gate example](https://verify.aiinfralab.dev/guides/ci-gate.html):** Download a Node.js example with five exit codes: PASS 0, FAIL 1, UNKNOWN 2, missing required scope 3, error 4. Offline simulation, or explicit calls to public MCP with fixed fictional input; no credentials. Tested against the provider-local Worker; no production CI integration or whole-answer guarantee. 固定架空例で開発工程の判定ゲートを試せます。
