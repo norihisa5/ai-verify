@@ -1,5 +1,23 @@
 # AI VERIFY
 
+**GitHub Actions — reusable selected-source gate (experimental, 2026-12-20).** Add this step *after* checkout and Node.js 22+ setup in a manually triggered workflow on a trusted branch, after reviewing both the action and your request JSON. Pin the reviewed commit:
+
+```yaml
+- uses: norihisa5/ai-verify@49168cee9cced3baa066a06f0fafb6a0231af0b1
+  with:
+    request-file: verification/request.json
+    required-count: "1"
+    public-only: "true"
+```
+
+Save this fictional example as `verification/request.json` to start:
+
+```json
+{"public_or_synthetic":true,"text":"Fictional release: 18 orders.","checks":[{"type":"quote","expected":"Fictional release: 18 orders."}]}
+```
+
+[Review the action source](https://github.com/norihisa5/ai-verify/blob/49168cee9cced3baa066a06f0fafb6a0231af0b1/action.yml). It sends only the explicitly chosen public/fictional JSON to the hosted beta, compares the selected checks and returns exit 0 for PASS, 1 for FAIL, 2 for UNKNOWN, 3 for unchecked scope, 4 for errors. Do not use for secrets, personal/private material, untrusted PRs or as automatic publication approval. Sixteen provider-local tests passed; GitHub-hosted runner and third-party adoption have not yet been verified. No engine source, new tracking or billing. [Optional beta feedback](https://github.com/norihisa5/ai-verify/issues/1). 日本語：公開・架空原文の指定項目を手動実行する試験的なGitHub Actionを公開しました。ローカル試験のみ実施済み。外部導入・GitHub実機運用・原文の真偽は未確認です。
+
 **RAG citation binding — tested two-source fixture (2026-12-20).** Resolve each citation ID to the specific retrieved source/chunk before calling `verify_source_text`. A quote found in another source does not validate attribution. This is a caller-side pattern, not an installed or tested R2R adapter.
 
 Fictional request A:
