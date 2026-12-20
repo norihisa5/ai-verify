@@ -1,5 +1,19 @@
 # AI VERIFY
 
+## Start here — browser, agents and recurring checks (Web97)
+
+[Try free, no signup](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try) · [Client setup](https://verify.aiinfralab.dev/connect.html#downloads) · [Latest changes](https://verify.aiinfralab.dev/connect.html#updates) · [Planned paid pilot](https://verify.aiinfralab.dev/pricing.html#pilot).
+
+AI VERIFY compares selected quotes, complete numeric fields (including units), and dates against source text you already have. A number anywhere in a source is not enough: select the intended field with its surrounding anchors. This is useful when a current month's report accidentally repeats another month's figure. Compare, correct the draft, and recheck separately. [Fictional monthly CSV example](https://verify.aiinfralab.dev/guides/csv-monthly-check.html) · [Manual GitHub Actions gate, provider-tested](https://verify.aiinfralab.dev/guides/ci-gate.html#github-action). No source fetching, truth or whole-answer guarantees. The browser processes inputs locally; remote MCP processes public/fictional inputs on the server.
+
+**Web97 (2026-12-20):** recurring public-source workflow and [paid-pilot interest inquiry](https://verify.aiinfralab.dev/pricing.html#pilot). Proposed Pro ¥1,980/month, Team ¥9,800/month from; availability and final terms are undecided. Inquiry is neither a purchase, contract nor charge. 280/280 provider automated tests passed. No confirmed paid customers or independent real-work adoption claimed.
+
+**Web96:** [Optional usage measurement](https://verify.aiinfralab.dev/en/#browser-usage) / [日本語](https://verify.aiinfralab.dev/#browser-usage), off by default. Consenting browsers send only a random ID, broad channel and visit/check completion; hashed daily counts, withdrawal/delete controls, lazy 35-UTC-date retention and QA separation. No input or verification result is transmitted. Production provider QA: no measurement row before consent, 1 QA browser with 2 checks after consent, no measurement rows after withdrawal. These are not user counts or external adoption. [Privacy](docs/PRIVACY.md).
+
+**Web94–95:** addressed stale UI states and scrolling after an independent fictional-sample feedback report. The revised input is unchecked until a new result; the prior verdict is reference only. Provider production QA completed eight consecutive English edit-and-recheck runs; not proof for every browser or external real-work adoption. **Web93:** aligned the agent and Markdown/discovery documentation with Web92 PDF import. Engine and remote tool contracts unchanged.
+
+日本語：対象期間や項目の取り違えも、原文の前後・単位を指定して確認できます。継続業務の無料試用と、有料パイロットの利用意向を募集しています（請求・購入・契約なし）。
+
 ## Remote MCP server — quick setup
 
 AI VERIFY is a hosted Model Context Protocol (MCP) server. No local build or API key is required for its free public beta. This repository is its public documentation and examples, not the private engine source.
@@ -264,7 +278,7 @@ We are looking for the first **five people**, working individually or in a team,
 
 ## Privacy
 
-The browser demo has no analytics tag, input upload, or app-side persistent storage. The hosting provider still serves the page and may keep access logs. The public MCP beta processes requests on a server; its platform log retention has not been established. See [privacy and results](docs/PRIVACY.md).
+The browser demo has no third-party analytics tag or verification input upload/persistent verification history. Web96 adds off-by-default browser measurement with a local random ID, coarse channel, and visit/completed-check signals after consent; see the privacy document. The hosting provider still serves the page and may keep access logs. The public MCP beta processes requests on a server; its platform log retention has not been established. See [privacy and results](docs/PRIVACY.md).
 
 ## 日本語
 
