@@ -6,7 +6,13 @@ Independent functional assessment by BeyondGlobal / 0XCON (20 December 2026; AI 
 
 BeyondGlobal / 0XCONによる独立機能評価（2026年12月20日、AI VERIFYエンジンv0.4.6-beta）。架空資料を用いた1つのブラウザ内の作業で、確定した選択項目の判定8件すべてが期待結果と一致し、この限定範囲の誤PASS・誤FAILは各0件でした。曖昧な日付はUNKNOWNのままでした。限定的な機能評価であり、セキュリティ監査・認証・包括的な精度評価・本番利用の準備状況や時短効果の証明ではありません。
 
-## Start here — browser, agents and recurring checks (Web110)
+## Start here — browser, agents and recurring checks (Web111)
+
+**Web111 (2026-12-20):** [Choose the MCP tool by input](https://verify.aiinfralab.dev/connect.html#tool-choice). `verify_draft_quotes` scans explicit outer double-quoted spans in a supplied draft against supplied source text (maximum 12); it does not inspect unquoted numbers or dates. `verify_source_text` checks 1–12 explicitly selected fields, including complete numeric fields or dates with both required anchors. Missing required fields are invalid input; supported, well-formed but ambiguous checks may return UNKNOWN. No call without source text and permission; do not check the same item twice or send secrets. Use a selected-field call if all intended items, including quotes, are explicitly selected. Existing tool names, input schemas, annotations and engine are unchanged. Provider regression: 319/319; autonomous tool choice by external agents has not been independently verified.
+
+日本語：原文と引用符付きの下書きから引用候補を自動抽出する場合は `verify_draft_quotes`、明示した引用・数値・日付を1〜12件照合する場合は `verify_source_text`（数値・日付には前後のアンカー必須）を使用します。原文や利用許可がなければ呼び出さず、同じ項目の二重照合や秘密情報の送信は避けます。既存のツール名・入力仕様・注釈・エンジンは変更なし。独立したエージェントの自動選択の正しさは未確認です。
+
+**Listing update:** [Glama](https://glama.ai/mcp/connectors/io.github.norihisa5/ai-verify) was confirmed as a public connector listing on December 20. Listing is not certification or external usage. / Glamaの公開掲載を確認しました。安全性認証・利用実績の証明ではありません。
 
 **Web110 (2026-12-20):** [Compare two result records](https://verify.aiinfralab.dev/revision-compare.html), then optionally open the existing English/Japanese workflow feedback note in a separate tab. Fixed choices include internal document-handling restrictions, unsupported formats/check types, and the need for independent review. The link carries no comparison data. All responses are optional; no automatic submission, new tracking, payment or offer of independent assessment. Provider automated regression: 308/308.
 
