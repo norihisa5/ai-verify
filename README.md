@@ -1,5 +1,11 @@
 # AI VERIFY
 
+## Independent functional assessment / 独立機能評価
+
+Independent functional assessment by BeyondGlobal / 0XCON (20 December 2026; AI VERIFY engine v0.4.6-beta). In one fictional browser workflow, all eight finalized selected-field outcomes matched the expected outcomes, with zero false PASS and zero false FAIL in that limited set. An ambiguous date remained UNKNOWN. This was a limited functional evaluation, not a security audit, certification, comprehensive accuracy assessment, or evidence of production readiness or time savings.
+
+BeyondGlobal / 0XCONによる独立機能評価（2026年12月20日、AI VERIFYエンジンv0.4.6-beta）。架空資料を用いた1つのブラウザ内の作業で、確定した選択項目の判定8件すべてが期待結果と一致し、この限定範囲の誤PASS・誤FAILは各0件でした。曖昧な日付はUNKNOWNのままでした。限定的な機能評価であり、セキュリティ監査・認証・包括的な精度評価・本番利用の準備状況や時短効果の証明ではありません。
+
 ## Start here — browser, agents and recurring checks (Web105)
 
 **Web105 (2026-12-20):** [Review changes after a correction](https://verify.aiinfralab.dev/revision-compare.html). Load the fictional pair, confirm the same intended items and compare. Previously PASS items that become FAIL or UNKNOWN are highlighted separately from remaining unresolved items; a repaired item does not imply the revision is clean. This is a browser-local comparison of unsigned records, not a new verification, whole-document verdict or release authorization. Status-only JSON v1 and pairing requirements remain unchanged. Provider regression: 296/296.
