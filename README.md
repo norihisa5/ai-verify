@@ -1,5 +1,11 @@
 # AI VERIFY
 
+**Web85 — [Source preparation links](https://verify.aiinfralab.dev/en/#url-guide) / [日本語](https://verify.aiinfralab.dev/#url-guide) (2026-12-20):** Direct links open the optional public-URL prompt and [text/CSV/TSV reader](https://verify.aiinfralab.dev/en/#source-file-panel). See the [release history](https://verify.aiinfralab.dev/connect.html#updates). The browser does not fetch URLs itself. No change to the two remote MCP tools or billing.
+
+**Web84 — Easier source preparation:** Optionally include the original AI answer or draft (up to 20,000 characters) in a prompt for a browsing-enabled AI in a separate conversation. Import public or fictional UTF-8 TXT/MD/CSV/TSV as literal text, preserving delimiters; no table interpretation or formula execution. Review retrieved text and original claims before checking. AI VERIFY does not fetch URLs, parse PDFs, or send or save these browser inputs.
+
+**Web83 — [Optional 14-day trial notes](https://verify.aiinfralab.dev/trial.html?lang=en) / [日本語](https://verify.aiinfralab.dev/trial.html):** Record preparation/checking time and friction on day 0, around days 3–7 and around day 14. Distinguish real work from practice and no use. Local manual records and optional sharing only, no automatic submission or customer adoption claim.
+
 ## Hosted MCP server — setup / 接続手順
 
 AI VERIFY is a remote Model Context Protocol (MCP) server for read-only deterministic checks of selected quotes, full numeric fields and dates against supplied public source text. The server is already hosted; this repository contains documentation and examples, not the private server implementation. No local server build is needed.
