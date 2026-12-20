@@ -1,5 +1,19 @@
 # AI VERIFY
 
+## Remote MCP server — quick setup
+
+AI VERIFY is a hosted Model Context Protocol (MCP) server. No local build or API key is required for its free public beta. This repository is its public documentation and examples, not the private engine source.
+
+- **MCP endpoint:** `https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp`
+- **Transport:** Streamable HTTP; authentication: none.
+- **Read-only tools:** `verify_source_text`, `verify_draft_quotes`.
+- **Install/connect:** Add the endpoint in your MCP-compatible client as a remote HTTP server. For Claude Code: `claude mcp add --transport http ai-verify https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp`, then `claude mcp list`.
+- **Test:** Call `verify_source_text` with `{"public_or_synthetic":true,"text":"The fictional plan costs 3000 yen.","checks":[{"type":"quote","expected":"The fictional plan costs 3000 yen."}]}`. Expect PASS. Changing only the expected quote to 30000 yen gives FAIL. Our hosted beta QA on 2026-12-20 returned 1 PASS and 1 FAIL for these two selected variants (engine 0.4.6-beta).
+- **Full setup and protocol examples:** [MCP quickstart](docs/MCP_BETA.md) · [client setup](https://verify.aiinfralab.dev/connect.html#downloads) · [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify).
+
+Use public or fictional input only. The remote server processes submitted text; selected-field agreement is not source authenticity, truth or whole-document verification. No third-party adoption is claimed.
+
+
 **GitHub Actions — reusable selected-source gate (experimental, 2026-12-20).** Add this step *after* checkout and Node.js 22+ setup in a manually triggered workflow on a trusted branch, after reviewing both the action and your request JSON. Pin the reviewed commit:
 
 ```yaml
