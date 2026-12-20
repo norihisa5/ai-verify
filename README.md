@@ -14,6 +14,8 @@ AI VERIFY is a hosted Model Context Protocol (MCP) server. No local build or API
 Use public or fictional input only. The remote server processes submitted text; selected-field agreement is not source authenticity, truth or whole-document verification. No third-party adoption is claimed.
 
 
+**Web91 — long draft quotation selection (2026-12-20).** [Browser demo](https://verify.aiinfralab.dev/en/#draft-quotes) · [日本語](https://verify.aiinfralab.dev/#draft-quotes). Preview up to 200 explicit quotations, suggest up to 12 with digits or currency signs first, and review the remaining unchecked candidates. A provider-operated browser test with 15 fictional candidates checked 12 and left 3 unchecked. A possible quotation-mark, ligature or soft-hyphen difference is an advisory on a returned source candidate; FAIL remains FAIL. The engine and remote MCP limits are unchanged. Not evidence of an external user or PDF ingestion.
+
 **GitHub Actions — reusable selected-source gate (experimental, 2026-12-20).** Add this step *after* checkout and Node.js 22+ setup in a manually triggered workflow on a trusted branch, after reviewing both the action and your request JSON. Pin the reviewed commit:
 
 ```yaml
