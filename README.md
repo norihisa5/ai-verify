@@ -1,5 +1,23 @@
 # AI VERIFY
 
+**RAG citation binding — tested two-source fixture (2026-12-20).** Resolve each citation ID to the specific retrieved source/chunk before calling `verify_source_text`. A quote found in another source does not validate attribution. This is a caller-side pattern, not an installed or tested R2R adapter.
+
+Fictional request A:
+
+```json
+{"public_or_synthetic":true,"text":"Release A\nRetry window: 30 seconds.\n","checks":[{"type":"quote","expected":"Retry window: 60 seconds."},{"type":"number","before":"Retry window:","after":".","expected":"60 seconds"}]}
+```
+
+Fictional request B:
+
+```json
+{"public_or_synthetic":true,"text":"Release B\nRetry window: 60 seconds.\n","checks":[{"type":"quote","expected":"Retry window: 60 seconds."},{"type":"number","before":"Retry window:","after":".","expected":"60 seconds"}]}
+```
+
+Observed hosted Web beta v0.4.6-beta: A FAIL/FAIL, B PASS/PASS; a separate 30-second quote check against A passed. Provider-run synthetic tests, not external usage. Keep caller-owned source ID, revision/content hash, quote and verified location together (B starts at Unicode code-point offset 10, exclusive end 35). Missing source: UNKNOWN at the caller; do not substitute another source. Repeated matches need span disambiguation. Check literal fields only, not entailment, source authenticity, freshness or correct ID mapping. Public/fictional inputs only. [Try in the browser](https://verify.aiinfralab.dev/en/#try).
+
+日本語：引用元を固定して別々に照合する架空例。引用元の取得・IDの対応確認・表示位置の管理は呼出側で実施。外部RAG連携済みではありません。
+
 **Web89 — [Public-source CI quickstart ZIP / 公開原文CI導入キット](https://verify.aiinfralab.dev/guides/ci-gate.html#quickstart).** Two fictional before/after requests, an explicit public-only reusable Node.js CLI, and a manual GitHub Actions template. Verified against the provider-local Worker in a fresh test repository: initial exit 1; revised exit 0. No secrets, automatic publication or billing. GitHub-hosted runner and third-party adoption remain unverified.
 
 **Web88 — [Try a release-note check directly](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try) / [日本語](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try).** No signup or MCP setup. Run the prefilled fictional example to see two mismatches and one unverified date, then try a public source from your own next release. Feedback is optional. Selected-field matching only; no new tracking, production billing or remote-tool change.
