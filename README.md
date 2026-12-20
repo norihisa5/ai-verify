@@ -1,5 +1,8 @@
 # AI VERIFY
 
+**Web88 — [Try a release-note check directly](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try) / [日本語](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try).** No signup or MCP setup. Run the prefilled fictional example to see two mismatches and one unverified date, then try a public source from your own next release. Feedback is optional. Selected-field matching only; no new tracking, production billing or remote-tool change.
+
+
 **Web87 — [Public regression fixtures v1.0.0 / 公開テストセット](https://verify.aiinfralab.dev/guides/public-fixtures.html).** 24 provider-authored fictional target checks (6 quotes, 10 numeric fields, 8 dates), browser-local replay and downloadable JSON for manual MCP replay. Observed 22/24 target agreement; two sign/unit cases are UNKNOWN instead of target FAIL. No independent accuracy, customer data, automatic CI, or tool contract change.
 
 
