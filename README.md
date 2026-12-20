@@ -1,5 +1,11 @@
 # AI VERIFY
 
+## Report number & arithmetic check (Web114, 2026-12-21)
+
+[Try the free browser-local report checker](https://verify.aiinfralab.dev/report-arithmetic.html?utm_source=github). Select two draft numbers in the same unit and scale; independently check a reported total, difference, percentage change or share, optionally matching both operands to supplied source text with unique anchors. Source match and arithmetic are separate verdicts. No automatic extraction, source fetching, accounting assurance, semantic or truth checking, or new MCP tool. Public or fictional inputs only, browser-local. Provider regression: 375/375; fictional browser correction/recheck confirmed. This addition has not been independently assessed.
+
+[AIレポートの数値・計算検証（無料Web β）](https://verify.aiinfralab.dev/report-arithmetic.html?utm_source=github)。同一単位・スケールの2つの指定値から合計・差・増減率・構成比を検算し、任意で原文照合。原文一致と計算整合を別々に判定します。公開・架空資料のみ、ブラウザ内処理。自動抽出・単位換算・真偽・意味・会計監査・新しいMCPツールは対象外。追加機能の第三者評価・顧客導入実績は未確認です。
+
 ## Independent functional assessment / 独立機能評価
 
 Independent functional assessment by BeyondGlobal / 0XCON (20 December 2026; AI VERIFY engine v0.4.6-beta). In one fictional browser workflow, all eight finalized selected-field outcomes matched the expected outcomes, with zero false PASS and zero false FAIL in that limited set. An ambiguous date remained UNKNOWN. This was a limited functional evaluation, not a security audit, certification, comprehensive accuracy assessment, or evidence of production readiness or time savings.
