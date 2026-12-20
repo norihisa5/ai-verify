@@ -1,6 +1,10 @@
 # AI VERIFY
 
-## Start here — browser, agents and recurring checks (Web104)
+## Start here — browser, agents and recurring checks (Web105)
+
+**Web105 (2026-12-20):** [Review changes after a correction](https://verify.aiinfralab.dev/revision-compare.html). Load the fictional pair, confirm the same intended items and compare. Previously PASS items that become FAIL or UNKNOWN are highlighted separately from remaining unresolved items; a repaired item does not imply the revision is clean. This is a browser-local comparison of unsigned records, not a new verification, whole-document verdict or release authorization. Status-only JSON v1 and pairing requirements remain unchanged. Provider regression: 296/296.
+
+日本語：修正前PASSからFAIL・UNKNOWNへ変化した項目を強調し、未解決項目を明示します。架空例で修正と別項目の悪化を確認できます。新規照合・文書全体の承認ではありません。
 
 **Web104 (2026-12-20):** [Run and save the fixed fictional test results](https://verify.aiinfralab.dev/guides/public-fixtures.html). Download an unsigned machine-readable self-run record after executing the 24 provider-authored cases locally. It includes target and actual outcomes, reason codes, dataset/engine versions and hashes. The two known target differences remain visible (22/24 target agreement, 2 differences, 0 execution errors in provider QA). No source text, verification IDs, timestamps, personal identifiers, new telemetry or automatic submission. Not an independent evaluation, security certification or production readiness claim. Provider regression: 293/293.
 
