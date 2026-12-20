@@ -1,0 +1,104 @@
+name: AI VERIFY selected-source gate
+description: Check manually selected public or synthetic quotes, numbers and dates against supplied text via the AI VERIFY public beta.
+inputs:
+  request-file:
+    description: Relative path to a reviewed public or synthetic JSON request inside the caller workspace.
+    required: true
+  required-count:
+    description: Expected number of selected checks, an integer from 1 to 12.
+    required: true
+  public-only:
+    description: Set to 'true' only for public or fictional inputs; no secrets, personal or private data.
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Verify selected fields (Node.js 22+)
+      shell: bash
+      env:
+        AI_VERIFY_FILE: ${{ inputs.request-file }}
+        AI_VERIFY_COUNT: ${{ inputs.required-count }}
+        AI_VERIFY_PUBLIC_ONLY: ${{ inputs.public-only }}
+      run: |
+        node --input-type=module <<'NODE'
+        import {createHash} from 'node:crypto';
+        import {readFile,stat,realpath} from 'node:fs/promises';
+        import {resolve,relative,isAbsolute,extname} from 'node:path';
+        export const endpoint='https://verify.aiinfralab.dev/api/mcp';
+        const tool='verify_source_text', protocol='2025-11-25';
+        const hash=x=>createHash('sha256').update(x).digest('hex');
+        const ordered=x=>Array.isArray(x)?x.map(ordered):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,ordered(x[k])])):x;
+        const requestHash=args=>hash(JSON.stringify(ordered({tool,arguments:args})));
+        const summary=(status,exitCode,counts=null)=>({gate:status,exit_code:exitCode,selected_counts:counts,all_claims_checked:false,scope:'Selected fields only. Unselected content, truth, meaning and source authenticity are not verified.'});
+        const countsOf=arr=>Object.fromEntries(['pass','fail','unknown'].map(s=>[s,arr.filter(c=>c.status===s).length]));
+        // Validate the exact sent request, expected item count/order/types and receipt.
+        // An unsigned receipt is a consistency check, not a proof of origin.
+        export function classify(args,result,requiredCount=3){
+         const bad=()=>summary('error_or_invalid_result',4);
+         if(!Number.isInteger(requiredCount)||requiredCount<1||requiredCount>12||!args||!Array.isArray(args.checks)||args.checks.length!==requiredCount)return summary('unchecked_scope',3);
+         const v=result?.structuredContent,r=v?.receipt, checks=v?.checks;
+         if(result?.isError!==false||v?.execution_mode!=='hosted'||v?.provenance!=='caller_supplied_text_unverified'||!Array.isArray(checks)||!r||
+          r.format!=='ai-verify-receipt/1'||r.tool!==tool||r.engine_version!==v.version||r.all_claims_checked!==false||
+          r.request_hash_encoding!=='sha256_utf8_json_sorted_keys_v1'||r.request_sha256!==requestHash(args)||r.supplied_source_sha256!==hash(args.text))return bad();
+         if(checks.length!==args.checks.length||r.checked_count!==checks.length)return summary('unchecked_scope',3);
+         if(!checks.every((c,i)=>c&&c.type===args.checks[i].type&&['pass','fail','unknown'].includes(c.status)))return bad();
+         const counts=countsOf(checks), status=counts.fail?'fail':counts.unknown?'unknown':'pass';
+         const outcome=counts.fail?'mismatch':counts.unknown?'unverified':'matched_selected_checks';
+         if(v.status!==status||r.outcome!==outcome||!Object.keys(counts).every(s=>r[s]===counts[s]))return bad();
+         return summary(status, status==='pass'?0:status==='fail'?1:2,counts);
+        }
+        export async function callHosted(args,requiredCount,fetchImpl=fetch){
+         let n=0;
+         async function rpc(method,params={},notification=false){
+          const id=++n;
+          const res=await fetchImpl(endpoint,{method:'POST',redirect:'error',signal:AbortSignal.timeout(15000),
+           headers:{'Content-Type':'application/json','Accept':'application/json, text/event-stream','MCP-Protocol-Version':protocol},
+           body:JSON.stringify({jsonrpc:'2.0',...(notification?{}:{id}),method,params})});
+          if(!res.ok)throw Error('http_error');
+          if(notification){if(res.status!==202)throw Error('notification_error');return;}
+          if(!/^application\/json(?:;|$)/i.test(res.headers.get('content-type')||''))throw Error('response_type');
+          const b=await res.json();if(b.jsonrpc!=='2.0'||b.id!==id||b.error||!b.result)throw Error('rpc_error');return b.result;
+         }
+         try{
+          const init=await rpc('initialize',{protocolVersion:protocol,capabilities:{},clientInfo:{name:'ai-verify-fixed-ci-gate',version:'1.0.0'}});
+          if(init.protocolVersion!==protocol||init.serverInfo?.name!=='ai-verify-public')throw Error('wrong_server');
+          await rpc('notifications/initialized',{},true);
+          const list=await rpc('tools/list');if(!list.tools?.some(t=>t.name===tool))throw Error('missing_tool');
+          return classify(args,await rpc('tools/call',{name:tool,arguments:args}),requiredCount);
+         }catch{return summary('error_or_invalid_result',4);}
+        }
+        const scope='Selected fields only; unselected claims, source authenticity, meaning and truth unverified.';
+        const result=(gate,exit_code)=>({gate,exit_code,selected_counts:null,all_claims_checked:false,scope});
+        const keys=(v,k)=>v&&typeof v==='object'&&!Array.isArray(v)&&Object.keys(v).sort().join('|')===k.slice().sort().join('|');
+        const str=(v,max)=>typeof v==='string'&&v.isWellFormed()&&!!v.trim()&&Array.from(v).length<=max;
+        export async function runPublicGate(args,count,ack,fetchImpl=fetch){
+         if(ack!==true||!Number.isInteger(count)||count<1||count>12)return result('error_or_invalid_result',4);
+         if(!keys(args,['public_or_synthetic','text','checks'])||args.public_or_synthetic!==true||!str(args.text,60000)||!Array.isArray(args.checks))return result('error_or_invalid_result',4);
+         if(args.checks.length!==count)return result('unchecked_scope',3);
+         if(!args.checks.every(c=> c?.type==='quote'?keys(c,['type','expected'])&&str(c.expected,1000):['date','number'].includes(c?.type)&&keys(c,['type','expected','before','after'])&&['expected','before','after'].every(k=>str(c[k],120))))return result('error_or_invalid_result',4);
+         if(Buffer.byteLength(JSON.stringify(args),'utf8')>260000)return result('error_or_invalid_result',4);
+         // The user-provided count is not an assessment of whole-document coverage.
+         const checked=await callHosted(args,count,fetchImpl);
+         return {...checked,scope};
+        }
+        
+        export async function runAction(env,fetchImpl=fetch){
+         const invalid=()=>result('error_or_invalid_result',4);
+         if(env.AI_VERIFY_PUBLIC_ONLY!=='true'||!/^([1-9]|1[0-2])$/.test(env.AI_VERIFY_COUNT||'')||!env.GITHUB_WORKSPACE||!env.AI_VERIFY_FILE||isAbsolute(env.AI_VERIFY_FILE)||extname(env.AI_VERIFY_FILE)!=='.json')return invalid();
+         try{
+          const base=await realpath(env.GITHUB_WORKSPACE);
+          const path=await realpath(resolve(base,env.AI_VERIFY_FILE));
+          const rel=relative(base,path);
+          if(!rel||isAbsolute(rel)||rel==='..'||rel.startsWith('../')||rel.startsWith('..\\'))return invalid();
+          const info=await stat(path);
+          if(!info.isFile()||info.size>260000)return invalid();
+          const buf=await readFile(path);
+          if(buf.length>260000)return invalid();
+          return await runPublicGate(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(buf)),Number(env.AI_VERIFY_COUNT),true,fetchImpl);
+         }catch{return invalid()}
+        }
+        
+        const checked=await runAction(process.env);
+        console.log(JSON.stringify(checked));
+        process.exitCode=checked.exit_code;
+        NODE
