@@ -1,5 +1,42 @@
 # AI VERIFY
 
+## Hosted MCP server — setup / 接続手順
+
+AI VERIFY is a remote Model Context Protocol (MCP) server for read-only deterministic checks of selected quotes, full numeric fields and dates against supplied public source text. The server is already hosted; this repository contains documentation and examples, not the private server implementation. No local server build is needed.
+
+- **Endpoint:** `https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp`
+- **Transport:** Streamable HTTP (remote, not stdio).
+- **Authentication:** none for the public beta; no AI VERIFY API key or payment signup.
+- **Tools:** `verify_source_text` and `verify_draft_quotes`.
+- **Setup:** [client instructions](https://verify.aiinfralab.dev/connect.html#downloads) · [MCP protocol examples](docs/MCP_BETA.md) · [public privacy notice](https://verify.aiinfralab.dev/plugin-privacy.html).
+- **Registry:** [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify).
+
+Add the endpoint as a remote HTTP MCP server in a compatible client, connect, and inspect the discovered tools. For Claude Code (review under your usual approvals):
+
+```sh
+claude mcp add --transport http ai-verify https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
+claude mcp list
+```
+
+Call `verify_source_text` with these fictional tool arguments:
+
+```json
+{
+  "public_or_synthetic": true,
+  "text": "The fictional plan costs 3000 yen.",
+  "checks": [{"type":"quote","expected":"The fictional plan costs 3000 yen."}]
+}
+```
+
+Expected: PASS for the selected quote. Change 3000 to 30000 in the expected quotation to exercise FAIL. Inspect actual tool output; setup instructions and listings alone do not prove client integration or customer adoption. Public/fictional inputs only; remote calls send them to the server. No URL retrieval, truth, meaning, attribution or source-authenticity guarantee; UNKNOWN is unverified. No production SLA or billing.
+
+[Browser-local free beta](https://verify.aiinfralab.dev/en/#try) · [Public-source workflow](https://verify.aiinfralab.dev/guides/public-source-pilot.html) · [Optional 14-day trial notes](https://verify.aiinfralab.dev/trial.html?lang=en) (no automatic submission).
+
+日本語：AI VERIFYは公開原文と指定した引用・数値・日付を照合するホスト型MCPサーバーです。対応クライアントに上記URLをリモートHTTPとして登録します。実装本体は非公開、文書リポジトリから自前で起動する必要はありません。公開資料・架空例のみ。真偽や意味は保証しません。
+
+---
+
+
 **Web75 — [Public-source review trial](https://verify.aiinfralab.dev/guides/public-source-pilot.html):** Engine 0.4.5-beta adds bounded complete abbreviated English dates and four exact multiword units (no conversion; cross-format abbreviated dates remain UNKNOWN). Try a provider-authored public NASA excerpt: revise one wrong distance and keep an unsupported date UNKNOWN. No customer adoption or truth guarantee.
 
 **Web74 — [Optional workflow feedback note](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&via=github):** After trying one public-source task, describe the use case, friction, comparison with your normal process, and potential reuse. The optional note is assembled locally, can be copied after review, and is not submitted automatically. The existing anonymous category-only report stays separate.
