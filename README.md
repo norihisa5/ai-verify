@@ -1,5 +1,8 @@
 # AI VERIFY
 
+**Web87 — [Public regression fixtures v1.0.0 / 公開テストセット](https://verify.aiinfralab.dev/guides/public-fixtures.html).** 24 provider-authored fictional target checks (6 quotes, 10 numeric fields, 8 dates), browser-local replay and downloadable JSON for manual MCP replay. Observed 22/24 target agreement; two sign/unit cases are UNKNOWN instead of target FAIL. No independent accuracy, customer data, automatic CI, or tool contract change.
+
+
 **Web86 — [CSV monthly report check / CSV月次報告の照合](https://verify.aiinfralab.dev/guides/csv-monthly-check.html).** Try a fixed fictional CSV with an incorrect month-specific number, revise the expected value, and recheck against the same source. Download the initial and revised requests for manual replay. Literal anchored comparison only; not a spreadsheet parser, formula engine, automated CI integration, or whole-report guarantee. Public MCP tools are unchanged.
 
 
