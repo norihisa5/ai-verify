@@ -1,6 +1,10 @@
 # AI VERIFY
 
-## Start here — browser, agents and recurring checks (Web103)
+## Start here — browser, agents and recurring checks (Web104)
+
+**Web104 (2026-12-20):** [Run and save the fixed fictional test results](https://verify.aiinfralab.dev/guides/public-fixtures.html). Download an unsigned machine-readable self-run record after executing the 24 provider-authored cases locally. It includes target and actual outcomes, reason codes, dataset/engine versions and hashes. The two known target differences remain visible (22/24 target agreement, 2 differences, 0 execution errors in provider QA). No source text, verification IDs, timestamps, personal identifiers, new telemetry or automatic submission. Not an independent evaluation, security certification or production readiness claim. Provider regression: 293/293.
+
+日本語：固定24件の結果を端末内でJSON保存できます。目標・実測・理由・版・ハッシュを含み、既知の2差分も隠しません。署名なしの自己実行記録であり独立評価・認証ではありません。
 
 **Web103 (2026-12-20):** [Optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en) / [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja). The local-only optional note now includes expected work frequency and whether the proposed Pro plan at ¥1,980/month would be worthwhile, including conditions, no interest and unsure. Review and copy only; no automatic send, storage, new tracking, order, contract or charge. Anonymous count-only reporting remains separate. Provider regression: 291/291. No paid plan is available.
 
