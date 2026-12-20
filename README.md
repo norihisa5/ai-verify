@@ -1,6 +1,12 @@
 # AI VERIFY
 
-## Start here — browser, agents and recurring checks (Web97)
+## Start here — browser, agents and recurring checks (Web99)
+
+**Web99 (2026-12-20):** [Discuss a recurring paid pilot](https://verify.aiinfralab.dev/pricing.html#pilot). The optional inquiry asks for workflow, frequency, current method and whether proposed Pro at ¥1,980/month would be worthwhile (yes, conditional, no or unsure). Not a purchase, contract or charge; no confidential source text. Provider regression: 281/281 passed. No new engine, billing or tracking changes.
+
+**Web98:** [One AI VERIFY service](https://verify.aiinfralab.dev/pricing.html#one-service) from AI INFRA LAB. Future rechecking and arithmetic verification are feature candidates within a common plan and allowance, not separate subscriptions. Neither planned features nor paid subscriptions are available to purchase.
+
+日本語：AI VERIFYはひとつのサービス。再照合・計算検証等は追加機能候補です。月額1,980円の仮案への反応は任意で、購入・契約・請求ではありません。
 
 [Try free, no signup](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try) · [Client setup](https://verify.aiinfralab.dev/connect.html#downloads) · [Latest changes](https://verify.aiinfralab.dev/connect.html#updates) · [Planned paid pilot](https://verify.aiinfralab.dev/pricing.html#pilot).
 
