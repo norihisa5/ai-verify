@@ -1,5 +1,11 @@
 # AI VERIFY
 
+## Recurring report QA (Web116, 2026-12-21)
+
+[Try the free browser-local repeatable review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github). Check selected quotes, numbers and dates, exact required wording and an optional two-number calculation together; explicitly download and restore a conditions JSON file, then rerun and compare manually paired items on the same source and conditions. The file includes literal anchors and required wording, not the full source/draft or selected draft values. Results remain in browser memory; no input transmission or automatic save. Public or fictional data only. No automatic extraction, semantic completeness, overall approval, or new MCP tool. Provider regression: 393/393; fictional correction and new calculation mismatch reproduced in preview. This addition has not been independently assessed.
+
+[繰り返しレポート検証（無料Web β）](https://verify.aiinfralab.dev/review-set.html?utm_source=github)。指定した引用・数値・日付、必須文言、任意の2値計算をまとめて確認し、条件JSONを明示的に保存・読込。同じ原文・条件・手動対応の項目を再検証し比較します。条件ファイルにはアンカー断片・必須文言が含まれ、原文全文・下書き全文・指定下書き値は含みません。ブラウザ内処理・自動保存なし、公開・架空のみ。自動抽出、意味・網羅性、総合承認、新しいMCPツールは対象外。追加機能の第三者評価・顧客導入実績は未確認です。
+
 ## Report number & arithmetic check (Web114, 2026-12-21)
 
 [Try the free browser-local report checker](https://verify.aiinfralab.dev/report-arithmetic.html?utm_source=github). Select two draft numbers in the same unit and scale; independently check a reported total, difference, percentage change or share, optionally matching both operands to supplied source text with unique anchors. Source match and arithmetic are separate verdicts. No automatic extraction, source fetching, accounting assurance, semantic or truth checking, or new MCP tool. Public or fictional inputs only, browser-local. Provider regression: 375/375; fictional browser correction/recheck confirmed. This addition has not been independently assessed.
