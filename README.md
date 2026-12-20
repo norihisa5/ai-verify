@@ -1,5 +1,8 @@
 # AI VERIFY
 
+**Web86 — [CSV monthly report check / CSV月次報告の照合](https://verify.aiinfralab.dev/guides/csv-monthly-check.html).** Try a fixed fictional CSV with an incorrect month-specific number, revise the expected value, and recheck against the same source. Download the initial and revised requests for manual replay. Literal anchored comparison only; not a spreadsheet parser, formula engine, automated CI integration, or whole-report guarantee. Public MCP tools are unchanged.
+
+
 **Web85 — [Source preparation links](https://verify.aiinfralab.dev/en/#url-guide) / [日本語](https://verify.aiinfralab.dev/#url-guide) (2026-12-20):** Direct links open the optional public-URL prompt and [text/CSV/TSV reader](https://verify.aiinfralab.dev/en/#source-file-panel). See the [release history](https://verify.aiinfralab.dev/connect.html#updates). The browser does not fetch URLs itself. No change to the two remote MCP tools or billing.
 
 **Web84 — Easier source preparation:** Optionally include the original AI answer or draft (up to 20,000 characters) in a prompt for a browsing-enabled AI in a separate conversation. Import public or fictional UTF-8 TXT/MD/CSV/TSV as literal text, preserving delimiters; no table interpretation or formula execution. Review retrieved text and original claims before checking. AI VERIFY does not fetch URLs, parse PDFs, or send or save these browser inputs.
