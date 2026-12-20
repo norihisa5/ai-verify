@@ -1,0 +1,52 @@
+name: AI VERIFY public action smoke test (provider QA)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-demo:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Prepare fictional mismatch
+        shell: bash
+        run: |
+          node -e 'if(Number(process.versions.node.split(".")[0])<22)process.exit(1)'
+          mkdir -p "$GITHUB_WORKSPACE/verification"
+          cat > "$GITHUB_WORKSPACE/verification/request.json" <<'JSON'
+          {"public_or_synthetic":true,"text":"Fictional release. April: 18 orders. Published: 2026-12-19.","checks":[{"type":"quote","expected":"Fictional release."},{"type":"number","expected":"81 orders","before":"April:","after":". Published:"},{"type":"date","expected":"2026-12-19","before":"Published:","after":"."}]}
+          JSON
+      - name: Run the published action (expected mismatch)
+        id: mismatch
+        continue-on-error: true
+        uses: norihisa5/ai-verify@49168cee9cced3baa066a06f0fafb6a0231af0b1
+        with:
+          request-file: verification/request.json
+          required-count: "3"
+          public-only: "true"
+      - name: Require nonzero then correct the expected number only
+        if: steps.mismatch.outcome == 'failure'
+        shell: bash
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync,writeFileSync} from 'node:fs';
+          const file=process.env.GITHUB_WORKSPACE+'/verification/request.json';
+          const req=JSON.parse(readFileSync(file,'utf8'));
+          req.checks[1].expected='18 orders';
+          writeFileSync(file,JSON.stringify(req));
+          NODE
+      - name: Reject an unexpected pass
+        if: steps.mismatch.outcome != 'failure'
+        shell: bash
+        run: exit 1
+      - name: Run the same published action (expected match)
+        uses: norihisa5/ai-verify@49168cee9cced3baa066a06f0fafb6a0231af0b1
+        with:
+          request-file: verification/request.json
+          required-count: "3"
+          public-only: "true"
+      - name: Summarize scope
+        shell: bash
+        run: |
+          printf '%s\n' 'Provider QA: fictional source only. Inspect both action logs for exact mismatch (exit 1; 1 FAIL, 2 PASS) and corrected match (exit 0; 3 PASS). No external use or whole-document verification is established.' >> "$GITHUB_STEP_SUMMARY"
