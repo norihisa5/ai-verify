@@ -1,6 +1,10 @@
 # AI VERIFY
 
-## Start here — browser, agents and recurring checks (Web100)
+## Start here — browser, agents and recurring checks (Web101)
+
+**Web101 (2026-12-20):** [Try all three outcomes](https://verify.aiinfralab.dev/en/#try) / [日本語](https://verify.aiinfralab.dev/#try). After checking a public or fictional passage, open “Share only test outcomes (optional)” to preview and copy a minimal summary with selected counts, check types, reason codes and engine version. No source text, values, excerpts, source hash, verification ID or timestamp; nothing is submitted automatically. Existing detailed records remain available separately. Editing clears the current summary until a fresh check. Provider regression: 289/289; provider browser QA tested both languages and production English. Not evidence of independent usage.
+
+日本語：照合後の任意の簡易共有で判定・件数・種類・理由・エンジン版のみをコピーできます。原文・ハッシュ・ID・時刻なし、自動送信なし。
 
 **Web100 (2026-12-20):** [Optional 14-day trial diary](https://verify.aiinfralab.dev/trial.html?lang=en) / [日本語](https://verify.aiinfralab.dev/trial.html). Download the existing v1 diary JSON locally and restore it explicitly next time (8 KiB max, validation before replacement). Compare measured time for the same review scope, including preparation, checking, correction and recheck. Practice and actual work stay separate; timing differences are not proof of productivity or adoption. No diary submission, automatic persistence, tracking additions, billing or engine/MCP changes. Provider regression: 285/285; provider browser QA confirmed local download and restore, and production restore.
 
