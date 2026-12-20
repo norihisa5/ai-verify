@@ -1,6 +1,10 @@
 # AI VERIFY
 
-## Start here — browser, agents and recurring checks (Web99)
+## Start here — browser, agents and recurring checks (Web100)
+
+**Web100 (2026-12-20):** [Optional 14-day trial diary](https://verify.aiinfralab.dev/trial.html?lang=en) / [日本語](https://verify.aiinfralab.dev/trial.html). Download the existing v1 diary JSON locally and restore it explicitly next time (8 KiB max, validation before replacement). Compare measured time for the same review scope, including preparation, checking, correction and recheck. Practice and actual work stay separate; timing differences are not proof of productivity or adoption. No diary submission, automatic persistence, tracking additions, billing or engine/MCP changes. Provider regression: 285/285; provider browser QA confirmed local download and restore, and production restore.
+
+日本語：14日間の任意試用記録を端末内で保存・復元し、同じ確認対象で準備から再照合までの実測時間を比較できます。送信・課金はありません。
 
 **Web99 (2026-12-20):** [Discuss a recurring paid pilot](https://verify.aiinfralab.dev/pricing.html#pilot). The optional inquiry asks for workflow, frequency, current method and whether proposed Pro at ¥1,980/month would be worthwhile (yes, conditional, no or unsure). Not a purchase, contract or charge; no confidential source text. Provider regression: 281/281 passed. No new engine, billing or tracking changes.
 
