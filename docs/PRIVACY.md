@@ -42,3 +42,10 @@ Please report a reproducible problem with a short fictional example, the expecte
 Separately from optional browser measurement, the Worker counts successful HTML GET deliveries by UTC day. The table stores only the date and count; no browser ID, IP address, user agent, referrer, URL/query, input or cookie is stored in this aggregate. There is no additional client analytics request. Reloads, bots and operator QA may be included, and cached visits may be missed. This is an operational delivery count, not measured human PV, unique visitors, check completions or customer usage. Normal hosting/access logs remain separate. Missing aggregate rows are not evidence of zero traffic.
 
 任意同意のブラウザ計測とは別に、Workerが正常返却したHTMLのGET配信数をUTC日別に集計します。日付と件数だけを保存し、ブラウザID・IP・UA・参照元・URL/クエリ・入力内容・Cookieはこの集計に保存しません。追加のブラウザ計測通信なし。再読込・ボット・運営確認が含まれ、キャッシュ経由を取りこぼす場合があります。人のPV・人数・照合完了・顧客利用ではありません。ホスティングの通常ログは別です。欠落行を0アクセスと見なしません。
+
+
+## Fixed media-category HTML delivery counts (Web113) / 固定媒体カテゴリ別HTML配信数
+
+Separately from the original daily total, links with the exact allowlisted `utm_source` categories `mcp-directory`, `ai-lounge`, `github`, `tool-directory`, and `community` are counted by UTC day and fixed category. Missing, duplicate or unrecognized tags count as `unknown`. No raw URL, query, referrer, IP address, browser identifier, user-agent, input or cookie is stored in the aggregate. Counts describe tagged HTML deliveries, including bots, reloads and operator QA, not verified sources, people, or conversions; cached deliveries may be missed. Category totals start at deployment, without historical backfill. No extra browser analytics request; optional consent-based measurement remains separate.
+
+従来の日別合計とは別に、紹介リンクの固定媒体カテゴリのみをUTC日別に集計します。タグなし・重複・許可外は不明。URL/クエリ原文・参照元・IP・ブラウザID・UA・入力・Cookieは集計に保存しません。タグ付きHTML配信の参考値であり、ボット・再読込・運営確認を含み、キャッシュ経由を取りこぼす場合があります。実際の参照元・人数・成約ではなく、過去分の遡及なし。追加ブラウザ通信なし、任意同意の利用計測とは別です。
