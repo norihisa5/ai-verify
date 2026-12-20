@@ -14,6 +14,8 @@ AI VERIFY is a hosted Model Context Protocol (MCP) server. No local build or API
 Use public or fictional input only. The remote server processes submitted text; selected-field agreement is not source authenticity, truth or whole-document verification. No third-party adoption is claimed.
 
 
+**Web92 — PDF page import and FAQ sync (2026-12-20).** [Import a public PDF or text file](https://verify.aiinfralab.dev/en/#source-file-panel) · [日本語](https://verify.aiinfralab.dev/#source-file-panel). Import one selected text-bearing page of a public or fictional PDF (8 MiB max) in the browser, review extracted text, then explicitly apply it to the source field. UTF-8 TXT/MD/CSV/TSV are also supported. No OCR, scanned-only or encrypted PDF support, automatic URL fetching, or MCP/API file ingestion. Use the separate [URL preparation prompt](https://verify.aiinfralab.dev/en/#url-guide) with your browsing-enabled AI and review its retrieved source. Provider QA: 267 automated tests passed; Chrome extracted a fictional Japanese PDF in preview and production, verified the selected quote in preview (PASS), and rejected an empty PDF without overwriting the source. Not external adoption. No engine, billing, or remote tool changes. 日本語FAQ・英語FAQ・導入ガイドを実際の機能に合わせて更新しました。
+
 **Web91 — long draft quotation selection (2026-12-20).** [Browser demo](https://verify.aiinfralab.dev/en/#draft-quotes) · [日本語](https://verify.aiinfralab.dev/#draft-quotes). Preview up to 200 explicit quotations, suggest up to 12 with digits or currency signs first, and review the remaining unchecked candidates. A provider-operated browser test with 15 fictional candidates checked 12 and left 3 unchecked. A possible quotation-mark, ligature or soft-hyphen difference is an advisory on a returned source candidate; FAIL remains FAIL. The engine and remote MCP limits are unchanged. Not evidence of an external user or PDF ingestion.
 
 **GitHub Actions — reusable selected-source gate (experimental, 2026-12-20).** Add this step *after* checkout and Node.js 22+ setup in a manually triggered workflow on a trusted branch, after reviewing both the action and your request JSON. Pin the reviewed commit:
@@ -65,7 +67,7 @@ Observed hosted Web beta v0.4.6-beta: A FAIL/FAIL, B PASS/PASS; a separate 30-se
 
 **Web85 — [Source preparation links](https://verify.aiinfralab.dev/en/#url-guide) / [日本語](https://verify.aiinfralab.dev/#url-guide) (2026-12-20):** Direct links open the optional public-URL prompt and [text/CSV/TSV reader](https://verify.aiinfralab.dev/en/#source-file-panel). See the [release history](https://verify.aiinfralab.dev/connect.html#updates). The browser does not fetch URLs itself. No change to the two remote MCP tools or billing.
 
-**Web84 — Easier source preparation:** Optionally include the original AI answer or draft (up to 20,000 characters) in a prompt for a browsing-enabled AI in a separate conversation. Import public or fictional UTF-8 TXT/MD/CSV/TSV as literal text, preserving delimiters; no table interpretation or formula execution. Review retrieved text and original claims before checking. AI VERIFY does not fetch URLs, parse PDFs, or send or save these browser inputs.
+**Web84 — Easier source preparation:** Optionally include the original AI answer or draft (up to 20,000 characters) in a prompt for a browsing-enabled AI in a separate conversation. Import public or fictional UTF-8 TXT/MD/CSV/TSV as literal text, preserving delimiters; no table interpretation or formula execution. Review retrieved text and original claims before checking. At Web84, AI VERIFY did not fetch URLs or parse PDFs; browser inputs were not sent or saved. See Web92 for local PDF import.
 
 **Web83 — [Optional 14-day trial notes](https://verify.aiinfralab.dev/trial.html?lang=en) / [日本語](https://verify.aiinfralab.dev/trial.html):** Record preparation/checking time and friction on day 0, around days 3–7 and around day 14. Distinguish real work from practice and no use. Local manual records and optional sharing only, no automatic submission or customer adoption claim.
 
@@ -176,7 +178,7 @@ For AI-written articles, reports and release notes, use AI VERIFY as a small sou
 
 **公開・提出前の原文照合。** AIが作った記事・レポート・リリースノートの指定引用・数値・日付を、取得済みの公開原文と照合。不一致・未確認は文脈を見て成果物を修正し、別の照合で再確認します。
 
-Free public beta. No signup or AI connection for the browser check; verification inputs are processed in the page. Use public or fictional text only. Remote MCP tools process inputs on a server. Literal matching normalizes whitespace and Unicode NFC; it does not verify truth, meaning, attribution or source authenticity. No URL/PDF retrieval. Connecting a tool does not automatically check every answer.
+Free public beta. No signup or AI connection for the browser check; verification inputs are processed in the page. Use public or fictional text only. Remote MCP tools process inputs on a server. Literal matching normalizes whitespace and Unicode NFC; it does not verify truth, meaning, attribution or source authenticity. No automatic URL fetching; the browser supports local import of one text-bearing PDF page, while remote MCP requires supplied source text. Connecting a tool does not automatically check every answer.
 
 [Check, correct and recheck a quotation](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-ai-quotes.html) · [Try a release-note review](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/release-note-check.html) · [Optional AI setup](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)
 
@@ -248,7 +250,7 @@ Compare the full task with your current method: browser Find, your existing asse
 - Numeric/date fields: uniquely identifying surrounding text; each expected value and boundary up to 120 characters.
 - Include units, currency, signs, and scale in the value. Arbitrary unit conversion is not supported.
 - Dates require year, month, and day. Missing years are not inferred.
-- URL/PDF retrieval, source authenticity, and semantic fact checking are not supported.
+- Automatic URL fetching, OCR, remote MCP PDF ingestion, source authenticity, and semantic fact checking are not supported. The browser demo supports selected-page local PDF import.
 
 The browser demo uses `execution_mode: "browser_local"`. Hosted results use `"hosted"`. A local browser result does not show that a hosted API request was made. Verification IDs and hashes are not evidence that a source is authentic.
 
@@ -272,7 +274,7 @@ The browser demo has no analytics tag, input upload, or app-side persistent stor
 
 **[無料Web体験版はこちら](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)**。ログイン不要でブラウザ内で処理し、入力原文をAI VERIFYサーバーへ送信しません。βでは公開資料・架空サンプルのみをお使いください。
 
-PASSは原文との一致を表し、情報の真偽・意味・出典の真正性を保証しません。UNKNOWNは確認済みとして扱えません。数値には単位・通貨を含め、対象の直前・直後の文字列を指定します。URL・PDFからの原文取得や任意の単位換算は未対応です。
+PASSは原文との一致を表し、情報の真偽・意味・出典の真正性を保証しません。UNKNOWNは確認済みとして扱えません。数値には単位・通貨を含め、対象の直前・直後の文字列を指定します。URLからの自動取得、OCR、MCPでのPDF読み込み、任意の単位換算は未対応です。Web体験版では文字情報がある公開PDFの指定1ページを端末内で読み込めます（8 MiBまで）。
 
 [使うAIを選ぶ・導入手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)から、ChatGPT・Claude・Claude Code・Copilot CLI・Gemini CLI向けの配布ファイルと接続方法を確認できます。ChatGPT用は手動追加βパッケージ、他のAI用は設定・手順ZIPです。ZIP取込や会話内実呼出は未確認です。限定的なClaude Code接続確認と掲載状況は下記を参照してください。接続だけで全回答を自動検査するものではありません。
 
@@ -282,7 +284,7 @@ PASSは原文との一致を表し、情報の真偽・意味・出典の真正�
 
 AIで記事・提案書・比較表・学習メモを作り、公開情報を見直している方を募集しています。個人・法人、職種は問いません。まず5名のいつもの作業で、入力準備・再確認まで含めて手間が減るか、別の日にも使いたいか、使いにくい点を確かめたいと考えています。[GitHubのβ参加・不具合報告フォーム](https://github.com/norihisa5/ai-verify/issues)で、公開できる用途や感想を受け付けています。[X @kinshicho555](https://x.com/kinshicho555?s=11)の募集投稿への返信、または利用可能なDMでも相談できます。原文や機密情報の送付は不要です。
 
-AI INFRA LAB · Project 001 · Engine 0.4.4-beta
+AI INFRA LAB · Project 001 · Engine 0.4.6-beta
 
 
 ## Use an already connected AI / 接続済みのAIから依頼する
