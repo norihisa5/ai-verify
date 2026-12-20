@@ -6,7 +6,19 @@ Independent functional assessment by BeyondGlobal / 0XCON (20 December 2026; AI 
 
 BeyondGlobal / 0XCONによる独立機能評価（2026年12月20日、AI VERIFYエンジンv0.4.6-beta）。架空資料を用いた1つのブラウザ内の作業で、確定した選択項目の判定8件すべてが期待結果と一致し、この限定範囲の誤PASS・誤FAILは各0件でした。曖昧な日付はUNKNOWNのままでした。限定的な機能評価であり、セキュリティ監査・認証・包括的な精度評価・本番利用の準備状況や時短効果の証明ではありません。
 
-## Start here — browser, agents and recurring checks (Web105)
+## Start here — browser, agents and recurring checks (Web110)
+
+**Web110 (2026-12-20):** [Compare two result records](https://verify.aiinfralab.dev/revision-compare.html), then optionally open the existing English/Japanese workflow feedback note in a separate tab. Fixed choices include internal document-handling restrictions, unsupported formats/check types, and the need for independent review. The link carries no comparison data. All responses are optional; no automatic submission, new tracking, payment or offer of independent assessment. Provider automated regression: 308/308.
+
+日本語：比較完了後、利用頻度・課題・仮料金への意向を任意で記録できます。社内資料の取扱い制約、未対応形式・項目、独立評価の必要性を選択可能。比較結果を送信せず、任意の共有のみです。提供・契約・課金を約束するものではありません。
+
+**Web109 (2026-12-20):** [Next-review checklist](https://verify.aiinfralab.dev/revision-compare.html). After manually confirming same-item pairing, generate an optional local Markdown checklist: previously PASS items now FAIL or UNKNOWN first, then remaining unresolved items with fixed suggestions. No raw text, checked values, IDs, hashes or recorded timestamps. Unsigned records only; not a new verification, audit or release decision. Provider regression: 305/305.
+
+日本語：旧PASSがFAIL・UNKNOWNに変化した項目を優先する端末内チェックリストを作成できます。原文・署名・自動承認なし。
+
+**Web108 (2026-12-20):** [Fictional investment research review practice](https://verify.aiinfralab.dev/guides/research-review.html). Practice checking, correcting and rechecking selected quotes, numeric fields and dates; unresolved items remain UNKNOWN. Provider-authored fictional example, not investment advice, independent evaluation or evidence of customer use.
+
+**Web107 (2026-12-20):** [Optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en) / [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja). Review and copy the local fixed-field note, or explicitly open an optional email draft addressed to the business contact. The site does not send the email; review before manually sending. Do not include confidential source material. No new tracking or billing; anonymous count-only reporting remains separate.
 
 **Web105 (2026-12-20):** [Review changes after a correction](https://verify.aiinfralab.dev/revision-compare.html). Load the fictional pair, confirm the same intended items and compare. Previously PASS items that become FAIL or UNKNOWN are highlighted separately from remaining unresolved items; a repaired item does not imply the revision is clean. This is a browser-local comparison of unsigned records, not a new verification, whole-document verdict or release authorization. Status-only JSON v1 and pairing requirements remain unchanged. Provider regression: 296/296.
 
@@ -16,9 +28,9 @@ BeyondGlobal / 0XCONによる独立機能評価（2026年12月20日、AI VERIFY�
 
 日本語：固定24件の結果を端末内でJSON保存できます。目標・実測・理由・版・ハッシュを含み、既知の2差分も隠しません。署名なしの自己実行記録であり独立評価・認証ではありません。
 
-**Web103 (2026-12-20):** [Optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en) / [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja). The local-only optional note now includes expected work frequency and whether the proposed Pro plan at ¥1,980/month would be worthwhile, including conditions, no interest and unsure. Review and copy only; no automatic send, storage, new tracking, order, contract or charge. Anonymous count-only reporting remains separate. Provider regression: 291/291. No paid plan is available.
+**Web103 (2026-12-20):** [Optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en) / [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja). The local-only optional note now includes expected work frequency and whether the proposed Pro plan at ¥1,980/month would be worthwhile, including conditions, no interest and unsure. At Web103, review and copy only; since Web107 an optional email draft is also available for manual review and sending. No automatic send, storage, new tracking, order, contract or charge. Anonymous count-only reporting remains separate. Provider regression: 291/291. No paid plan is available.
 
-日本語：任意の利用メモに今後の実務利用頻度と仮料金への意向を追加。コピーのみ、自動送信・記録・課金なし。未提供の料金案への参考意向です。
+日本語：任意の利用メモに今後の実務利用頻度と仮料金への意向を追加。Web103時点はコピーのみ、Web107以降は任意のメール下書きも作成可能。自動送信・記録・課金なし。未提供の料金案への参考意向です。
 
 **Web102 (2026-12-20):** Earlier numeric/date anchor guidance explains the unique before-marker and unique after-marker within 100 characters, and narrowing ambiguous markers without changing the source or splitting the complete field. Conservative UNKNOWN behavior and tool contracts remain unchanged. Provider regression: 290/290.
 
