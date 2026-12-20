@@ -36,3 +36,9 @@ PASS does not establish truth, authenticity, provenance, or completeness. UNKNOW
 
 Please report a reproducible problem with a short fictional example, the expected and actual status, and the engine version. Do not include sensitive data in a report.
 
+
+## Anonymous daily HTML delivery count (Web112) / 匿名の日別HTML配信数
+
+Separately from optional browser measurement, the Worker counts successful HTML GET deliveries by UTC day. The table stores only the date and count; no browser ID, IP address, user agent, referrer, URL/query, input or cookie is stored in this aggregate. There is no additional client analytics request. Reloads, bots and operator QA may be included, and cached visits may be missed. This is an operational delivery count, not measured human PV, unique visitors, check completions or customer usage. Normal hosting/access logs remain separate. Missing aggregate rows are not evidence of zero traffic.
+
+任意同意のブラウザ計測とは別に、Workerが正常返却したHTMLのGET配信数をUTC日別に集計します。日付と件数だけを保存し、ブラウザID・IP・UA・参照元・URL/クエリ・入力内容・Cookieはこの集計に保存しません。追加のブラウザ計測通信なし。再読込・ボット・運営確認が含まれ、キャッシュ経由を取りこぼす場合があります。人のPV・人数・照合完了・顧客利用ではありません。ホスティングの通常ログは別です。欠落行を0アクセスと見なしません。
