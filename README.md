@@ -1,6 +1,12 @@
 # AI VERIFY
 
-## Start here — browser, agents and recurring checks (Web101)
+## Start here — browser, agents and recurring checks (Web103)
+
+**Web103 (2026-12-20):** [Optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en) / [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja). The local-only optional note now includes expected work frequency and whether the proposed Pro plan at ¥1,980/month would be worthwhile, including conditions, no interest and unsure. Review and copy only; no automatic send, storage, new tracking, order, contract or charge. Anonymous count-only reporting remains separate. Provider regression: 291/291. No paid plan is available.
+
+日本語：任意の利用メモに今後の実務利用頻度と仮料金への意向を追加。コピーのみ、自動送信・記録・課金なし。未提供の料金案への参考意向です。
+
+**Web102 (2026-12-20):** Earlier numeric/date anchor guidance explains the unique before-marker and unique after-marker within 100 characters, and narrowing ambiguous markers without changing the source or splitting the complete field. Conservative UNKNOWN behavior and tool contracts remain unchanged. Provider regression: 290/290.
 
 **Web101 (2026-12-20):** [Try all three outcomes](https://verify.aiinfralab.dev/en/#try) / [日本語](https://verify.aiinfralab.dev/#try). After checking a public or fictional passage, open “Share only test outcomes (optional)” to preview and copy a minimal summary with selected counts, check types, reason codes and engine version. No source text, values, excerpts, source hash, verification ID or timestamp; nothing is submitted automatically. Existing detailed records remain available separately. Editing clears the current summary until a fresh check. Provider regression: 289/289; provider browser QA tested both languages and production English. Not evidence of independent usage.
 
