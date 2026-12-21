@@ -23,6 +23,12 @@
 
 **What would make Pro worth paying for? / 月額で使うなら何が必要ですか？** [利用意向を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No automatic submission, confidential source text or payment.
 
+## Pricing-update handoff (Web137, 2026-12-21)
+
+[Try the fictional pricing-update workflow](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github). Run the same four selected checks against two supplied fictional source versions: two previous PASS results become FAIL, one stays PASS, and one is UNKNOWN. Download a local TXT handoff containing only mismatches and unresolved claims, evidence from both versions when available, next action, and reviewer fields. This is a fixed fictional example, not automatic monitoring or a real customer result. No input upload, purchase, or automatic correction. Verification is limited to supplied source agreement. Provider tests: 473/473; not an independent evaluation.
+
+[価格改定後の再照合と引継ぎ（架空デモ）](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#ja)。不一致2件・未確認1件の根拠と対応候補を端末にTXT保存できます。自動監視・実顧客実績・課金ではありません。継続利用への価値を[任意で教える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)。
+
 
 ## Optional draft-value cross-check (Web117, 2026-12-21)
 
