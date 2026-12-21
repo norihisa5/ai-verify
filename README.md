@@ -1,5 +1,11 @@
 # AI VERIFY
 
+## Optional draft-value cross-check (Web117, 2026-12-21)
+
+[Recurring report QA (free browser-local beta)](https://verify.aiinfralab.dev/review-set.html?utm_source=github) now offers an optional, independent check of manually selected quotes, numbers and dates against the draft using the same anchors as the source check. A source PASS does not establish that the selected value occurs at the intended draft field. Different or ambiguous draft anchors can return UNKNOWN; quotes check literal presence only. Reported calculation results are still manually entered, not matched to the draft. The fictional wrong-selection example illustrates source PASS and draft FAIL; corrected values can be rechecked in the same mode. No automatic extraction, semantic completeness, or overall approval; no new MCP/API, file schema or billing. Browser-local, public or fictional data only. Provider regression: 403/403; not independently assessed.
+
+[下書きの指定値を追加照合（無料Web β）](https://verify.aiinfralab.dev/review-set.html?utm_source=github)。原文照合とは独立して、同じアンカーで手動指定した引用・数値・日付が下書きにあるか任意確認できます。原文PASSでも下書きFAILとなる架空例を用意。下書きのアンカーが異なる・曖昧な場合はUNKNOWNとなり得ます。引用は文字列の存在確認のみ、計算の報告値は手入力で下書きとは照合しません。自動抽出・意味の保証・全体承認なし。MCP/API・条件ファイル仕様・課金は変更なし。公開・架空資料のみ。自社テスト403/403で、追加機能の第三者評価は未実施です。
+
 ## Recurring report QA (Web116, 2026-12-21)
 
 [Try the free browser-local repeatable review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github). Check selected quotes, numbers and dates, exact required wording and an optional two-number calculation together; explicitly download and restore a conditions JSON file, then rerun and compare manually paired items on the same source and conditions. The file includes literal anchors and required wording, not the full source/draft or selected draft values. Results remain in browser memory; no input transmission or automatic save. Public or fictional data only. No automatic extraction, semantic completeness, overall approval, or new MCP tool. Provider regression: 393/393; fictional correction and new calculation mismatch reproduced in preview. This addition has not been independently assessed.
