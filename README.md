@@ -1,5 +1,29 @@
 # AI VERIFY
 
+## Free vs Pro — pricing and availability / 無料・有料プラン
+
+[**Try Free now / 無料で試す**](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try) · [**Compare plans / 料金比較**](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
+
+| | Free — ¥0, available now | Pro — ¥1,980/month (proposed, not available yet) |
+|---|---|---|
+| Selected quotes, numbers and dates | Browser-local checks; public MCP beta | Same verification quality intended |
+| Recurring review | Manual rechecks; local condition/history export | Proposed persistent cloud history and unresolved items |
+| Source updates | Manually compare supplied text | Proposed scheduled monitoring of registered public sources and change alerts |
+| Rechecks | Manually select and run checks | Proposed rechecks after changes with recorded differences |
+| Integration | Public MCP beta | Proposed hosted API, authentication and usage management |
+
+**Free is available now.** [Try recurring QA and local history](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) with public or fictional material. Pro features are proposals for reducing repeated work and avoiding missed follow-up checks, not features currently available. ¥1,980 is a proposed tax-inclusive monthly total; no checkout, subscription, charge, order or contract is available. No automatic monitoring is provided by the current beta. Verification is limited to agreement with supplied source text, not truth or authenticity.
+
+**日本語：無料と有料の違い**
+
+- **Free：0円（提供中）** — 引用・数値・日付の原文照合、公開MCPβ、手動再検証、条件・照合履歴の端末内保存、手動の原文更新確認。
+- **Pro：月額1,980円（税込総額の案・未提供）** — 照合履歴・未確認項目のクラウド保存、登録した公開原文の定期監視・変更通知、更新後の再検証と差分記録、API・個別認証を検討中。継続作業の引継ぎを効率化する構想です。
+
+無料βは公開・架空資料のみ。Proは未提供で、購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
+
+**What would make Pro worth paying for? / 月額で使うなら何が必要ですか？** [利用意向を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No automatic submission, confidential source text or payment.
+
+
 ## Optional draft-value cross-check (Web117, 2026-12-21)
 
 [Recurring report QA (free browser-local beta)](https://verify.aiinfralab.dev/review-set.html?utm_source=github) now offers an optional, independent check of manually selected quotes, numbers and dates against the draft using the same anchors as the source check. A source PASS does not establish that the selected value occurs at the intended draft field. Different or ambiguous draft anchors can return UNKNOWN; quotes check literal presence only. Reported calculation results are still manually entered, not matched to the draft. The fictional wrong-selection example illustrates source PASS and draft FAIL; corrected values can be rechecked in the same mode. No automatic extraction, semantic completeness, or overall approval; no new MCP/API, file schema or billing. Browser-local, public or fictional data only. Provider regression: 403/403; not independently assessed.
