@@ -21,6 +21,10 @@
 
 無料βは公開・架空資料のみ。Proは未提供で、購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
 
+**Expert — proposed at approximately ¥9,800/month tax-inclusive, not available or for sale.** Research for individual power users: mapped downstream claims, source-backed correction candidates, literal rechecks and reviewer handoff. [Try the fixed fictional workflow](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review). Mappings and candidate values are pre-authored for the demo; no automatic document discovery, edits, monitoring, or publication. Unknown evidence remains unresolved. No actual customer use, contract or payment.
+
+**Expert：個人の高度な利用を想定した月額約9,800円（税込総額の検討案、未提供・未販売）**。紐付け済み影響先、原文根拠のある修正候補の再照合、担当者への確認結果の引継ぎを研究中。[固定架空デモ](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review)。事前設定済みの紐付け・候補のみ。自動探索・監視・編集・公開なし、根拠不足は未確認のまま。契約・課金・実顧客実績なし。Teamとは別の研究案。
+
 **What would make Pro worth paying for? / 月額で使うなら何が必要ですか？** [利用意向を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No automatic submission, confidential source text or payment.
 
 ## Pricing-update handoff (Web137, 2026-12-21)
