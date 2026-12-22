@@ -4,7 +4,7 @@
 
 [**Try Free now / 無料で試す**](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try) · [**Compare plans / 料金比較**](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
 
-| | Free — US$0 / ¥0, available now | Pro — US$12.99 or ¥1,980/month (before tax; planned, not for sale) |
+| | Free — US$0 / ¥0, available now | Pro — US$12.99/month (before tax; not for sale); Japan planned ¥2,178 incl. tax |
 |---|---|---|
 | Selected quotes, numbers and dates | Browser-local checks; public MCP beta | Same verification quality intended |
 | Recurring review | Manual rechecks; local condition/history export | Proposed persistent cloud history and unresolved items |
@@ -14,16 +14,16 @@
 
 **First Pro release target (not publicly available):** save selected conditions, paste an updated public or fictional source once, and run up to 10 selected checks together with PASS / FAIL / UNKNOWN and evidence where available. Automatic monitoring is a later candidate, not a launch promise. No confidential sources. 
 
-**Free is available now.** [Try recurring QA and local history](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) with public or fictional material. Pro features are proposals for reducing repeated work and avoiding missed follow-up checks, not features currently available. Pro has two independent fixed monthly base prices: US$12.99 or JPY ¥1,980, both before tax, not exchange-rate conversions. If Japan's 10% tax applies to the JPY price, the total would be ¥2,178/month. Tax treatment and sale availability are pending; no public checkout, subscription, charge, order or contract is available. No automatic monitoring is provided by the current beta. Verification is limited to agreement with supplied source text, not truth or authenticity.
+**Free is available now.** [Try recurring QA and local history](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) with public or fictional material. Pro features are proposals for reducing repeated work and avoiding missed follow-up checks, not features currently available. The separate international USD catalog price is US$12.99/month before applicable tax (fixed, not an exchange-rate conversion). Japan's planned price is ¥2,178/month including tax (¥1,980 before tax); domestic sales require a separate tax and billing route. International country eligibility, final billing verification and sale availability are pending. No public checkout, subscription, charge, order or contract is available. No automatic monitoring is provided by the current beta. Verification is limited to agreement with supplied source text, not truth or authenticity.
 
 **日本語：無料と有料の違い**
 
 - **Free：US$0／0円（提供中）** — 引用・数値・日付の原文照合、公開MCPβ、手動再検証、条件・照合履歴の端末内保存、手動の原文更新確認。
-- **Pro：月額US$12.99 または 1,980円（いずれも税別・独立した固定価格、未提供）** — 照合履歴・未確認項目のクラウド保存、登録した公開原文の定期監視・変更通知、更新後の再検証と差分記録、API・個別認証を検討中。継続作業の引継ぎを効率化する構想です。
+- **Pro：海外向け月額US$12.99（税別・独立固定価格）、国内向け予定月額2,178円（税込、未提供）** — 照合履歴・未確認項目のクラウド保存、登録した公開原文の定期監視・変更通知、更新後の再検証と差分記録、API・個別認証を検討中。継続作業の引継ぎを効率化する構想です。
 
 初回Proの提供目標：保存した最大10件の照合条件を選択し、更新された公開・架空原文を一度貼って一括再照合。PASS／FAIL／UNKNOWNと取得できる根拠を確認する設計です。自動監視は後続候補であり、初回提供の約束ではありません。
 
-日本円に国内10%の税が適用される場合は月額2,178円です。税務・販売開始は確認中で、ドル表記は円からの為替換算ではありません。無料βは公開・架空資料のみ。Proは未提供で、一般ユーザーの購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
+国内向け予定価格は月額2,178円（税込、税抜1,980円）。国内販売ルートは別途確認中です。海外向けは月額US$12.99（税別）で、対象国・決済検証・販売開始を確認中。ドル表記は円からの為替換算ではありません。無料βは公開・架空資料のみ。Proは未提供で、一般ユーザーの購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
 
 **Expert — proposed at approximately ¥9,800/month (illustrative USD equivalent: about US$60.59/month; tax treatment undecided), not available or for sale.** Research for individual power users: mapped downstream claims, source-backed correction candidates, literal rechecks and reviewer handoff. [Try the fixed fictional workflow](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review). Mappings and candidate values are pre-authored for the demo; no automatic document discovery, edits, monitoring, or publication. Unknown evidence remains unresolved. No actual customer use, contract or payment.
 
