@@ -50,6 +50,8 @@ Expert/Team USD illustrations use the [Bank of Japan quotation, 21 Dec 2026, 17:
 
 ## Recurring report QA (Web116, 2026-12-21)
 
+**SEO reporting QA example:** [Run the fictional month-by-month SEO report checks](docs/SEO_REPORT_QA.md). Check selected values and reporting dates against supplied source text, correct the mismatches, and recheck the revision. This is a provider-authored synthetic example, not a customer result or an assessment of SEO recommendations. / [架空SEOレポートの照合例](docs/SEO_REPORT_QA.md)。月別の数値・報告日を指定して照合し、修正後に再確認する手順です。実顧客実績・SEO施策の妥当性評価ではありません。
+
 [Try the free browser-local repeatable review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github). Check selected quotes, numbers and dates, exact required wording and an optional two-number calculation together; explicitly download and restore a conditions JSON file, then rerun and compare manually paired items on the same source and conditions. The file includes literal anchors and required wording, not the full source/draft or selected draft values. Results remain in browser memory; no input transmission or automatic save. Public or fictional data only. No automatic extraction, semantic completeness, overall approval, or new MCP tool. Provider regression: 393/393; fictional correction and new calculation mismatch reproduced in preview. This addition has not been independently assessed.
 
 [繰り返しレポート検証（無料Web β）](https://verify.aiinfralab.dev/review-set.html?utm_source=github)。指定した引用・数値・日付、必須文言、任意の2値計算をまとめて確認し、条件JSONを明示的に保存・読込。同じ原文・条件・手動対応の項目を再検証し比較します。条件ファイルにはアンカー断片・必須文言が含まれ、原文全文・下書き全文・指定下書き値は含みません。ブラウザ内処理・自動保存なし、公開・架空のみ。自動抽出、意味・網羅性、総合承認、新しいMCPツールは対象外。追加機能の第三者評価・顧客導入実績は未確認です。
