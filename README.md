@@ -1,10 +1,10 @@
 # AI VERIFY
 
-## Free vs Pro — pricing and availability / 無料・有料プラン
+## Plans and pricing / 無料・有料プラン
 
 [**Try Free now / 無料で試す**](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try) · [**Compare plans / 料金比較**](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
 
-| | Free — ¥0, available now | Pro — ¥1,980/month (proposed, not available yet) |
+| | Free — US$0 / ¥0, available now | Pro — US$12.99 or ¥1,980/month (before tax; planned, not for sale) |
 |---|---|---|
 | Selected quotes, numbers and dates | Browser-local checks; public MCP beta | Same verification quality intended |
 | Recurring review | Manual rechecks; local condition/history export | Proposed persistent cloud history and unresolved items |
@@ -12,18 +12,22 @@
 | Rechecks | Manually select and run checks | Proposed rechecks after changes with recorded differences |
 | Integration | Public MCP beta | Proposed hosted API, authentication and usage management |
 
-**Free is available now.** [Try recurring QA and local history](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) with public or fictional material. Pro features are proposals for reducing repeated work and avoiding missed follow-up checks, not features currently available. ¥1,980 is a proposed tax-inclusive monthly total; no checkout, subscription, charge, order or contract is available. No automatic monitoring is provided by the current beta. Verification is limited to agreement with supplied source text, not truth or authenticity.
+**Free is available now.** [Try recurring QA and local history](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) with public or fictional material. Pro features are proposals for reducing repeated work and avoiding missed follow-up checks, not features currently available. Pro has two independent fixed monthly base prices: US$12.99 or JPY ¥1,980, both before tax, not exchange-rate conversions. If Japan's 10% tax applies to the JPY price, the total would be ¥2,178/month. Tax treatment and sale availability are pending; no public checkout, subscription, charge, order or contract is available. No automatic monitoring is provided by the current beta. Verification is limited to agreement with supplied source text, not truth or authenticity.
 
 **日本語：無料と有料の違い**
 
-- **Free：0円（提供中）** — 引用・数値・日付の原文照合、公開MCPβ、手動再検証、条件・照合履歴の端末内保存、手動の原文更新確認。
-- **Pro：月額1,980円（税込総額の案・未提供）** — 照合履歴・未確認項目のクラウド保存、登録した公開原文の定期監視・変更通知、更新後の再検証と差分記録、API・個別認証を検討中。継続作業の引継ぎを効率化する構想です。
+- **Free：US$0／0円（提供中）** — 引用・数値・日付の原文照合、公開MCPβ、手動再検証、条件・照合履歴の端末内保存、手動の原文更新確認。
+- **Pro：月額US$12.99 または 1,980円（いずれも税別・独立した固定価格、未提供）** — 照合履歴・未確認項目のクラウド保存、登録した公開原文の定期監視・変更通知、更新後の再検証と差分記録、API・個別認証を検討中。継続作業の引継ぎを効率化する構想です。
 
-無料βは公開・架空資料のみ。Proは未提供で、購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
+日本円に国内10%の税が適用される場合は月額2,178円です。税務・販売開始は確認中で、ドル表記は円からの為替換算ではありません。無料βは公開・架空資料のみ。Proは未提供で、一般ユーザーの購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
 
-**Expert — proposed at approximately ¥9,800/month tax-inclusive, not available or for sale.** Research for individual power users: mapped downstream claims, source-backed correction candidates, literal rechecks and reviewer handoff. [Try the fixed fictional workflow](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review). Mappings and candidate values are pre-authored for the demo; no automatic document discovery, edits, monitoring, or publication. Unknown evidence remains unresolved. No actual customer use, contract or payment.
+**Expert — proposed at approximately ¥9,800/month (illustrative USD equivalent: about US$60.59/month; tax treatment undecided), not available or for sale.** Research for individual power users: mapped downstream claims, source-backed correction candidates, literal rechecks and reviewer handoff. [Try the fixed fictional workflow](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review). Mappings and candidate values are pre-authored for the demo; no automatic document discovery, edits, monitoring, or publication. Unknown evidence remains unresolved. No actual customer use, contract or payment.
 
-**Expert：個人の高度な利用を想定した月額約9,800円（税込総額の検討案、未提供・未販売）**。紐付け済み影響先、原文根拠のある修正候補の再照合、担当者への確認結果の引継ぎを研究中。[固定架空デモ](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review)。事前設定済みの紐付け・候補のみ。自動探索・監視・編集・公開なし、根拠不足は未確認のまま。契約・課金・実顧客実績なし。Teamとは別の研究案。
+**Expert：個人の高度な利用を想定した月額約9,800円（参考換算約US$60.59/月、税の扱い未確定、未提供・未販売）**。紐付け済み影響先、原文根拠のある修正候補の再照合、担当者への確認結果の引継ぎを研究中。[固定架空デモ](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review)。事前設定済みの紐付け・候補のみ。自動探索・監視・編集・公開なし、根拠不足は未確認のまま。契約・課金・実顧客実績なし。Teamとは別の研究案。
+
+**Team:** proposed from ¥9,800/month (illustrative equivalent from about US$60.59/month; not for sale, tax treatment undecided). **Team：月額9,800円〜（参考換算約US$60.59〜、未販売・税の扱い未確定）**。
+
+Expert/Team USD illustrations use the [Bank of Japan quotation, 21 Dec 2026, 17:00 JST](https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261221.pdf), midpoint ¥161.74 per US$1 (historical reference; not live rates or USD prices). See [pricing](https://verify.aiinfralab.dev/pricing.html#plans) for the dated reference used on the site. Expert・Teamは日銀2026年12月21日17:00 JST公表値の仲値161.74円/USDで参考換算したもので、固定USD価格・請求額ではありません。Proのみ独立固定価格です。
 
 **What would make Pro worth paying for? / 月額で使うなら何が必要ですか？** [利用意向を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No automatic submission, confidential source text or payment.
 
@@ -86,7 +90,7 @@ BeyondGlobal / 0XCONによる独立機能評価（2026年12月20日、AI VERIFY�
 
 日本語：固定24件の結果を端末内でJSON保存できます。目標・実測・理由・版・ハッシュを含み、既知の2差分も隠しません。署名なしの自己実行記録であり独立評価・認証ではありません。
 
-**Web103 (2026-12-20):** [Optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en) / [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja). The local-only optional note now includes expected work frequency and whether the proposed Pro plan at ¥1,980/month would be worthwhile, including conditions, no interest and unsure. At Web103, review and copy only; since Web107 an optional email draft is also available for manual review and sending. No automatic send, storage, new tracking, order, contract or charge. Anonymous count-only reporting remains separate. Provider regression: 291/291. No paid plan is available.
+**Web103 (2026-12-20):** [Optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en) / [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja). The local-only optional note now includes expected work frequency and whether the then-proposed Pro plan at ¥1,980/month would be worthwhile (historical wording; see current pricing above), including conditions, no interest and unsure. At Web103, review and copy only; since Web107 an optional email draft is also available for manual review and sending. No automatic send, storage, new tracking, order, contract or charge. Anonymous count-only reporting remains separate. Provider regression: 291/291. No paid plan is available.
 
 日本語：任意の利用メモに今後の実務利用頻度と仮料金への意向を追加。Web103時点はコピーのみ、Web107以降は任意のメール下書きも作成可能。自動送信・記録・課金なし。未提供の料金案への参考意向です。
 
@@ -100,17 +104,17 @@ BeyondGlobal / 0XCONによる独立機能評価（2026年12月20日、AI VERIFY�
 
 日本語：14日間の任意試用記録を端末内で保存・復元し、同じ確認対象で準備から再照合までの実測時間を比較できます。送信・課金はありません。
 
-**Web99 (2026-12-20):** [Discuss a recurring paid pilot](https://verify.aiinfralab.dev/pricing.html#pilot). The optional inquiry asks for workflow, frequency, current method and whether proposed Pro at ¥1,980/month would be worthwhile (yes, conditional, no or unsure). Not a purchase, contract or charge; no confidential source text. Provider regression: 281/281 passed. No new engine, billing or tracking changes.
+**Web99 (2026-12-20):** [Discuss a recurring paid pilot](https://verify.aiinfralab.dev/pricing.html#pilot). The optional inquiry asks for workflow, frequency, current method and whether the then-proposed Pro at ¥1,980/month would be worthwhile (historical wording; see current pricing above) (yes, conditional, no or unsure). Not a purchase, contract or charge; no confidential source text. Provider regression: 281/281 passed. No new engine, billing or tracking changes.
 
 **Web98:** [One AI VERIFY service](https://verify.aiinfralab.dev/pricing.html#one-service) from AI INFRA LAB. Future rechecking and arithmetic verification are feature candidates within a common plan and allowance, not separate subscriptions. Neither planned features nor paid subscriptions are available to purchase.
 
-日本語：AI VERIFYはひとつのサービス。再照合・計算検証等は追加機能候補です。月額1,980円の仮案への反応は任意で、購入・契約・請求ではありません。
+日本語：AI VERIFYはひとつのサービス。再照合・計算検証等は追加機能候補です。当時の月額1,980円の仮案への反応は任意で（現在の料金は冒頭参照）、購入・契約・請求ではありません。
 
 [Try free, no signup](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try) · [Client setup](https://verify.aiinfralab.dev/connect.html#downloads) · [Latest changes](https://verify.aiinfralab.dev/connect.html#updates) · [Planned paid pilot](https://verify.aiinfralab.dev/pricing.html#pilot).
 
 AI VERIFY compares selected quotes, complete numeric fields (including units), and dates against source text you already have. A number anywhere in a source is not enough: select the intended field with its surrounding anchors. This is useful when a current month's report accidentally repeats another month's figure. Compare, correct the draft, and recheck separately. [Fictional monthly CSV example](https://verify.aiinfralab.dev/guides/csv-monthly-check.html) · [Manual GitHub Actions gate, provider-tested](https://verify.aiinfralab.dev/guides/ci-gate.html#github-action). No source fetching, truth or whole-answer guarantees. The browser processes inputs locally; remote MCP processes public/fictional inputs on the server.
 
-**Web97 (2026-12-20):** recurring public-source workflow and [paid-pilot interest inquiry](https://verify.aiinfralab.dev/pricing.html#pilot). Proposed Pro ¥1,980/month, Team ¥9,800/month from; availability and final terms are undecided. Inquiry is neither a purchase, contract nor charge. 280/280 provider automated tests passed. No confirmed paid customers or independent real-work adoption claimed.
+**Web97 (2026-12-20):** recurring public-source workflow and [paid-pilot interest inquiry](https://verify.aiinfralab.dev/pricing.html#pilot). Historical proposal: Pro ¥1,980/month, Team ¥9,800/month from; see current pricing above. Availability and final terms were undecided. Inquiry is neither a purchase, contract nor charge. 280/280 provider automated tests passed. No confirmed paid customers or independent real-work adoption claimed.
 
 **Web96:** [Optional usage measurement](https://verify.aiinfralab.dev/en/#browser-usage) / [日本語](https://verify.aiinfralab.dev/#browser-usage), off by default. Consenting browsers send only a random ID, broad channel and visit/check completion; hashed daily counts, withdrawal/delete controls, lazy 35-UTC-date retention and QA separation. No input or verification result is transmitted. Production provider QA: no measurement row before consent, 1 QA browser with 2 checks after consent, no measurement rows after withdrawal. These are not user counts or external adoption. [Privacy](docs/PRIVACY.md).
 
