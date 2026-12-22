@@ -9,8 +9,10 @@
 | Selected quotes, numbers and dates | Browser-local checks; public MCP beta | Same verification quality intended |
 | Recurring review | Manual rechecks; local condition/history export | Proposed persistent cloud history and unresolved items |
 | Source updates | Manually compare supplied text | Proposed scheduled monitoring of registered public sources and change alerts |
-| Rechecks | Manually select and run checks | Proposed rechecks after changes with recorded differences |
+| Rechecks | Manually select and run checks | First-release target: select up to 10 saved conditions and recheck them against one supplied updated source |
 | Integration | Public MCP beta | Proposed hosted API, authentication and usage management |
+
+**First Pro release target (not publicly available):** save selected conditions, paste an updated public or fictional source once, and run up to 10 selected checks together with PASS / FAIL / UNKNOWN and evidence where available. Automatic monitoring is a later candidate, not a launch promise. No confidential sources. 
 
 **Free is available now.** [Try recurring QA and local history](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) with public or fictional material. Pro features are proposals for reducing repeated work and avoiding missed follow-up checks, not features currently available. Pro has two independent fixed monthly base prices: US$12.99 or JPY ¥1,980, both before tax, not exchange-rate conversions. If Japan's 10% tax applies to the JPY price, the total would be ¥2,178/month. Tax treatment and sale availability are pending; no public checkout, subscription, charge, order or contract is available. No automatic monitoring is provided by the current beta. Verification is limited to agreement with supplied source text, not truth or authenticity.
 
@@ -18,6 +20,8 @@
 
 - **Free：US$0／0円（提供中）** — 引用・数値・日付の原文照合、公開MCPβ、手動再検証、条件・照合履歴の端末内保存、手動の原文更新確認。
 - **Pro：月額US$12.99 または 1,980円（いずれも税別・独立した固定価格、未提供）** — 照合履歴・未確認項目のクラウド保存、登録した公開原文の定期監視・変更通知、更新後の再検証と差分記録、API・個別認証を検討中。継続作業の引継ぎを効率化する構想です。
+
+初回Proの提供目標：保存した最大10件の照合条件を選択し、更新された公開・架空原文を一度貼って一括再照合。PASS／FAIL／UNKNOWNと取得できる根拠を確認する設計です。自動監視は後続候補であり、初回提供の約束ではありません。
 
 日本円に国内10%の税が適用される場合は月額2,178円です。税務・販売開始は確認中で、ドル表記は円からの為替換算ではありません。無料βは公開・架空資料のみ。Proは未提供で、一般ユーザーの購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
 
