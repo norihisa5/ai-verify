@@ -2,6 +2,39 @@
 
 A recurring research brief can still contain last month's numbers after its source is updated. This fictional example shows what AI VERIFY can check, without uploading confidential reports.
 
+## Start with a 10-minute public-source trial
+
+This is a suggested time box, not a measured time-saving claim. No account or payment is required. Try the fictional example below first, then choose one public document you already review regularly (weekly research brief, newsletter, client-facing public-data summary). Do not use private client material.
+
+1. Open the [Free review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github) in a fresh work session. Preserve any existing local work first.
+2. Paste the source in section 1 into the source field. To skip retyping the conditions for the fictional example, paste this into the profile JSON field:
+
+```json
+{
+  "schema": "ai-verify-qa-profile/v1",
+  "public_or_synthetic": true,
+  "checks": [
+    {"type": "number", "before": "Reviewed records: ", "after": "; Matched records: "},
+    {"type": "number", "before": "Matched records: ", "after": "; Cutoff date: "},
+    {"type": "date", "before": "Cutoff date: ", "after": ". Note: "},
+    {"type": "quote"}
+  ],
+  "required": [],
+  "arithmetic": null
+}
+```
+
+3. Paste the following into the selected draft values JSON field, confirm that the source is public or fictional, and run the checks.
+
+```json
+{"selected":["48","36","2026-11-30","Demonstration only."],"reported":""}
+```
+
+4. Inspect the evidence, explicitly save the conditions and result locally, and choose a return date one to seven days from now. In your next session, manually load the source in section 2 and the saved conditions. Keep the old selected values until you have reviewed the mismatches. The Free checker does not automatically fetch updates or calculate a status delta across different source texts.
+5. If you try it on another public document, report only your own usage category using the optional anonymous response after checking. For more detailed feedback, share the workflow type, frequency and whether restoring conditions or unresolved items was difficult via the [optional workflow feedback page](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). Never send the document itself or personal data.
+
+For Japanese public-notice and grant revision workflows, see the [bilingual guided example](GRANT_REVISION_QA.md). No Pro purchase or paid pilot is being offered yet.
+
 ## 1. First check
 
 Open the [free Web beta](https://verify.aiinfralab.dev/). Use the selected-field verification workflow (or the AI VERIFY MCP tool) with this source text:
