@@ -16,6 +16,9 @@ Free browser-local checks and a separate public MCP beta are available for publi
 
 **無料版を一緒に改善：** 照合結果から実務での初回利用・別日の再利用・架空例・役に立たなかったを任意で1タップ報告できます。原文・結果・ユーザーIDは送りません。
 
+> **Independent functional assessment / 限定的な独立機能評価 — 8/8 selected outcomes matched expectations.**
+> BeyondGlobal / 0XCON, 20 Dec 2026, engine v0.4.6-beta; one fictional browser workflow. Not certification, a comprehensive accuracy assessment, or proof of production readiness. [Assessment and scope / 評価内容・範囲](https://verify.aiinfralab.dev/?utm_source=github#independent-functional-assessment).
+
 ## Plans and pricing / 無料・有料プラン
 
 **Free: verify a report today. Pro target: resume recurring reviews without rebuilding your work.**
