@@ -14,26 +14,30 @@ Free browser-local checks and a separate public MCP beta are available for publi
 
 ## Plans and pricing / 無料・有料プラン
 
+**Free: verify a report today. Pro target: resume recurring reviews without rebuilding your work.**
+
+**Free：今日のレポートを照合。Proの目標：前回の作業から再開し、継続レビューの手戻りを減らす。**
+
 [**Try Free now / 無料で試す**](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try) · [**Compare plans / 料金比較**](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
 
 | | Free — US$0 / ¥0, available now | Pro — US$12.99/month (before tax; not for sale); Japan planned ¥2,178 incl. tax |
 |---|---|---|
 | Selected quotes, numbers and dates | Browser-local checks; public MCP beta | Same verification quality intended |
-| Recurring review | Manual rechecks; local condition/history export | Proposed persistent cloud history and unresolved items |
-| Source updates | Manually compare supplied text | Proposed scheduled monitoring of registered public sources and change alerts |
-| Rechecks | Manually select and run checks | First-release target: select up to 10 saved conditions and recheck them against one supplied updated source |
-| Integration | Public MCP beta | Proposed hosted API, authentication and usage management |
+| Recurring review | Manual multi-item checks; local condition/history export and restore | Proposed account workspace: reusable conditions, persistent history and unresolved items across devices |
+| Source updates | Manually compare supplied text and paired records | Proposed previous/current review with unresolved items and formerly passing claims affected by revisions |
+| Rechecks | Free manual multi-item reviews remain available | Initial target: reuse up to 10 saved conditions against one supplied updated source; batch size alone is not the paid benefit |
+| Automation and integration | Public MCP beta; no automatic monitoring | Later candidates: scheduled public-source monitoring, alerts, hosted API and usage management; not launch promises |
 
-**First Pro release target (not publicly available):** save selected conditions, paste an updated public or fictional source once, and run up to 10 selected checks together with PASS / FAIL / UNKNOWN and evidence where available. Automatic monitoring is a later candidate, not a launch promise. No confidential sources. 
+**First Pro release direction (not publicly available):** reduce repeat-review setup and missed follow-ups with an account-bound workspace. Reuse saved conditions against an updated supplied public or fictional source, retain previous results and unresolved items, and review changes with evidence where available. Up to 10 stored checks per recheck is the initial target, not a higher limit than Free. Data minimization and account isolation are design priorities; no confidential sources. These are proposed product requirements, not a claim that all features are implemented. Automatic monitoring is a later candidate.
 
 **Free is available now.** [Try recurring QA and local history](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) with public or fictional material. Pro features are proposals for reducing repeated work and avoiding missed follow-up checks, not features currently available. The separate international USD catalog price is US$12.99/month before applicable tax (fixed, not an exchange-rate conversion). Japan's planned price is ¥2,178/month including tax (¥1,980 before tax); domestic sales require a separate tax and billing route. International country eligibility, final billing verification and sale availability are pending. No public checkout, subscription, charge, order or contract is available. No automatic monitoring is provided by the current beta. Verification is limited to agreement with supplied source text, not truth or authenticity.
 
 **日本語：無料と有料の違い**
 
 - **Free：US$0／0円（提供中）** — 引用・数値・日付の原文照合、公開MCPβ、手動再検証、条件・照合履歴の端末内保存、手動の原文更新確認。
-- **Pro：海外向け月額US$12.99（税別・独立固定価格）、国内向け予定月額2,178円（税込、未提供）** — 照合履歴・未確認項目のクラウド保存、登録した公開原文の定期監視・変更通知、更新後の再検証と差分記録、API・個別認証を検討中。継続作業の引継ぎを効率化する構想です。
+- **Pro：海外向け月額US$12.99（税別・独立固定価格）、国内向け予定月額2,178円（税込、未提供）** — アカウントに紐付いた照合条件・前回結果・未確認項目を保存し、端末をまたいで再開できる継続レビューを目指します。更新後の結果と前回PASSから変化した項目を把握し、確認漏れと再設定の手間を減らす構想です。
 
-初回Proの提供目標：保存した最大10件の照合条件を選択し、更新された公開・架空原文を一度貼って一括再照合。PASS／FAIL／UNKNOWNと取得できる根拠を確認する設計です。自動監視は後続候補であり、初回提供の約束ではありません。
+初回Proの提供目標：更新された公開・架空原文に保存済みの最大10件の条件を再利用し、結果・根拠・未解決項目を確認する設計です。一括件数だけが有料の価値ではなく、Freeの複数項目照合は維持します。保存データの最小化とアカウント分離は設計上の優先事項です。これらは提供目標であり、全機能の実装済み宣言ではありません。公開原文の定期監視・変更通知、API・利用量管理は後続候補です。
 
 国内向け予定価格は月額2,178円（税込、税抜1,980円）。国内販売ルートは別途確認中です。海外向けは月額US$12.99（税別）で、対象国・決済検証・販売開始を確認中。ドル表記は円からの為替換算ではありません。無料βは公開・架空資料のみ。Proは未提供で、一般ユーザーの購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
 
@@ -46,6 +50,10 @@ Free browser-local checks and a separate public MCP beta are available for publi
 Expert/Team USD illustrations use the [Bank of Japan quotation, 21 Dec 2026, 17:00 JST](https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261221.pdf), midpoint ¥161.74 per US$1 (historical reference; not live rates or USD prices). See [pricing](https://verify.aiinfralab.dev/pricing.html#plans) for the dated reference used on the site. Expert・Teamは日銀2026年12月21日17:00 JST公表値の仲値161.74円/USDで参考換算したもので、固定USD価格・請求額ではありません。Proのみ独立固定価格です。
 
 **What would make Pro worth paying for? / 月額で使うなら何が必要ですか？** [利用意向を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No automatic submission, confidential source text or payment.
+
+**Recurring SEO, market research or client reports?** Try two revisions of the same public/fictional report using the [SEO example](docs/SEO_REPORT_QA.md) or [research report QA guide](docs/RESEARCH_REPORT_QA.md). Tell us which follow-up you repeat and whether saved cross-device history or an unresolved queue would make the proposed monthly plan worthwhile. [Optional beta feedback](https://github.com/norihisa5/ai-verify/issues/1). No purchase or commitment.
+
+**SEO・市場調査・顧客向けレポートを繰り返し作る方へ：**同じ公開・架空資料の2版で試し、前回から繰り返す作業と、履歴・未確認項目の保存が月額利用の理由になるかを教えてください。購入・契約は不要です。
 
 ## Pricing-update handoff (Web137, 2026-12-21)
 
