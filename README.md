@@ -1,8 +1,10 @@
-# AI VERIFY
+# AI INFRA LAB / VERIFY
 
-<img src="https://verify.aiinfralab.dev/assets/ai-verify-icon.png" alt="AI VERIFY logo" width="80" height="80">
+<img src="https://verify.aiinfralab.dev/assets/ai-verify-icon.png" alt="AI INFRA LAB / VERIFY logo" width="80" height="80">
 
-**By AI INFRA LAB**
+**Source-text verification by AI INFRA LAB · Project 001**
+
+Previously listed as AI VERIFY. The existing repository, website, MCP endpoint and tool identifiers are unchanged. / 旧表記はAI VERIFY。既存のURL・MCP接続先・ツール識別子は変更していません。
 
 **Check AI-generated reports against the source text you already have.** Select a quote, number or date, then see PASS, FAIL or UNKNOWN. Reuse saved conditions for manual rechecks when the source changes.
 
@@ -147,13 +149,13 @@ BeyondGlobal / 0XCONによる独立機能評価（2026年12月20日、AI VERIFY�
 
 **Web99 (2026-12-20):** [Discuss a recurring paid pilot](https://verify.aiinfralab.dev/pricing.html#pilot). The optional inquiry asks for workflow, frequency, current method and whether the then-proposed Pro at ¥1,980/month would be worthwhile (historical wording; see current pricing above) (yes, conditional, no or unsure). Not a purchase, contract or charge; no confidential source text. Provider regression: 281/281 passed. No new engine, billing or tracking changes.
 
-**Web98:** [One AI VERIFY service](https://verify.aiinfralab.dev/pricing.html#one-service) from AI INFRA LAB. Future rechecking and arithmetic verification are feature candidates within a common plan and allowance, not separate subscriptions. Neither planned features nor paid subscriptions are available to purchase.
+**Web98:** [One AI INFRA LAB / VERIFY service](https://verify.aiinfralab.dev/pricing.html#one-service) from AI INFRA LAB. Future rechecking and arithmetic verification are feature candidates within a common plan and allowance, not separate subscriptions. Neither planned features nor paid subscriptions are available to purchase.
 
-日本語：AI VERIFYはひとつのサービス。再照合・計算検証等は追加機能候補です。当時の月額1,980円の仮案への反応は任意で（現在の料金は冒頭参照）、購入・契約・請求ではありません。
+日本語：AI INFRA LAB / VERIFYはひとつのサービス。再照合・計算検証等は追加機能候補です。当時の月額1,980円の仮案への反応は任意で（現在の料金は冒頭参照）、購入・契約・請求ではありません。
 
 [Try free, no signup](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try) · [Client setup](https://verify.aiinfralab.dev/connect.html#downloads) · [Latest changes](https://verify.aiinfralab.dev/connect.html#updates) · [Planned paid pilot](https://verify.aiinfralab.dev/pricing.html#pilot).
 
-AI VERIFY compares selected quotes, complete numeric fields (including units), and dates against source text you already have. A number anywhere in a source is not enough: select the intended field with its surrounding anchors. This is useful when a current month's report accidentally repeats another month's figure. Compare, correct the draft, and recheck separately. [Fictional monthly CSV example](https://verify.aiinfralab.dev/guides/csv-monthly-check.html) · [Manual GitHub Actions gate, provider-tested](https://verify.aiinfralab.dev/guides/ci-gate.html#github-action). No source fetching, truth or whole-answer guarantees. The browser processes inputs locally; remote MCP processes public/fictional inputs on the server.
+AI INFRA LAB / VERIFY compares selected quotes, complete numeric fields (including units), and dates against source text you already have. A number anywhere in a source is not enough: select the intended field with its surrounding anchors. This is useful when a current month's report accidentally repeats another month's figure. Compare, correct the draft, and recheck separately. [Fictional monthly CSV example](https://verify.aiinfralab.dev/guides/csv-monthly-check.html) · [Manual GitHub Actions gate, provider-tested](https://verify.aiinfralab.dev/guides/ci-gate.html#github-action). No source fetching, truth or whole-answer guarantees. The browser processes inputs locally; remote MCP processes public/fictional inputs on the server.
 
 **Web97 (2026-12-20):** recurring public-source workflow and [paid-pilot interest inquiry](https://verify.aiinfralab.dev/pricing.html#pilot). Historical proposal: Pro ¥1,980/month, Team ¥9,800/month from; see current pricing above. Availability and final terms were undecided. Inquiry is neither a purchase, contract nor charge. 280/280 provider automated tests passed. No confirmed paid customers or independent real-work adoption claimed.
 
@@ -165,7 +167,7 @@ AI VERIFY compares selected quotes, complete numeric fields (including units), a
 
 ## Remote MCP server — quick setup
 
-AI VERIFY is a hosted Model Context Protocol (MCP) server. No local build or API key is required for its free public beta. This repository is its public documentation and examples, not the private engine source.
+AI INFRA LAB / VERIFY is a hosted Model Context Protocol (MCP) server. No local build or API key is required for its free public beta. This repository is its public documentation and examples, not the private engine source.
 
 - **MCP endpoint:** `https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp`
 - **Transport:** Streamable HTTP; authentication: none.
@@ -230,17 +232,17 @@ Observed hosted Web beta v0.4.6-beta: A FAIL/FAIL, B PASS/PASS; a separate 30-se
 
 **Web85 — [Source preparation links](https://verify.aiinfralab.dev/en/#url-guide) / [日本語](https://verify.aiinfralab.dev/#url-guide) (2026-12-20):** Direct links open the optional public-URL prompt and [text/CSV/TSV reader](https://verify.aiinfralab.dev/en/#source-file-panel). See the [release history](https://verify.aiinfralab.dev/connect.html#updates). The browser does not fetch URLs itself. No change to the two remote MCP tools or billing.
 
-**Web84 — Easier source preparation:** Optionally include the original AI answer or draft (up to 20,000 characters) in a prompt for a browsing-enabled AI in a separate conversation. Import public or fictional UTF-8 TXT/MD/CSV/TSV as literal text, preserving delimiters; no table interpretation or formula execution. Review retrieved text and original claims before checking. At Web84, AI VERIFY did not fetch URLs or parse PDFs; browser inputs were not sent or saved. See Web92 for local PDF import.
+**Web84 — Easier source preparation:** Optionally include the original AI answer or draft (up to 20,000 characters) in a prompt for a browsing-enabled AI in a separate conversation. Import public or fictional UTF-8 TXT/MD/CSV/TSV as literal text, preserving delimiters; no table interpretation or formula execution. Review retrieved text and original claims before checking. At Web84, AI INFRA LAB / VERIFY did not fetch URLs or parse PDFs; browser inputs were not sent or saved. See Web92 for local PDF import.
 
 **Web83 — [Optional 14-day trial notes](https://verify.aiinfralab.dev/trial.html?lang=en) / [日本語](https://verify.aiinfralab.dev/trial.html):** Record preparation/checking time and friction on day 0, around days 3–7 and around day 14. Distinguish real work from practice and no use. Local manual records and optional sharing only, no automatic submission or customer adoption claim.
 
 ## Hosted MCP server — setup / 接続手順
 
-AI VERIFY is a remote Model Context Protocol (MCP) server for read-only deterministic checks of selected quotes, full numeric fields and dates against supplied public source text. The server is already hosted; this repository contains documentation and examples, not the private server implementation. No local server build is needed.
+AI INFRA LAB / VERIFY is a remote Model Context Protocol (MCP) server for read-only deterministic checks of selected quotes, full numeric fields and dates against supplied public source text. The server is already hosted; this repository contains documentation and examples, not the private server implementation. No local server build is needed.
 
 - **Endpoint:** `https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp`
 - **Transport:** Streamable HTTP (remote, not stdio).
-- **Authentication:** none for the public beta; no AI VERIFY API key or payment signup.
+- **Authentication:** none for the public beta; no AI INFRA LAB / VERIFY API key or payment signup.
 - **Tools:** `verify_source_text` and `verify_draft_quotes`.
 - **Setup:** [client instructions](https://verify.aiinfralab.dev/connect.html#downloads) · [MCP protocol examples](docs/MCP_BETA.md) · [public privacy notice](https://verify.aiinfralab.dev/plugin-privacy.html).
 - **Registry:** [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify).
@@ -266,7 +268,7 @@ Expected: PASS for the selected quote. Change 3000 to 30000 in the expected quot
 
 [Browser-local free beta](https://verify.aiinfralab.dev/en/#try) · [Public-source workflow](https://verify.aiinfralab.dev/guides/public-source-pilot.html) · [Optional 14-day trial notes](https://verify.aiinfralab.dev/trial.html?lang=en) (no automatic submission).
 
-日本語：AI VERIFYは公開原文と指定した引用・数値・日付を照合するホスト型MCPサーバーです。対応クライアントに上記URLをリモートHTTPとして登録します。実装本体は非公開、文書リポジトリから自前で起動する必要はありません。公開資料・架空例のみ。真偽や意味は保証しません。
+日本語：AI INFRA LAB / VERIFYは公開原文と指定した引用・数値・日付を照合するホスト型MCPサーバーです。対応クライアントに上記URLをリモートHTTPとして登録します。実装本体は非公開、文書リポジトリから自前で起動する必要はありません。公開資料・架空例のみ。真偽や意味は保証しません。
 
 ---
 
@@ -285,7 +287,7 @@ Expected: PASS for the selected quote. Change 3000 to 30000 in the expected quot
 
 **Web68 — [Export a status-only revision summary](https://verify.aiinfralab.dev/revision-compare.html):** Download a summary of manually paired results without source, values, excerpts, source fingerprint, IDs or timestamps; unsigned, not new verification.
 
-**Web66 — [Compare verification revisions](https://verify.aiinfralab.dev/revision-compare.html):** Compare two separate, unsigned AI VERIFY result JSON records with the same normalized source fingerprint and engine version. Confirm the same intended item order manually. See newly passing, no longer passing, changed and unresolved selected items. Browser-local comparison only; no new verification, authenticity or truth guarantee, no input upload or new MCP tool. 修正前後の記録を比較できます。同じ対象・順番は手動確認が必要です。
+**Web66 — [Compare verification revisions](https://verify.aiinfralab.dev/revision-compare.html):** Compare two separate, unsigned AI INFRA LAB / VERIFY result JSON records with the same normalized source fingerprint and engine version. Confirm the same intended item order manually. See newly passing, no longer passing, changed and unresolved selected items. Browser-local comparison only; no new verification, authenticity or truth guarantee, no input upload or new MCP tool. 修正前後の記録を比較できます。同じ対象・順番は手動確認が必要です。
 
 **Web65 — [12 agent tool-choice and abstention probes](https://verify.aiinfralab.dev/guides/agent-choice-eval.html):** Copy fictional tasks into a permitted connected AI without naming a tool; inspect actual calls, item statuses and unchecked scope. The eight prescribed calls passed provider-local Worker tests; four no-call boundary scenarios are authored expectations, not model results. Download the [structured cases](https://verify.aiinfralab.dev/guides/agent-choice-eval.json). AIの照合呼出・見送りを12の架空課題で確認するガイドです。実際のモデルの自動呼出率は未測定。
 
@@ -335,7 +337,7 @@ We build tools for trustworthy AI workflows, starting with deterministic checks 
 
 [Try one real task and share feedback / 実務1件のβ募集](https://github.com/norihisa5/ai-verify/issues/1)
 
-For AI-written articles, reports and release notes, use AI VERIFY as a small source-check step immediately before publishing or delivering each revision. Compare up to 12 selected quotations or complete anchored numeric/date fields against supplied public or fictional source text. Review mismatches and unknowns, revise the draft rather than the source, and run a separate check.
+For AI-written articles, reports and release notes, use AI INFRA LAB / VERIFY as a small source-check step immediately before publishing or delivering each revision. Compare up to 12 selected quotations or complete anchored numeric/date fields against supplied public or fictional source text. Review mismatches and unknowns, revise the draft rather than the source, and run a separate check.
 
 **[Try in your browser](https://verify.aiinfralab.dev/en/#try)** · [日本語](https://verify.aiinfralab.dev/#try) · [When should an AI call it?](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call)
 
@@ -433,9 +435,9 @@ The browser demo has no third-party analytics tag or verification input upload/p
 
 **公開前に、AIの引用を原文の言葉と照合。**
 
-記事・レポートの直接引用に言い換えが紛れていないか、公開前に確認。手元の公開原文と最大12件の引用文をまとめて照合し、引用側を直して再確認できます。言い換えでも不一致になり、意味の誤りは判定しません。AI VERIFYは、引用元の記事・ページの文章と、あなたが指定した数字・日付・引用が一致するかを確認するツールです。本文をコピーして貼り付け、確認したい項目を入力します。指定していない箇所や、内容の真偽は判定しません。
+記事・レポートの直接引用に言い換えが紛れていないか、公開前に確認。手元の公開原文と最大12件の引用文をまとめて照合し、引用側を直して再確認できます。言い換えでも不一致になり、意味の誤りは判定しません。AI INFRA LAB / VERIFYは、引用元の記事・ページの文章と、あなたが指定した数字・日付・引用が一致するかを確認するツールです。本文をコピーして貼り付け、確認したい項目を入力します。指定していない箇所や、内容の真偽は判定しません。
 
-**[無料Web体験版はこちら](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)**。ログイン不要でブラウザ内で処理し、入力原文をAI VERIFYサーバーへ送信しません。βでは公開資料・架空サンプルのみをお使いください。
+**[無料Web体験版はこちら](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)**。ログイン不要でブラウザ内で処理し、入力原文をAI INFRA LAB / VERIFYサーバーへ送信しません。βでは公開資料・架空サンプルのみをお使いください。
 
 PASSは原文との一致を表し、情報の真偽・意味・出典の真正性を保証しません。UNKNOWNは確認済みとして扱えません。数値には単位・通貨を含め、対象の直前・直後の文字列を指定します。URLからの自動取得、OCR、MCPでのPDF読み込み、任意の単位換算は未対応です。Web体験版では文字情報がある公開PDFの指定1ページを端末内で読み込めます（8 MiBまで）。
 
@@ -469,7 +471,7 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 
 **Release-note review for agent developers / 開発者向け公開前照合 (Web46):** [Try a fictional changelog-to-release-note review](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/release-note-check.html). Connect to the registered public MCP, check a changed quotation, wrong batch limit and ambiguous date, review the revision, then recheck. The provider obtained the expected FAIL/FAIL/UNKNOWN and then three PASS through the public endpoint with the original source unchanged. This is a synthetic API check, not evidence of chat-driven or third-party use. 公開変更履歴から生成したリリースノートを照合する日英レシピ。判定は指定箇所の表記一致のみ。機密を送らず、人が修正内容を確認してから再照合してください。
 
-**Optional usage feedback / 任意の利用報告 (Web44):** [Try AI VERIFY in your browser](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/?utm_source=github) · [日本語](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/?utm_source=github). After a completed single-source check, a separate optional form lets you report sample use, first real-work use, repeat use on another day, or lack of usefulness. Only the selected category and broad channel are sent and counted by day; no source, results, user identifier or advertising tag. Counts are voluntary responses, not unique users or measured retention. Verification inputs remain browser-local. The previous no-storage statements concern verification inputs/results; the optional feedback form stores aggregate response counts separately. 照合後の任意報告は原文・結果を送らず、用途・流入元分類別の日次件数のみ集計します。
+**Optional usage feedback / 任意の利用報告 (Web44):** [Try AI INFRA LAB / VERIFY in your browser](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/?utm_source=github) · [日本語](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/?utm_source=github). After a completed single-source check, a separate optional form lets you report sample use, first real-work use, repeat use on another day, or lack of usefulness. Only the selected category and broad channel are sent and counted by day; no source, results, user identifier or advertising tag. Counts are voluntary responses, not unique users or measured retention. Verification inputs remain browser-local. The previous no-storage statements concern verification inputs/results; the optional feedback form stores aggregate response counts separately. 照合後の任意報告は原文・結果を送らず、用途・流入元分類別の日次件数のみ集計します。
 
 **Correct and recheck / 修正後の再照合 (Web43):** [Use the multi-source browser checker](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). Matched or mismatched anchored values display the supplied and observed fields locally. Revise the actual draft, edit the expected fields and run a separate check. With identical supplied passages and positional check structure, compare previous/current counts; this is not proof of the draft correction or unchanged claims. No persistent history or billing.
 
@@ -479,7 +481,7 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 
 **Multiple supplied sources / 複数資料の照合 (Web39):** [Review and check up to five passages separately](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). Browser-local; input labels are unverified, no source fetching or whole-answer verdict. Free beta helper, not a new MCP tool.
 
-**When should an AI call AI VERIFY? / AI自身の呼び出しルール (Web37):** [Copy optional English or Japanese guidance](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call) into existing project instructions or task prompts after connecting and obtaining permission. Keep sources separate; leave items unchecked if the source or tool is unavailable. No automatic installation or execution.
+**When should an AI call AI INFRA LAB / VERIFY? / AI自身の呼び出しルール (Web37):** [Copy optional English or Japanese guidance](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call) into existing project instructions or task prompts after connecting and obtaining permission. Keep sources separate; leave items unchecked if the source or tool is unavailable. No automatic installation or execution.
 
 **For agent developers / AI開発者向け (Web36):** [Test the public MCP connection and verification workflow](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#smoke-test) · [Download the synthetic Node.js smoke-check script](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/mcp-smoke-check.mjs). Review it before running with Node.js 20+. No dependencies, credentials or real documents. The script checks actual tool results (PASS/FAIL/UNKNOWN, then separately corrected PASS), with unchanged source and distinct IDs. This is a bounded provider-side connection/contract test, not a tested third-party AI client or adoption claim.
 
