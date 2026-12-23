@@ -341,13 +341,13 @@ We build tools for trustworthy AI workflows, starting with deterministic checks 
 
 For AI-written articles, reports and release notes, use AI INFRA LAB / VERIFY as a small source-check step immediately before publishing or delivering each revision. Compare up to 12 selected quotations or complete anchored numeric/date fields against supplied public or fictional source text. Review mismatches and unknowns, revise the draft rather than the source, and run a separate check.
 
-**[Try in your browser](https://verify.aiinfralab.dev/en/#try)** · [日本語](https://verify.aiinfralab.dev/#try) · [When should an AI call it?](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call)
+**[Try in your browser](https://verify.aiinfralab.dev/en/#try)** · [日本語](https://verify.aiinfralab.dev/#try) · [When should an AI call it?](https://verify.aiinfralab.dev/agents.html#when-to-call)
 
 **公開・提出前の原文照合。** AIが作った記事・レポート・リリースノートの指定引用・数値・日付を、取得済みの公開原文と照合。不一致・未確認は文脈を見て成果物を修正し、別の照合で再確認します。
 
 Free public beta. No signup or AI connection for the browser check; verification inputs are processed in the page. Use public or fictional text only. Remote MCP tools process inputs on a server. Literal matching normalizes whitespace and Unicode NFC; it does not verify truth, meaning, attribution or source authenticity. No automatic URL fetching; the browser supports local import of one text-bearing PDF page, while remote MCP requires supplied source text. Connecting a tool does not automatically check every answer.
 
-[Check, correct and recheck a quotation](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-ai-quotes.html) · [Try a release-note review](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/release-note-check.html) · [Optional AI setup](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)
+[Check, correct and recheck a quotation](https://verify.aiinfralab.dev/guides/check-ai-quotes.html) · [Try a release-note review](https://verify.aiinfralab.dev/guides/release-note-check.html) · [Optional AI setup](https://verify.aiinfralab.dev/connect.html#downloads)
 
 This public repository contains documentation and fictional examples. The verification engine is private; this is not an open-source engine release. Real-work savings and repeat use remain unverified.
 
@@ -357,11 +357,11 @@ This public repository contains documentation and fictional examples. The verifi
 
 | AI client | Available setup |
 |---|---|
-| ChatGPT | [Manual beta plugin ZIP and steps](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/plugin.html) |
-| Claude / Claude Desktop | [Remote-connector URL and setup ZIP](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) |
-| Claude Code | [Project settings entry and setup ZIP](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) |
-| GitHub Copilot CLI | [CLI settings entry and setup ZIP](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) |
-| Gemini CLI | [Streamable HTTP settings entry and setup ZIP](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) |
+| ChatGPT | [Manual beta plugin ZIP and steps](https://verify.aiinfralab.dev/plugin.html) |
+| Claude / Claude Desktop | [Remote-connector URL and setup ZIP](https://verify.aiinfralab.dev/connect.html#downloads) |
+| Claude Code | [Project settings entry and setup ZIP](https://verify.aiinfralab.dev/connect.html#downloads) |
+| GitHub Copilot CLI | [CLI settings entry and setup ZIP](https://verify.aiinfralab.dev/connect.html#downloads) |
+| Gemini CLI | [Streamable HTTP settings entry and setup ZIP](https://verify.aiinfralab.dev/connect.html#downloads) |
 
 The guides and downloads are published. ZIP import and chat-driven calls remain unverified; an available guide is not a tested integration. The limited Claude Code connection status and independent listing status are described below. Follow the client-specific steps, preserve existing settings, and check actual tool output. This describes Gemini CLI, not the consumer Gemini chat app. Copilot CLI settings are separate from VS Code settings.
 
@@ -379,7 +379,7 @@ PASS does not establish that the information is true, that a source is authentic
 
 ## Try one task
 
-1. Open the [browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/). No sign-in or card is required.
+1. Open the [browser demo](https://verify.aiinfralab.dev/en/). No sign-in or card is required.
 2. Try the matching, mismatching, and unknown examples.
 3. Choose the option to start with your own text, then paste a short excerpt from a public article, price page or announcement you use. A URL alone is not fetched.
 4. Add a quote, number including its unit/currency, or a complete date. Numbers and dates require the literal text immediately before and after the target.
@@ -406,7 +406,7 @@ This returns PASS. Changing the expected value to `600万円` returns FAIL. Movi
 
 ## Several quotations from one source
 
-Open [Add multiple quotations](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#quotes), paste one quotation per line without outer quotation marks, then choose **Set these quotations as checks**. This replaces the current checks. Use one source passage at a time, confirm it is public or fictional, and run the check. Up to 12 quotations, each up to 1,000 Unicode code points.
+Open [Add multiple quotations](https://verify.aiinfralab.dev/en/#quotes), paste one quotation per line without outer quotation marks, then choose **Set these quotations as checks**. This replaces the current checks. Use one source passage at a time, confirm it is public or fictional, and run the check. Up to 12 quotations, each up to 1,000 Unicode code points.
 
 Compare the full task with your current method: browser Find, your existing assertions or trace, or the AI’s own citation/grounding checks. Include finding and pasting the source, choosing checks, and rechecking results. If it adds work or misses the problem you care about, tell us. It does not find sources, assess whether a quotation is used in context, or judge whether a claim is true.
 
@@ -427,7 +427,7 @@ Browser agents can start with the [agent guide](docs/agents.md), [llms.txt](http
 
 Read [public MCP setup](docs/MCP_BETA.md). The public endpoint uses no authentication; there is no separate API-key signup, automatic billing or production SLA. Do not paste credentials or private material into a GitHub Issue.
 
-We are looking for the first **five people**, working individually or in a team, who already check AI-written articles, proposals, comparison tables or notes against public material. Start with one task using a public source. Tell us, in your own words, how preparation, correction and rechecking compare with Find/grep or your usual AI. Timings and a return visit are optional. Use this repository's [beta feedback and bug report forms](https://github.com/norihisa5/ai-verify/issues) for information you can discuss publicly. You can also [contact @kinshicho555](https://x.com/kinshicho555?s=11) with your use case.
+We are looking for the first **five people**, working individually or in a team, who already check AI-written articles, proposals, comparison tables or notes against public material. Start with one task using a public source. Tell us, in your own words, how preparation, correction and rechecking compare with Find/grep or your usual AI. Timings and a return visit are optional. Use this repository's [beta feedback and bug report forms](https://github.com/norihisa5/ai-verify/issues) for information you can discuss publicly. For a non-public workflow note, [use the optional English feedback form](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). Try the same public-source task again on another day using the [14-day trial diary](https://verify.aiinfralab.dev/trial.html?lang=en); tell us whether saved conditions and history would be useful. No purchase commitment or confidential material.
 
 ## Privacy
 
@@ -443,13 +443,13 @@ The browser demo has no third-party analytics tag or verification input upload/p
 
 PASSは原文との一致を表し、情報の真偽・意味・出典の真正性を保証しません。UNKNOWNは確認済みとして扱えません。数値には単位・通貨を含め、対象の直前・直後の文字列を指定します。URLからの自動取得、OCR、MCPでのPDF読み込み、任意の単位換算は未対応です。Web体験版では文字情報がある公開PDFの指定1ページを端末内で読み込めます（8 MiBまで）。
 
-[使うAIを選ぶ・導入手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)から、ChatGPT・Claude・Claude Code・Copilot CLI・Gemini CLI向けの配布ファイルと接続方法を確認できます。ChatGPT用は手動追加βパッケージ、他のAI用は設定・手順ZIPです。ZIP取込や会話内実呼出は未確認です。限定的なClaude Code接続確認と掲載状況は下記を参照してください。接続だけで全回答を自動検査するものではありません。
+[使うAIを選ぶ・導入手順](https://verify.aiinfralab.dev/connect.html#downloads)から、ChatGPT・Claude・Claude Code・Copilot CLI・Gemini CLI向けの配布ファイルと接続方法を確認できます。ChatGPT用は手動追加βパッケージ、他のAI用は設定・手順ZIPです。ZIP取込や会話内実呼出は未確認です。限定的なClaude Code接続確認と掲載状況は下記を参照してください。接続だけで全回答を自動検査するものではありません。
 
 このリポジトリは導入文書と架空JSONの公開用です。公開MCPβは認証・APIキー・支払登録なしで、公開/架空の原文だけを受け付けます。接続版はサーバーで処理します。別の開発用本体と工程検査alphaは本人限定のままです。自動課金・SDKは提供していません。
 
 **[AIエージェント向けの入口](docs/agents.md)**も用意しています。機械可読の案内・入力スキーマ・架空3例を公開し、対応ブラウザ向けにはWebMCPによるローカル照合を実験実装しています。ページを開いている間だけ利用でき、非対応環境では通常の画面から試せます。このブラウザ向け機能と、公開MCPβのサーバー処理は別です。
 
-AIで記事・提案書・比較表・学習メモを作り、公開情報を見直している方を募集しています。個人・法人、職種は問いません。まず5名のいつもの作業で、入力準備・再確認まで含めて手間が減るか、別の日にも使いたいか、使いにくい点を確かめたいと考えています。[GitHubのβ参加・不具合報告フォーム](https://github.com/norihisa5/ai-verify/issues)で、公開できる用途や感想を受け付けています。[X @kinshicho555](https://x.com/kinshicho555?s=11)の募集投稿への返信、または利用可能なDMでも相談できます。原文や機密情報の送付は不要です。
+AIで記事・提案書・比較表・学習メモを作り、公開情報を見直している方を募集しています。個人・法人、職種は問いません。まず5名のいつもの作業で、入力準備・再確認まで含めて手間が減るか、別の日にも使いたいか、使いにくい点を確かめたいと考えています。[GitHubのβ参加・不具合報告フォーム](https://github.com/norihisa5/ai-verify/issues)で、公開できる用途や感想を受け付けています。[任意の利用意向・改善点フォーム](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)でも非公開のワークフロー相談用メモを作成できます。[14日間の試用日誌](https://verify.aiinfralab.dev/trial.html)を使って別の日に同じ公開資料の照合を試し、条件や履歴の保存が継続利用に役立つか教えてください。購入の約束や原文・機密情報の送付は不要です。
 
 AI INFRA LAB · Project 001 · Engine 0.4.6-beta
 
@@ -471,9 +471,9 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 
 **Agent tool selection probe / AI自身の呼出テスト (Web47):** [Try three fictional tasks without naming the tool](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/agent-selection-probe.html). Inspect actual tool traces: quotation agreement, numeric mismatch, and absent source (unchecked/no call). The provider explicitly selected the connected public beta in ChatGPT and obtained PASS and FAIL, not unprompted selection or independent adoption. 原文未取得時は未照合。実呼出をAIの自己申告と区別。任意報告のみ、新規追跡なし。
 
-**Release-note review for agent developers / 開発者向け公開前照合 (Web46):** [Try a fictional changelog-to-release-note review](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/release-note-check.html). Connect to the registered public MCP, check a changed quotation, wrong batch limit and ambiguous date, review the revision, then recheck. The provider obtained the expected FAIL/FAIL/UNKNOWN and then three PASS through the public endpoint with the original source unchanged. This is a synthetic API check, not evidence of chat-driven or third-party use. 公開変更履歴から生成したリリースノートを照合する日英レシピ。判定は指定箇所の表記一致のみ。機密を送らず、人が修正内容を確認してから再照合してください。
+**Release-note review for agent developers / 開発者向け公開前照合 (Web46):** [Try a fictional changelog-to-release-note review](https://verify.aiinfralab.dev/guides/release-note-check.html). Connect to the registered public MCP, check a changed quotation, wrong batch limit and ambiguous date, review the revision, then recheck. The provider obtained the expected FAIL/FAIL/UNKNOWN and then three PASS through the public endpoint with the original source unchanged. This is a synthetic API check, not evidence of chat-driven or third-party use. 公開変更履歴から生成したリリースノートを照合する日英レシピ。判定は指定箇所の表記一致のみ。機密を送らず、人が修正内容を確認してから再照合してください。
 
-**Optional usage feedback / 任意の利用報告 (Web44):** [Try AI INFRA LAB / VERIFY in your browser](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/?utm_source=github) · [日本語](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/?utm_source=github). After a completed single-source check, a separate optional form lets you report sample use, first real-work use, repeat use on another day, or lack of usefulness. Only the selected category and broad channel are sent and counted by day; no source, results, user identifier or advertising tag. Counts are voluntary responses, not unique users or measured retention. Verification inputs remain browser-local. The previous no-storage statements concern verification inputs/results; the optional feedback form stores aggregate response counts separately. 照合後の任意報告は原文・結果を送らず、用途・流入元分類別の日次件数のみ集計します。
+**Optional usage feedback / 任意の利用報告 (Web44):** [Try AI INFRA LAB / VERIFY in your browser](https://verify.aiinfralab.dev/en/?utm_source=github) · [日本語](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/?utm_source=github). After a completed single-source check, a separate optional form lets you report sample use, first real-work use, repeat use on another day, or lack of usefulness. Only the selected category and broad channel are sent and counted by day; no source, results, user identifier or advertising tag. Counts are voluntary responses, not unique users or measured retention. Verification inputs remain browser-local. The previous no-storage statements concern verification inputs/results; the optional feedback form stores aggregate response counts separately. 照合後の任意報告は原文・結果を送らず、用途・流入元分類別の日次件数のみ集計します。
 
 **Correct and recheck / 修正後の再照合 (Web43):** [Use the multi-source browser checker](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). Matched or mismatched anchored values display the supplied and observed fields locally. Revise the actual draft, edit the expected fields and run a separate check. With identical supplied passages and positional check structure, compare previous/current counts; this is not proof of the draft correction or unchanged claims. No persistent history or billing.
 
@@ -483,7 +483,7 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 
 **Multiple supplied sources / 複数資料の照合 (Web39):** [Review and check up to five passages separately](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/source-pack.html). Browser-local; input labels are unverified, no source fetching or whole-answer verdict. Free beta helper, not a new MCP tool.
 
-**When should an AI call AI INFRA LAB / VERIFY? / AI自身の呼び出しルール (Web37):** [Copy optional English or Japanese guidance](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html#when-to-call) into existing project instructions or task prompts after connecting and obtaining permission. Keep sources separate; leave items unchecked if the source or tool is unavailable. No automatic installation or execution.
+**When should an AI call AI INFRA LAB / VERIFY? / AI自身の呼び出しルール (Web37):** [Copy optional English or Japanese guidance](https://verify.aiinfralab.dev/agents.html#when-to-call) into existing project instructions or task prompts after connecting and obtaining permission. Keep sources separate; leave items unchecked if the source or tool is unavailable. No automatic installation or execution.
 
 **For agent developers / AI開発者向け (Web36):** [Test the public MCP connection and verification workflow](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#smoke-test) · [Download the synthetic Node.js smoke-check script](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/mcp-smoke-check.mjs). Review it before running with Node.js 20+. No dependencies, credentials or real documents. The script checks actual tool results (PASS/FAIL/UNKNOWN, then separately corrected PASS), with unchanged source and distinct IDs. This is a bounded provider-side connection/contract test, not a tested third-party AI client or adoption claim.
 
@@ -498,7 +498,7 @@ The caller must obtain the actual source text. `verify_draft_quotes` prepares up
 
 ## First connected task / 接続後の最初の1工程
 
-**Web release 21 (2026-12-18):** [English practical guide](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-ai-quotes.html) · [日本語の実用ガイド](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/ai-quote-check-ja.html). Start with an included fictional source and draft, inspect a mismatch, revise the quotation and check again. The [connection page](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html) now offers copy buttons for the endpoint, Claude Code setup command and the workflow request. These are setup aids; installation and tool calls in each target AI client remain unverified. Public or fictional material only; remote checks run on a server.
+**Web release 21 (2026-12-18):** [English practical guide](https://verify.aiinfralab.dev/guides/check-ai-quotes.html) · [日本語の実用ガイド](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/ai-quote-check-ja.html). Start with an included fictional source and draft, inspect a mismatch, revise the quotation and check again. The [connection page](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html) now offers copy buttons for the endpoint, Claude Code setup command and the workflow request. These are setup aids; installation and tool calls in each target AI client remain unverified. Public or fictional material only; remote checks run on a server.
 
 公開原文の準備・引用の修正・再照合までを、普段使うAI内で試すための案内です。接続案内のコピー機能と、原文・回答案入りの架空例を追加しました。現在のFind/grep等と、導入・入力準備・修正後の確認を含む全工程で比べてください。時短・利用人数・競合優位は未測定です。
 
@@ -542,7 +542,7 @@ After an actual browser-local check, choose **Copy check summary without source 
 
 ## Web release 34 — AI-to-browser JSON handoff / 接続なしで照合依頼を渡す
 
-If your AI cannot connect to MCP or WebMCP, [copy a preparation prompt and load the resulting JSON in the browser](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#request-import). Review source text and checks, confirm public or fictional material, then run a separate verification. Loading replaces form inputs, not a verdict. Invalid requests leave current checks unchanged; no additional data transmission or persistence. This is not an automatic AI integration.
+If your AI cannot connect to MCP or WebMCP, [copy a preparation prompt and load the resulting JSON in the browser](https://verify.aiinfralab.dev/en/#request-import). Review source text and checks, confirm public or fictional material, then run a separate verification. Loading replaces form inputs, not a verdict. Invalid requests leave current checks unchanged; no additional data transmission or persistence. This is not an automatic AI integration.
 
 [日本語の入力画面](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/#request-import)で、接続できないAIが作った照合依頼JSONを読み込めます。読み込みだけでは未照合です。公開原文と確認項目を見直し、確認チェックを入れて照合してください。
 
