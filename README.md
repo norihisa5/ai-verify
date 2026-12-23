@@ -62,7 +62,7 @@ Expert/Team USD illustrations use the [Bank of Japan quotation, 21 Dec 2026, 17:
 
 **What would make Pro worth paying for? / 月額で使うなら何が必要ですか？** [利用意向を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No automatic submission, confidential source text or payment.
 
-**Recurring SEO, market research or client reports?** Try two revisions of the same public/fictional report using the [SEO example](docs/SEO_REPORT_QA.md) or [research report QA guide](docs/RESEARCH_REPORT_QA.md). Tell us which follow-up you repeat and whether saved cross-device history or an unresolved queue would make the proposed monthly plan worthwhile. [Optional beta feedback](https://github.com/norihisa5/ai-verify/issues/1). No purchase or commitment.
+**Recurring SEO, market research or client reports?** Try two revisions of the same public/fictional report using the [SEO example](docs/SEO_REPORT_QA.md) or [research report QA guide](docs/RESEARCH_REPORT_QA.md). Tell us which follow-up you repeat and whether saved cross-device history or an unresolved queue would make the proposed monthly plan worthwhile. [Optional beta feedback](https://github.com/norihisa5/ai-verify/issues/1). [Plan the next review in the optional 14-day diary](https://verify.aiinfralab.dev/trial.html?lang=en) ([日本語](https://verify.aiinfralab.dev/trial.html)): download a generic calendar event and import it yourself; no automatic reminder or submission. No purchase or commitment.
 
 **SEO・市場調査・顧客向けレポートを繰り返し作る方へ：**同じ公開・架空資料の2版で試し、前回から繰り返す作業と、履歴・未確認項目の保存が月額利用の理由になるかを教えてください。購入・契約は不要です。
 
