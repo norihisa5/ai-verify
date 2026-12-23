@@ -81,3 +81,5 @@ If a revised draft says "June orders: 48", the number 48 exists in the source, b
 The second result proves only the selected May field matches; it cannot verify the June statement. The third is ambiguous because its anchor occurs more than once. Avoid treating an ambiguous or unreviewed selection as approval.
 
 For your next recurring report, try a deliberate period/metric swap, then check the intended anchor using the [free browser checker](https://verify.aiinfralab.dev/en/?utm_source=github). If locating the right evidence or repeating the same checks is still painful, tell us which step and roughly how often you do it in [issue #1](https://github.com/norihisa5/ai-verify/issues/1). Use public or fictional examples only. This is a local demonstration, not a claim of accuracy on real-world reports.
+
+For editorial or survey reports, see also the [survey report QA example](SURVEY_REPORT_QA.md), which exercises unit ambiguity, date mismatches and a changed literal qualification.
