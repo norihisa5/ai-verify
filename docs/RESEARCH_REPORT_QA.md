@@ -60,3 +60,24 @@ Share only aggregate timing and workflow notes, never source text or credentials
 | Would that justify US$12.99/month before applicable tax? Why or why not? | |
 
 [Share optional feedback](https://github.com/norihisa5/ai-verify/issues/1). No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
+
+
+## 5. Do not mistake a matching number for a matching claim
+
+A common recurring-report review task is to check **the correct month and metric**, not just whether the number occurs anywhere. Use this fictional source:
+
+```text
+Fictional report: April orders: 48; May orders: 48; June orders: 64.
+```
+
+If a revised draft says "June orders: 48", the number 48 exists in the source, but belongs to the wrong period. These three independent selected checks were run locally against AI VERIFY engine 0.4.7-beta on 2026-12-23:
+
+| Before anchor (include trailing space) | Expected | After anchor | Observed result |
+|---|---:|---|---|
+| June orders: | 48 | . | FAIL |
+| May orders: | 48 | ; June | PASS |
+| orders: | 48 | ; | UNKNOWN |
+
+The second result proves only the selected May field matches; it cannot verify the June statement. The third is ambiguous because its anchor occurs more than once. Avoid treating an ambiguous or unreviewed selection as approval.
+
+For your next recurring report, try a deliberate period/metric swap, then check the intended anchor using the [free browser checker](https://verify.aiinfralab.dev/en/?utm_source=github). If locating the right evidence or repeating the same checks is still painful, tell us which step and roughly how often you do it in [issue #1](https://github.com/norihisa5/ai-verify/issues/1). Use public or fictional examples only. This is a local demonstration, not a claim of accuracy on real-world reports.
