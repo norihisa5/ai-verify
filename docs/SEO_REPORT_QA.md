@@ -42,6 +42,25 @@ Correct November clicks to 13,820 and the reporting end to 2026-11-30. Then rech
 
 **Observed provider-run hosted test** (23 December 2026 JST, engine v0.4.6-beta): first run 3 PASS / 2 FAIL / 0 UNKNOWN; corrected run 5 PASS / 0 FAIL / 0 UNKNOWN. This is a controlled example, not independent validation, performance evidence or real customer usage. The checks establish literal or anchored field agreement with supplied text, not truth, provenance, completeness, meaning or report approval.
 
+## Weekly reporting: resolve an UNKNOWN instead of treating it as PASS
+
+A second fictional example covers a USD amount and duplicate field labels. The hosted free beta was tested on 23 December 2026 JST using engine v0.4.7-beta.
+
+```text
+Weekly report: Paid clicks: 1,250; Signups: 34; Cost per signup: 85 USD; Reporting end: 2026-12-20. Note: Trial accounts excluded. Paid clicks: 9,999; Signups: 0.
+```
+
+| Check | First selection | After clarification/correction |
+|---|---|---|
+| Cost per signup | `85 USD` — PASS | `USD 85` — PASS (same explicit currency in this tested case) |
+| Current week's paid clicks | `Paid clicks: ` / `;` — UNKNOWN (duplicate label) | `Weekly report: Paid clicks: ` / `; Signups: 34` — PASS for 1,250 |
+| Reporting end | 2026-12-19 — FAIL | 2026-12-20 — PASS |
+| Exact caveat | Trial accounts excluded. — PASS | Same exact quote — PASS |
+
+Observed provider QA: 2 PASS / 1 FAIL / 1 UNKNOWN → 4 PASS / 0 FAIL / 0 UNKNOWN. This was a synthetic test, not an external customer's report. Do not change the source to obtain PASS; narrow the anchors using context, correct the draft's reporting date, and independently ensure the selected fields and required caveat actually appear in the draft. A currency code is not a conversion to another currency, and matching selected fields is not approval of the whole report.
+
+日本語：重複するクリック数のラベルは UNKNOWN のまま扱い、週次レポートの見出しを含む一意のアンカーで再照合。明示的な USD コードの前置・後置の一致もこの架空例で確認しました。為替換算や異通貨の同一視ではありません。
+
 ## Would this help in your workflow?
 
 Try it on public or fictional data only. No confidential client reports.
