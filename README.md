@@ -1,5 +1,9 @@
 # AI VERIFY
 
+<img src="https://verify.aiinfralab.dev/assets/ai-verify-icon.png" alt="AI VERIFY logo" width="80" height="80">
+
+**By AI INFRA LAB**
+
 **Check AI-generated reports against the source text you already have.** Select a quote, number or date, then see PASS, FAIL or UNKNOWN. Reuse saved conditions for manual rechecks when the source changes.
 
 **AIが書いたレポートを、手元の原文と照合。** 引用・数値・日付を指定してPASS／FAIL／UNKNOWNを確認し、原文が更新されたら保存した条件で手動再照合できます。
