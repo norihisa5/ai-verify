@@ -61,6 +61,22 @@ Observed provider QA: 2 PASS / 1 FAIL / 1 UNKNOWN → 4 PASS / 0 FAIL / 0 UNKNOW
 
 日本語：重複するクリック数のラベルは UNKNOWN のまま扱い、週次レポートの見出しを含む一意のアンカーで再照合。明示的な USD コードの前置・後置の一致もこの架空例で確認しました。為替換算や異通貨の同一視ではありません。
 
+## Evaluate recurring use before choosing a paid plan
+
+Try three actual reporting cycles (or three distinct revisions of a public or fictional report). Include the time required to select and review checks, not just the time the engine takes.
+
+| Run | Task | Manual review time | Tool-assisted review time | Missed or unresolved items |
+|---|---|---|---|---|
+| 1 | Select fields, review the first draft, correct and recheck | — | — | — |
+| 2 | Reuse the saved conditions on a new revision; confirm the anchors are still unique | — | — | — |
+| 3 | Return for the next reporting period; revalidate conditions and compare corrections | — | — | — |
+
+Keep both samples and timings locally. Use the same selected items in the manual and tool-assisted review. Record UNKNOWN separately and investigate it; do not count it as a verified match. Include time to examine the original context and check the final draft. Do not extrapolate the result to unselected claims.
+
+If the free workflow already meets your needs, keep using it. If repeated setup or organizing revision evidence remains a problem, tell us which workflow is worth paying for, how often you would use it, and whether the proposed Pro price is appropriate. The feedback form is optional; please share only non-sensitive observations, not original private reports.
+
+日本語：3回のレポート作業で、条件設定・原文確認・修正・再照合を含む時間を手動確認と比較します。UNKNOWN は未確定として記録し、実際に繰り返して使いたい機能を任意でお知らせください。
+
 ## Would this help in your workflow?
 
 Try it on public or fictional data only. No confidential client reports.
