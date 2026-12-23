@@ -47,6 +47,10 @@ Free browser-local checks and a separate public MCP beta are available for publi
 
 **Team:** proposed from ¥9,800/month (illustrative equivalent from about US$60.59/month; not for sale, tax treatment undecided). **Team：月額9,800円〜（参考換算約US$60.59〜、未販売・税の扱い未確定）**。
 
+**Expert is the highest individual tier; Team is a separate organizational plan, not an Expert upgrade.** Team research: shared review workspace, role-based access, reviewer assignment and approvals, audit exports, and organization billing. Seats, allowances, pricing and availability are not finalized. [Discuss team needs](https://verify.aiinfralab.dev/pricing.html?utm_source=github#team-research) (optional email draft, no purchase or contract; please share no confidential documents).
+
+**Expertは個人向け最上位、Teamは法人・チーム向けの別プラン。** 共有ワークスペース・権限管理・確認担当と承認・監査用出力・組織請求を検討中。席数・利用枠・最終料金・提供時期は未確定。[チーム利用を相談](https://verify.aiinfralab.dev/pricing.html?utm_source=github#team-research)（任意メール下書き、購入・契約なし、機密資料不要）。
+
 Expert/Team USD illustrations use the [Bank of Japan quotation, 21 Dec 2026, 17:00 JST](https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261221.pdf), midpoint ¥161.74 per US$1 (historical reference; not live rates or USD prices). See [pricing](https://verify.aiinfralab.dev/pricing.html#plans) for the dated reference used on the site. Expert・Teamは日銀2026年12月21日17:00 JST公表値の仲値161.74円/USDで参考換算したもので、固定USD価格・請求額ではありません。Proのみ独立固定価格です。
 
 **What would make Pro worth paying for? / 月額で使うなら何が必要ですか？** [利用意向を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No automatic submission, confidential source text or payment.
