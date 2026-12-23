@@ -5,6 +5,18 @@
 
 For professionals preparing client-facing summaries of public notices that change over time. This is a fictional exercise, not a real grant, qualification decision, legal or financial advice, or customer outcome.
 
+## まずはブラウザで3回の照合 / Try the guided example first
+
+[補助金の改訂デモを開く / Open the grant revision demo](https://verify.aiinfralab.dev/review-set.html?utm_source=github#grant-demo)
+
+JSONを手入力せず、架空例を使って次の流れを体験できます。
+
+1. 旧版の資料を読み込み、公開・架空資料の確認をして照合。
+2. 改訂版の原文へ差し替え、旧版の指定値のまま再照合。
+3. 下書きの指定値を修正し、再照合。曖昧な日付はUNKNOWNとして残す。
+
+実務では公募要領等を目視で確認し、照合対象を自分で指定します。制度の判定・自動監視・改訂通知は行いません。
+
 ## 1. 旧版で照合 / Baseline
 
 ```text
@@ -133,6 +145,14 @@ Use the Free review-set page. Paste the profile and selected values into their r
 ## 4. 毎回の作業につなげる / Repeat-use research
 
 Freeでは照合条件を端末に保存し、次の原文を入力して手動で再照合できます。次の改訂時に、条件の再設定にかかった時間、修正した項目、未確認の持ち越し件数を手元で記録してください。
+
+### 14日間の無料試用：実務で役立つかを確認する
+
+- 1回目：既に公開された案内文を使い、照合箇所の選択から確認完了までの総時間と未確認項目を手元に記録。
+- 2回目：別の日に公開資料の改訂版（または別の公開資料）を使い、同じ手順で確認。
+- 目視だけの場合との違い、毎週使う可能性、保存・引継ぎで困った点を比較。任意のフィードバックには個人情報や顧客情報を含めない。
+
+A two-session pilot over 14 days: use public material only, track total workflow time including manual selection, unresolved items and whether you would use it again. Compare with your usual manual review; do not interpret a match as eligibility or legal advice.
 
 Proは、アカウントに紐付いた保存条件・履歴・未確認項目の引継ぎを目指しています。自動監視・制度情報の自動取得・申請可否の判定は提供していません。Proは未販売です。
 
