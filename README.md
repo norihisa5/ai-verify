@@ -12,6 +12,10 @@ Free browser-local checks and a separate public MCP beta are available for publi
 
 無料ブラウザ内照合と公開MCPβは公開・架空資料向け。原文一致は真偽・意味・真正性の保証ではありません。原文の自動探索・監視なし。Proは未販売。
 
+**Help us improve Free:** after a real source check, choose one optional anonymous response in the results — example, first real use, repeat use on another day, or not useful. Only the selected category and broad channel are counted; the source and verification result are not sent. [Security reporting / 脆弱性報告](SECURITY.md).
+
+**無料版を一緒に改善：** 照合結果から実務での初回利用・別日の再利用・架空例・役に立たなかったを任意で1タップ報告できます。原文・結果・ユーザーIDは送りません。
+
 ## Plans and pricing / 無料・有料プラン
 
 **Free: verify a report today. Pro target: resume recurring reviews without rebuilding your work.**
