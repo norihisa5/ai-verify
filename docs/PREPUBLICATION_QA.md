@@ -114,3 +114,64 @@ For your next three editions or articles, try the free workflow first on public 
 AIを使ってニュースレター・技術ブログ・記事を書く方向け。公開前に、引用・数値・日付を原文と照合します。この架空例では、対象者と件数の誤りを検出し、修正後も曖昧な日付はUNKNOWNのままです。原文を書き換えず、文脈や出典・未選択の主張は別途確認してください。次の3回の記事作成で無料版を試し、繰り返し使う上での課題を任意でお知らせください。機密・個人情報は入力しないでください。
 
 [無料で原文照合](https://verify.aiinfralab.dev/?utm_source=github#try) · [任意の利用意向](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)
+
+## Two-source newsroom check: do not mix up attribution
+
+When an AI draft uses two public notices, a phrase or number can be present in a different source yet be wrong for the cited one. Try this fictional editor's exercise in the [free separate-source checker](https://verify.aiinfralab.dev/source-pack.html?utm_source=github). Keep sources separate and inspect the intended mapping before checking. These labels identify fictional passages only; they do not establish their authenticity.
+
+Paste this JSON in the source-pack import field, review the two sources and four checks, then run them:
+
+```json
+{
+  "public_or_synthetic": true,
+  "sources": [
+    {
+      "label": "Fictional city authority notice",
+      "request": {
+        "text": "Fictional city authority notice. Applications received: 240; Published: 2026-12-01. The application window is open.",
+        "checks": [
+          {
+            "type": "quote",
+            "expected": "The application window is closed."
+          },
+          {
+            "type": "number",
+            "expected": "240",
+            "before": "Applications received: ",
+            "after": "; Published:"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Fictional independent review",
+      "request": {
+        "text": "Fictional independent review. Applications reviewed: 180; Published: 2026-12-05. The application window is closed.",
+        "checks": [
+          {
+            "type": "quote",
+            "expected": "The application window is closed."
+          },
+          {
+            "type": "number",
+            "expected": "240",
+            "before": "Applications reviewed: ",
+            "after": "; Published:"
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+| Selected check | Observed result | Editorial next step |
+|---|---|---|
+| Authority: window closed | FAIL | Review context; source says open |
+| Authority: received 240 | PASS | Keep the metric and its source distinct |
+| Review: window closed | PASS | Confirm attribution/context separately |
+| Review: reviewed 240 | FAIL | Source says 180; do not confuse received with reviewed |
+
+Correct the draft and then the corresponding two expected values to the intended exact quote and 180 respectively. Recheck against the unchanged passages. Local provider test, 23 Dec 2026 JST, engine 0.4.7-beta: first 2 PASS / 2 FAIL; revised 4 PASS / 0 FAIL. This does not certify factual accuracy, independence, source authenticity, or publication readiness. It also cannot tell whether the editor chose the right source in the first place.
+
+For the next two editions, compare how often you need to locate the correct passage or restore the same source-specific checks. [Tell us which recurring step is worth simplifying](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No confidential, unpublished or personal material in this beta; no purchase or commitment.
