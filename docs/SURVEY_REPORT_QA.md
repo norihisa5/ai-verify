@@ -28,3 +28,9 @@ This is agreement with selected source text, not evidence of source authenticity
 Re-run the same selected checks when you prepare the next public or fictional survey update. Record minutes spent locating evidence, re-entering or restoring the checks and resolving mismatches. No purchase or login is needed for the free browser check. Pro is not available for purchase today.
 
 If you do this weekly or monthly, [share optional feedback](https://github.com/norihisa5/ai-verify/issues/1) with your approximate workflow time, recurring pain points and which steps you would pay to simplify. Never post confidential source text, credentials or customer details.
+
+## Test a mixed revision in the same browser session (Web210)
+
+First run the four checks above. Keep the source, check types, order and field anchors fixed. Then edit only the three expected values as described above, and run the check again. The revision summary should report **3 newly PASS, 0 no longer PASS, 0 unresolved** for these selected positions, with a separate verification ID. Confirm that the selected items still represent the intended claims. If the source or check structure changes, the immediate comparison is not applicable; use the separate comparison workflow.
+
+The free browser workflow now handles mixed quote, number and date corrections together without discarding the earlier result. This is a local, same-session comparison, not automatic monitoring, semantic support or a full-document verdict. The expected results above are based on the fictional source, not on customer usage. Try it on two successive report reviews and tell us which steps were still repetitive.
