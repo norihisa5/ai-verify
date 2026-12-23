@@ -40,3 +40,23 @@ The method checks agreement with supplied text, not truth, meaning, source authe
 ## 3. Tell us what would save you time
 
 If you produce research, consulting, or recurring SEO reports, try this with public or fictional text on two occasions, then share non-sensitive feedback in [issue #1](https://github.com/norihisa5/ai-verify/issues/1). We are especially interested in reusable checks, history, and batch verification. Pro is not yet available for purchase; feedback is not a preorder or commitment.
+
+## 4. Run a two-session timing trial (no purchase)
+
+The paid-plan hypothesis is easier follow-up, not more accurate verdicts. To test that hypothesis with Free today:
+
+1. **Session A:** using the [free review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github), time how long it takes to configure the selected checks and review the first result. Explicitly export your conditions and local result records, where supported.
+2. **Session B (another day):** with the updated fictional source, time how long it takes to restore the conditions, run the checks, locate the three mismatches, inspect their evidence and recheck after correction. Include time spent locating the saved files.
+3. Compare the two sessions. Do not count faster review as a benefit unless you observed it. A proposed account workspace could remove repeated file handling and retain previous outcomes for each saved condition; it is not available to purchase now.
+
+Share only aggregate timing and workflow notes, never source text or credentials:
+
+| Trial measure | Your result |
+|---|---|
+| Original setup + review (minutes) | |
+| Restore + repeat review (minutes) | |
+| Follow-up checks missed or difficult to locate | |
+| Would an account-based history and unresolved queue solve a recurring problem? | |
+| Would that justify US$12.99/month before applicable tax? Why or why not? | |
+
+[Share optional feedback](https://github.com/norihisa5/ai-verify/issues/1). No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
