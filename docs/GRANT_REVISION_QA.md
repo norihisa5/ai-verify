@@ -40,6 +40,75 @@ For professionals preparing client-facing summaries of public notices that chang
 ]
 ```
 
+## 1a. Freeで条件を一から作らずに体験 / Paste-ready Free review set
+
+上のMCP用JSONと異なり、Freeの[複数項目照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github)は条件と指定値が別欄です。開いている作業があれば先に手元に保存し、以下の架空例を新しい作業で試してください。
+
+1. 「原文」にv1を貼る。必要な場合は「下書き」に旧案内文を貼る。
+2. 条件JSON（Profile）欄に以下を貼る。
+
+```json
+{
+  "schema": "ai-verify-qa-profile/v1",
+  "public_or_synthetic": true,
+  "checks": [
+    {
+      "type": "number",
+      "before": "支援上限：",
+      "after": "；応募締切："
+    },
+    {
+      "type": "date",
+      "before": "応募締切：",
+      "after": "；対象資料："
+    },
+    {
+      "type": "quote"
+    },
+    {
+      "type": "date",
+      "before": "次回案内：",
+      "after": "；以上。"
+    }
+  ],
+  "required": [],
+  "arithmetic": null
+}
+```
+
+3. 「下書きから指定する値 / Selected draft values JSON」欄に以下を貼る（実際には自分の下書きから値を選びます）。
+
+```json
+{
+  "selected": [
+    "500000円",
+    "2027-02-28",
+    "事業計画書を提出してください",
+    "2027-03-12"
+  ],
+  "reported": ""
+}
+```
+
+4. 公開・架空資料の確認欄を選択し、実行。v2の原文に差し替える際は、条件と旧指定値は変更しない。今回の結果を保存して比較表で確認する。Freeは原文が異なる場合に自動で前回判定との差分を出しません。
+5. 顧客向け下書きを修正し、下書きから指定する値を次に置き換えて、v2のまま再照合。
+
+```json
+{
+  "selected": [
+    "400000円",
+    "2027-03-15",
+    "事業計画書を提出してください",
+    "2027-03-12"
+  ],
+  "reported": ""
+}
+```
+
+曖昧な4番目は、年が明確になるまでUNKNOWNとして持ち越します。下書きも確認する場合は、原文と同一の一意な前後文言を使用した項目に限り、任意の下書き照合を使えます。条件JSONのローカル保存と、結果履歴の明示的な保存を利用してください。
+
+Use the Free review-set page. Paste the profile and selected values into their respective JSON fields, paste v1 into the source field, confirm public/fictional material, then run. Switch to v2 without changing the selected values. After correcting the draft, paste the corrected values and run against v2. Save separate history records; changed sources do not support an automatic status delta. The ambiguous fourth item stays unresolved. This is a fictional, paste-ready example, not a new capability or an automatic source update.
+
 ## 2. 改訂後、同じ条件で再照合 / Recheck a changed source
 
 ```text
