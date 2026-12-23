@@ -1,12 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Choose your AI / AI別の接続方法とZIP
-    url: https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads
-    about: ChatGPT package and Claude, Claude Code, Copilot CLI, Gemini CLI setup guides.
+  - name: Choose your AI / AI別の接続方法
+    url: https://verify.aiinfralab.dev/connect.html#tool-choice
+    about: Connect the public MCP tools and choose the supported workflow for your AI client.
   - name: Free browser demo / 無料Web体験
-    url: https://ai-verify-web-beta.pointypivot1024.chatgpt.site
-    about: Check a public document without signing in.
-  - name: Beta contact / β参加の相談
-    url: https://x.com/kinshicho555?s=11
-    about: Reply to the recruitment post or use DM when available. Do not send sensitive material.
-
+    url: https://verify.aiinfralab.dev/
+    about: Check selected quotes, numbers and dates against public or fictional source text without signing in.
+  - name: Workflow feedback / 利用意向・改善点（日本語）
+    url: https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note
+    about: 実務での再利用・必要な機能を任意で報告。機密資料は送らないでください。
+  - name: Workflow feedback / English
+    url: https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note
+    about: Tell us what would make recurring checks useful. Do not send confidential material.
