@@ -2,7 +2,7 @@
 
 Start with public source text already in hand. Compare selected quotations, correct the quotation and recheck against the same source. [Try the browser checker without signup or AI setup](https://verify.aiinfralab.dev/en/?utm_source=github#try), or connect your AI below. Source discovery, reference management and judgement of meaning stay in your existing research workflow.
 
-[Choose your AI and download its setup kit](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML, Sitecube and mcptest.io are confirmed; official MCP Registry registration and other reviews remain incomplete. Listing does not establish use. See [the limited Claude Code connection status](https://verify.aiinfralab.dev/connect.html?utm_source=github#claude-status).
+[Choose your AI and download its setup kit](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML, Sitecube, mcptest.io and [Glama](https://glama.ai/mcp/connectors/io.github.norihisa5/ai-verify) are confirmed. The [official MCP Registry entry](https://registry.modelcontextprotocol.io/?q=io.github.norihisa5%2Fai-verify) is Active under `io.github.norihisa5/ai-verify` (registered metadata version 0.4.4-beta, checked Dec 25, 2026). The same published remote remains in use; registry metadata version is not the current runtime engine version. Listing does not establish usage or endorsement. See [the limited Claude Code connection status](https://verify.aiinfralab.dev/connect.html?utm_source=github#claude-status).
 
 ## Connection
 
@@ -42,6 +42,26 @@ Expected: `status: "fail"`, one quoted candidate and one checked quotation. It d
 For `verify_source_text`, pass one request from [examples/requests.json](../examples/requests.json): use its `request` value, including `public_or_synthetic: true`, as the tool arguments. This file is an example catalog, not a JSON-RPC message. On the wire an MCP call uses `method: "tools/call"` and `params: {"name": "verify_source_text", "arguments": ...}` after the client's normal initialization and discovery.
 
 `verify_draft_quotes` prepares at most 12 explicitly double-quoted spans. No quoted spans, unbalanced delimiters or overflow return UNKNOWN with zero checks. Quoted titles/examples/code strings are also candidates. It does not choose which source a quotation belongs to.
+
+### Recover from a first-call error or zero checked items / 初回のエラー・未照合から再試行
+
+For the fictional source `Fictional memo: April orders: 48 tickets.`, the unquoted draft `April orders were 48.` is not a quote-extraction task. `verify_draft_quotes` returns UNKNOWN with zero checks, not PASS. Ask which field the user intends to verify, then use `verify_source_text` with the actual selected value and its complete unit:
+
+```json
+{"public_or_synthetic":true,"text":"Fictional memo: April orders: 48 tickets.","checks":[{"type":"number","before":"April orders: ","after":".","expected":"48 tickets"}]}
+```
+
+If the intended selected value is instead `84 tickets`, keep the source and anchors unchanged and use that value; the result should be FAIL. This is a selected field check, not a verification of the full unquoted draft.
+
+| What happened | Next action |
+|---|---|
+| Tool error: public/fictional attestation missing | Do not retry until every supplied passage is confirmed safe to share; then include JSON boolean `true`. Otherwise use no remote call. |
+| Tool error: required input missing (for example the after anchor) | Supply both unique numeric/date anchors and a complete expected value. Do not send a private source to obtain a retry. |
+| `no_checks` / UNKNOWN from quote extraction | Inspect the draft for explicit quote delimiters. Use selected-field verification for an unquoted number or date; do not add fake quotation marks or interpret UNKNOWN as PASS. |
+
+All five cases above (two tool errors, UNKNOWN, PASS and FAIL) were reproduced using the local released-engine 0.4.7-beta Worker; they are not external-user evidence or a live-client test. A tool error may be returned inside HTTP 200; inspect the tool result, not HTTP status alone. [Try a free monthly browser example](https://verify.aiinfralab.dev/en/?example=monthly&utm_source=github#try), then give [optional usage feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github). No purchase or personal information is required.
+
+日本語：引用符なしの数値を引用抽出で確認すると未照合になることがあります。明示した数値・単位・前後アンカーを使い、指定項目照合へ切り替えてください。許可未確認・必須引数不足のエラーをPASSにしないでください。
 
 ## First numeric check: do not split the unit / 数値と単位は一緒に指定
 
