@@ -4,13 +4,13 @@ Before publishing an AI-written article or report, compare selected quotes with 
 
 | Need | Entry point | Current access |
 |---|---|---|
-| A human or browser agent tries one document | [Public verification page](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/) | Free, no login; works through the visible form. |
+| A human or browser agent tries one document | [Public verification page](https://verify.aiinfralab.dev/?utm_source=github) | Free, no login; works through the visible form. |
 | A compatible browser agent calls a structured tool | `ai_verify_check_text` on the open verification page | Experimental WebMCP; availability is shown on the page. Not verified with every client. |
-| An AI client or server calls the public MCP | [Public MCP setup](MCP_BETA.md) · [Choose your AI](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) | Two read-only tools, Streamable HTTP, no API key. Target-client installation/calls remain unverified; no SDK or automatic billing. |
+| An AI client or server calls the public MCP | [Public MCP setup](MCP_BETA.md) · [Choose your AI](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) | Two read-only tools, Streamable HTTP, no API key. Target-client installation/calls remain unverified; no SDK or automatic billing. |
 
 ## Discover the interface
 
-- [Bilingual agent guide](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/agents.html)
+- [Bilingual agent guide](https://verify.aiinfralab.dev/agents.html?utm_source=github)
 - [llms.txt](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/llms.txt)
 - [Custom service description JSON](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/ai-verify.json)
 - [Browser tool input schema](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/schemas/browser-tool-input.schema.json)
@@ -54,7 +54,7 @@ No URL/PDF retrieval or arbitrary unit conversion. Limits: 60,000 source Unicode
 
 ## Public MCP draft-quote preparation
 
-Use [client-specific guides and ZIPs](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads) for ChatGPT, Claude, Claude Code, GitHub Copilot CLI or Gemini CLI. `verify_draft_quotes` receives `source_text`, `draft` and `public_or_synthetic: true`, prepares up to 12 explicit double-quoted spans, and returns their draft positions and checked/unchecked scope. No quotes, malformed quotes or overflow return UNKNOWN/zero checks. This does not choose source attribution or check unquoted claims. See [the fictional example](MCP_BETA.md#one-fictional-check).
+Use [client-specific guides and ZIPs](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) for ChatGPT, Claude, Claude Code, GitHub Copilot CLI or Gemini CLI. `verify_draft_quotes` receives `source_text`, `draft` and `public_or_synthetic: true`, prepares up to 12 explicit double-quoted spans, and returns their draft positions and checked/unchecked scope. No quotes, malformed quotes or overflow return UNKNOWN/zero checks. This does not choose source attribution or check unquoted claims. See [the fictional example](MCP_BETA.md#one-fictional-check).
 
 ## Pilot acceptance
 
@@ -76,7 +76,7 @@ Web30: Browser shows explicit draft quotation candidates, selected and unchecked
 
 Web31 (engine 0.4.4-beta): Select a full source value to prepare surrounding number/date anchors without changing the expected value. Check separately. Numeric fragments cut after a grouping or decimal separator return UNKNOWN. The 422-case internal regression corpus is not a production accuracy score.
 
-Web32: [Historical public earnings example](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-financial-figures.html) and [machine-readable input](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/public-financial-figure.json). Load intentionally mixed checks in the browser or use the JSON with the existing public MCP tool. Selected-field agreement only; no source authentication, metric calculation, conversion or investment advice. Two public remote tools and five existing ZIPs unchanged.
+Web32: [Historical public earnings example](https://verify.aiinfralab.dev/guides/check-financial-figures.html?utm_source=github) and [machine-readable input](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/public-financial-figure.json). Load intentionally mixed checks in the browser or use the JSON with the existing public MCP tool. Selected-field agreement only; no source authentication, metric calculation, conversion or investment advice. Two public remote tools and five existing ZIPs unchanged.
 
 Web26–29は引用の前後・原文候補・手動修正後の別照合を追加。候補だけでFAILを変更せず、編集後は未照合。Web30は明示引用候補の選択・未照合の内訳。Web31は原文中の完全値選択から前後を補助入力（AIの値は不変）、分割値はUNKNOWN。Web32は過去の公開決算資料の抜粋を用いた数値照合例。原文取得・真偽・意味・換算・計算は対象外。実務の利用・時短は未測定。
 
@@ -87,6 +87,6 @@ After an actual browser-local check, choose **Copy check summary without source 
 
 原文・値・抜粋を含めず、現在の照合判定・件数・理由・ID・時刻・エンジン・正規化原文のSHA-256をMarkdownでコピーできます。入力を編集すると旧記録は無効となり、再照合が必要です。署名なし、出典真正性・真偽・意味の証明ではありません。再現には元入力が別途必要です。ハッシュで既知の原文と照合可能なため共有前に内容を確認してください。入力送信・永続保存・追跡の追加なし。実務での利用・継続への効果は未確認です。
 
-[Shareable check summary guide / 共有用照合記録の説明](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#share-record).
+[Shareable check summary guide / 共有用照合記録の説明](https://verify.aiinfralab.dev/connect.html?utm_source=github#share-record).
 
 For the two hosted MCP tools, use the existing structured receipt and actual returned per-item statuses. A browser summary is not proof of a hosted call. Do not reconstruct an omitted field or turn UNKNOWN into a verified claim.
