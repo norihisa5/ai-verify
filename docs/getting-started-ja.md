@@ -2,13 +2,13 @@
 
 2026年12月19日 / AI VERIFY 0.4.4 beta
 
-記事・レポートの直接引用に言い換えが紛れていないか、公開前に確認します。手元の公開原文と最大12件の指定引用をまとめて照合し、引用側を直して同じ原文で再確認できます。まずは[接続不要の引用ガイド](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/ai-quote-check-ja.html)から試せます。原典の探索・参考文献管理・意味や帰属の判断は、既存のリサーチ工程で行ってください。
+記事・レポートの直接引用に言い換えが紛れていないか、公開前に確認します。手元の公開原文と最大12件の指定引用をまとめて照合し、引用側を直して同じ原文で再確認できます。まずは[接続不要の引用ガイド](https://verify.aiinfralab.dev/guides/ai-quote-check-ja.html?utm_source=github)から試せます。原典の探索・参考文献管理・意味や帰属の判断は、既存のリサーチ工程で行ってください。
 
-**[無料Web体験版](https://ai-verify-web-beta.pointypivot1024.chatgpt.site)** はログイン不要です。入力した原文はブラウザ内で処理し、AI VERIFYのサーバーへ送信しません。βでは公開資料・架空サンプルのみを使ってください。
+**[無料Web体験版](https://verify.aiinfralab.dev/?utm_source=github)** はログイン不要です。入力した原文はブラウザ内で処理し、AI VERIFYのサーバーへ送信しません。βでは公開資料・架空サンプルのみを使ってください。
 
 ## 普段のAIから使う
 
-[使うAIを選ぶ・導入手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads)でChatGPT・Claude・Claude Code・Copilot CLI・Gemini CLI向けの案内を確認できます。ChatGPT用は手動追加βパッケージ、他のAI用は設定・手順ZIPです。ZIP取込・会話内実呼出は未確認です。[Claude Codeの限定接続確認とtimeout診断](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#claude-status)を参照してください。AIAnytime・Better Than HTML・Sitecube・mcptest.ioへの掲載は確認済み、公式MCP Registryは未登録、他の申請は審査待ちです。掲載は実務利用の証明ではありません。
+[使うAIを選ぶ・導入手順](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads)でChatGPT・Claude・Claude Code・Copilot CLI・Gemini CLI向けの案内を確認できます。ChatGPT用は手動追加βパッケージ、他のAI用は設定・手順ZIPです。ZIP取込・会話内実呼出は未確認です。[Claude Codeの限定接続確認とtimeout診断](https://verify.aiinfralab.dev/connect.html?utm_source=github#claude-status)を参照してください。AIAnytime・Better Than HTML・Sitecube・mcptest.ioへの掲載は確認済み、公式MCP Registryは未登録、他の申請は審査待ちです。掲載は実務利用の証明ではありません。
 
 公開MCPβは認証・APIキー・支払登録なしで接続を試せます。接続版はサーバーで処理するため、公開・架空資料のみを渡してください。原文と引用を含む回答案があれば、verify_draft_quotesで最大12の明示引用候補を準備できます。接続だけで全回答を自動検査する機能ではありません。
 
@@ -81,7 +81,7 @@ Web体験版と公開MCPβは無料です。公開MCPβも公開/架空資料だ
 
 ## 下書きから引用を選ぶ（Web版29）
 
-[下書きから引用を選ぶ](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/#draft-quotes)で、公開・架空の下書きにある明示引用を候補表示し、貼った原文に対する項目だけ選べます。別途照合を実行するまでは未照合です。タイトル・会話例などが含まれるため、人が選択します。引用符のない文章・意味・帰属は対象外。
+[下書きから引用を選ぶ](https://verify.aiinfralab.dev/?utm_source=github#draft-quotes)で、公開・架空の下書きにある明示引用を候補表示し、貼った原文に対する項目だけ選べます。別途照合を実行するまでは未照合です。タイトル・会話例などが含まれるため、人が選択します。引用符のない文章・意味・帰属は対象外。
 
 ## Source context and corrected rechecks / 原文の前後と修正再照合
 
@@ -95,7 +95,7 @@ Web30: Browser shows explicit draft quotation candidates, selected and unchecked
 
 Web31 (engine 0.4.4-beta): Select a full source value to prepare surrounding number/date anchors without changing the expected value. Check separately. Numeric fragments cut after a grouping or decimal separator return UNKNOWN. The 422-case internal regression corpus is not a production accuracy score.
 
-Web32: [Historical public earnings example](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-financial-figures.html) and [machine-readable input](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/public-financial-figure.json). Load intentionally mixed checks in the browser or use the JSON with the existing public MCP tool. Selected-field agreement only; no source authentication, metric calculation, conversion or investment advice. Two public remote tools and five existing ZIPs unchanged.
+Web32: [Historical public earnings example](https://verify.aiinfralab.dev/guides/check-financial-figures.html?utm_source=github) and [machine-readable input](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/public-financial-figure.json). Load intentionally mixed checks in the browser or use the JSON with the existing public MCP tool. Selected-field agreement only; no source authentication, metric calculation, conversion or investment advice. Two public remote tools and five existing ZIPs unchanged.
 
 Web26–29は引用の前後・原文候補・手動修正後の別照合を追加。候補だけでFAILを変更せず、編集後は未照合。Web30は明示引用候補の選択・未照合の内訳。Web31は原文中の完全値選択から前後を補助入力（AIの値は不変）、分割値はUNKNOWN。Web32は過去の公開決算資料の抜粋を用いた数値照合例。原文取得・真偽・意味・換算・計算は対象外。実務の利用・時短は未測定。
 
@@ -106,4 +106,4 @@ After an actual browser-local check, choose **Copy check summary without source 
 
 原文・値・抜粋を含めず、現在の照合判定・件数・理由・ID・時刻・エンジン・正規化原文のSHA-256をMarkdownでコピーできます。入力を編集すると旧記録は無効となり、再照合が必要です。署名なし、出典真正性・真偽・意味の証明ではありません。再現には元入力が別途必要です。ハッシュで既知の原文と照合可能なため共有前に内容を確認してください。入力送信・永続保存・追跡の追加なし。実務での利用・継続への効果は未確認です。
 
-[Shareable check summary guide / 共有用照合記録の説明](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#share-record).
+[Shareable check summary guide / 共有用照合記録の説明](https://verify.aiinfralab.dev/connect.html?utm_source=github#share-record).
