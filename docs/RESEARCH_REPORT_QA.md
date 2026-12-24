@@ -31,13 +31,13 @@ This is a suggested time box, not a measured time-saving claim. No account or pa
 ```
 
 4. Inspect the evidence, explicitly save the conditions and result locally, and choose a return date one to seven days from now. In your next session, manually load the source in section 2 and the saved conditions. Keep the old selected values until you have reviewed the mismatches. The Free checker does not automatically fetch updates or calculate a status delta across different source texts.
-5. If you try it on another public document, report only your own usage category using the optional anonymous response after checking. For more detailed feedback, share the workflow type, frequency and whether restoring conditions or unresolved items was difficult via the [optional workflow feedback page](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). Never send the document itself or personal data.
+5. If you try it on another public document, report only your own usage category using the optional anonymous response after checking. For more detailed feedback, share the workflow type, frequency and whether restoring conditions or unresolved items was difficult via the [optional workflow feedback page](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). Never send the document itself or personal data.
 
 For Japanese public-notice and grant revision workflows, see the [bilingual guided example](GRANT_REVISION_QA.md). No Pro purchase or paid pilot is being offered yet.
 
 ## 1. First check
 
-Open the [free Web beta](https://verify.aiinfralab.dev/). Use the selected-field verification workflow (or the AI VERIFY MCP tool) with this source text:
+Open the [free Web beta](https://verify.aiinfralab.dev/en/?utm_source=github). Use the selected-field verification workflow (or the AI VERIFY MCP tool) with this source text:
 
 ```text
 Monthly research brief: Reviewed records: 48; Matched records: 36; Cutoff date: 2026-11-30. Note: Demonstration only.
@@ -92,7 +92,7 @@ Share only aggregate timing and workflow notes, never source text or credentials
 | Would an account-based history and unresolved queue solve a recurring problem? | |
 | Would that justify US$12.99/month before applicable tax? Why or why not? | |
 
-[Share optional feedback](https://github.com/norihisa5/ai-verify/issues/1). No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
+[Share optional feedback](https://github.com/norihisa5/ai-verify/issues/1), or use the [anonymous workflow and proposed-price feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). Review the [proposed plan](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) before answering. No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
 
 
 ## 5. Do not mistake a matching number for a matching claim
