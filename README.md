@@ -14,6 +14,7 @@ Previously listed as AI VERIFY. The existing repository, website, MCP endpoint a
 - [Try repeated report QA / 繰り返しレポートの検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github) · [Reproducible SEO example / SEO検証例](docs/SEO_REPORT_QA.md)
 - [Pre-publication QA for newsletters and articles / 記事公開前の照合例](docs/PREPUBLICATION_QA.md)
 - [Real open-access editorial recheck / 公開論文の原文照合・再検証例](docs/PLOS_EDITORIAL_QA.md)
+- [Translation and localization QA / 翻訳資料の件数・日付・金額照合例](docs/LOCALIZATION_QA.md)
 - [Public-notice revision QA / 公開資料の改訂・金額と日付の再照合例](docs/GRANT_REVISION_QA.md)
 - [Connect your AI agent / MCP接続](https://verify.aiinfralab.dev/connect.html#tool-choice) · [Tell us what would make recurring checks useful / 利用意向・改善点](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note) · [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)
 
