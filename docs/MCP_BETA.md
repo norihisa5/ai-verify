@@ -1,8 +1,8 @@
 # Check AI quotes before publishing / 公開前の引用照合
 
-Start with public source text already in hand. Compare selected quotations, correct the quotation and recheck against the same source. [Try the browser checker without signup or AI setup](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/#try), or connect your AI below. Source discovery, reference management and judgement of meaning stay in your existing research workflow.
+Start with public source text already in hand. Compare selected quotations, correct the quotation and recheck against the same source. [Try the browser checker without signup or AI setup](https://verify.aiinfralab.dev/en/?utm_source=github#try), or connect your AI below. Source discovery, reference management and judgement of meaning stay in your existing research workflow.
 
-[Choose your AI and download its setup kit](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML, Sitecube and mcptest.io are confirmed; official MCP Registry registration and other reviews remain incomplete. Listing does not establish use. See [the limited Claude Code connection status](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#claude-status).
+[Choose your AI and download its setup kit](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML, Sitecube and mcptest.io are confirmed; official MCP Registry registration and other reviews remain incomplete. Listing does not establish use. See [the limited Claude Code connection status](https://verify.aiinfralab.dev/connect.html?utm_source=github#claude-status).
 
 ## Connection
 
@@ -12,7 +12,7 @@ Start with public source text already in hand. Compare selected quotations, corr
 - Tools: `verify_draft_quotes`, `verify_source_text` (read-only)
 - Input: public or fictional source text only; no personal, confidential or credential data
 
-Configure this exact endpoint using your client's [setup steps](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads). Preserve existing settings and normal tool approvals. Your AI provider's own plan, permissions and organization policy still apply. A configuration file alone does not confirm a working connection.
+Configure this exact endpoint using your client's [setup steps](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads). Preserve existing settings and normal tool approvals. Your AI provider's own plan, permissions and organization policy still apply. A configuration file alone does not confirm a working connection.
 
 ## One fictional check
 
@@ -36,7 +36,7 @@ For `verify_source_text`, pass one request from [examples/requests.json](../exam
 
 One source per call; 60,000 source Unicode code points; 1–12 selected checks; draft up to 20,000 code points; HTTP body up to 260,000 bytes. Quote checks are limited to 1,000 code points, numeric/date values and each anchor to 120. Complete units/currency and unique before/after anchors are required for numeric/date fields. UNKNOWN is unverified.
 
-Remote tools process text on the server and return `execution_mode: "hosted"`. App code does not persist inputs; hosting-log retention is not established. The separate [browser demo](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/en/) processes inputs locally. See [privacy and result interpretation](PRIVACY.md).
+Remote tools process text on the server and return `execution_mode: "hosted"`. App code does not persist inputs; hosting-log retention is not established. The separate [browser demo](https://verify.aiinfralab.dev/en/?utm_source=github) processes inputs locally. See [privacy and result interpretation](PRIVACY.md).
 
 No source fetching, semantic support, truth, source authenticity, automatic billing, SDK or production SLA is provided. The separate owner-only development instance and evidence-handoff alpha are outside this public setup; their access is unchanged.
 
@@ -49,14 +49,14 @@ No source fetching, semantic support, truth, source authenticity, automatic bill
 
 ## Check, revise and recheck in the same conversation / 同じ会話で修正・再照合
 
-Use the [reusable caller request and UNKNOWN next steps](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#workflow) after connecting. Reuse the available source/draft and ask only for missing inputs. Report the actual returned verification ID, candidate and checked counts, unchecked scope and draft hash when returned; do not fabricate an execution. Keep UNKNOWN unverified. Never edit the source to obtain PASS. Check an accepted revision as new input and distinguish its result from the original. This is caller guidance, not a new engine capability or proof of a target-client installation.
+Use the [reusable caller request and UNKNOWN next steps](https://verify.aiinfralab.dev/connect.html?utm_source=github#workflow) after connecting. Reuse the available source/draft and ask only for missing inputs. Report the actual returned verification ID, candidate and checked counts, unchecked scope and draft hash when returned; do not fabricate an execution. Keep UNKNOWN unverified. Never edit the source to obtain PASS. Check an accepted revision as new input and distinguish its result from the original. This is caller guidance, not a new engine capability or proof of a target-client installation.
 
 接続後はリンク先の日英依頼文を使えます。会話内の公開原文と回答案を再利用し、不足分だけ確認します。実行できなければ未実行と伝え、修正後は別入力で再照合します。原文や秘密を公開Issueへ貼らず、現在の方法と準備・確認・再確認を含む負担を比べてください。
 
 
 ## Check records / 照合記録
 
-Both public MCP tools now include `receipt` (`ai-verify-receipt/1`) containing the request fingerprint, raw supplied-source SHA-256, tool and engine version, outcome, and PASS/FAIL/UNKNOWN counts. A repeated identical input has the same fingerprint; a revised draft has a distinct fingerprint. `no_checks` means nothing was checked, and `mismatch` may coexist with unknown checks. The record is unsigned and does not prove source authenticity or truth. No stored receipt lookup or new source retrieval is available. See the [check-record guidance](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#workflow).
+Both public MCP tools now include `receipt` (`ai-verify-receipt/1`) containing the request fingerprint, raw supplied-source SHA-256, tool and engine version, outcome, and PASS/FAIL/UNKNOWN counts. A repeated identical input has the same fingerprint; a revised draft has a distinct fingerprint. `no_checks` means nothing was checked, and `mismatch` may coexist with unknown checks. The record is unsigned and does not prove source authenticity or truth. No stored receipt lookup or new source retrieval is available. See the [check-record guidance](https://verify.aiinfralab.dev/connect.html?utm_source=github#workflow).
 
 公開MCPの2ツールで、検査0件・不一致・未確認の件数と入力ハッシュを確認できます。修正案は別入力で照合してください。署名付き証明や真偽判定ではなく、記録保存・取得機能も追加していません。
 
@@ -67,14 +67,14 @@ Both public MCP tools may include `quote_repair` on a failed quotation. A bounde
 
 公開MCPの引用FAILに限り、原文中の実在する候補と位置を返す補助です。曖昧な場合は候補を出しません。類似度は事実の確信度ではなく、最も近い全ての部分文字列を探索するものでもありません。原文は変更せず、修正案を再照合してください。ブラウザには版26で限定候補と原文前後の表示を追加しました。
 
-[Repair guide / 修正手順](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#repair) · [Release history / 更新履歴](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#updates)
+[Repair guide / 修正手順](https://verify.aiinfralab.dev/connect.html?utm_source=github#repair) · [Release history / 更新履歴](https://verify.aiinfralab.dev/connect.html?utm_source=github#updates)
 
 
 ## First task guide (Web release 21) / 最初の1工程
 
-[English quote-checking workflow](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-ai-quotes.html) · [日本語の実用ガイド](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/ai-quote-check-ja.html) · [Fictional tool arguments](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/first-check.json). The guides include a source passage and draft so the first check does not require source retrieval. Inspect the mismatch, revise the draft and recheck the revised input. Compare setup, source preparation, correction and rechecking with your current Find/grep or AI workflow.
+[English quote-checking workflow](https://verify.aiinfralab.dev/guides/check-ai-quotes.html?utm_source=github) · [日本語の実用ガイド](https://verify.aiinfralab.dev/guides/ai-quote-check-ja.html?utm_source=github) · [Fictional tool arguments](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/first-check.json). The guides include a source passage and draft so the first check does not require source retrieval. Inspect the mismatch, revise the draft and recheck the revised input. Compare setup, source preparation, correction and rechecking with your current Find/grep or AI workflow.
 
-The [connection page](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html) provides copy buttons for the endpoint, Claude Code command and reusable workflow request. Run setup only with your normal client approvals and preserve existing settings. These are instructions, not verified installations in each target AI. Public or fictional text only; remote processing and the existing beta limits still apply.
+The [connection page](https://verify.aiinfralab.dev/connect.html?utm_source=github) provides copy buttons for the endpoint, Claude Code command and reusable workflow request. Run setup only with your normal client approvals and preserve existing settings. These are instructions, not verified installations in each target AI. Public or fictional text only; remote processing and the existing beta limits still apply.
 
 原文・回答案を含む架空例から、不一致の確認・修正・再照合を試せます。接続URL・Claude Code用コマンド・日英の依頼文をコピーできます。対象AIでの実機導入、実務時短、利用者数や競合優位は未確認です。
 
@@ -91,6 +91,6 @@ Web30: Browser shows explicit draft quotation candidates, selected and unchecked
 
 Web31 (engine 0.4.4-beta): Select a full source value to prepare surrounding number/date anchors without changing the expected value. Check separately. Numeric fragments cut after a grouping or decimal separator return UNKNOWN. The 422-case internal regression corpus is not a production accuracy score.
 
-Web32: [Historical public earnings example](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/guides/check-financial-figures.html) and [machine-readable input](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/public-financial-figure.json). Load intentionally mixed checks in the browser or use the JSON with the existing public MCP tool. Selected-field agreement only; no source authentication, metric calculation, conversion or investment advice. Two public remote tools and five existing ZIPs unchanged.
+Web32: [Historical public earnings example](https://verify.aiinfralab.dev/guides/check-financial-figures.html?utm_source=github) and [machine-readable input](https://ai-verify-web-beta.pointypivot1024.chatgpt.site/examples/public-financial-figure.json). Load intentionally mixed checks in the browser or use the JSON with the existing public MCP tool. Selected-field agreement only; no source authentication, metric calculation, conversion or investment advice. Two public remote tools and five existing ZIPs unchanged.
 
 Web26–29は引用の前後・原文候補・手動修正後の別照合を追加。候補だけでFAILを変更せず、編集後は未照合。Web30は明示引用候補の選択・未照合の内訳。Web31は原文中の完全値選択から前後を補助入力（AIの値は不変）、分割値はUNKNOWN。Web32は過去の公開決算資料の抜粋を用いた数値照合例。原文取得・真偽・意味・換算・計算は対象外。実務の利用・時短は未測定。
