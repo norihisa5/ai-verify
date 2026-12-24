@@ -16,7 +16,11 @@ Previously listed as AI VERIFY. The existing repository, website, MCP endpoint a
 - [Real open-access editorial recheck / 公開論文の原文照合・再検証例](docs/PLOS_EDITORIAL_QA.md)
 - [Translation and localization QA / 翻訳資料の件数・日付・金額照合例](docs/LOCALIZATION_QA.md)
 - [Public-notice revision QA / 公開資料の改訂・金額と日付の再照合例](docs/GRANT_REVISION_QA.md)
-- [Connect your AI agent / MCP接続](https://verify.aiinfralab.dev/connect.html#tool-choice) · [Tell us what would make recurring checks useful / 利用意向・改善点](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note) · [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)
+- [Connect your AI agent / MCP接続](https://verify.aiinfralab.dev/connect.html?utm_source=github#tool-choice) · [Tell us what would make recurring checks useful / 利用意向・改善点](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note) · [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)
+
+**First MCP call:** use `verify_source_text` for selected quotes, complete numbers or dates; use `verify_draft_quotes` only for explicit double-quoted spans. Confirm that every submitted passage is public or fictional and safe to share before including `public_or_synthetic: true` (boolean). Without a source or permission, do not call. Unchecked items and UNKNOWN are not PASS.
+
+**MCPの初回利用：** 指定済みの引用・数値・日付は `verify_source_text`、明示的な二重引用符の抽出は `verify_draft_quotes`。提出する文章すべてが公開・架空で共有可能と確認した場合だけ `public_or_synthetic: true`（真偽値）を指定。原文や許可がなければ呼び出さず、未照合・UNKNOWNをPASSと扱わない。
 
 Free browser-local checks and a separate public MCP beta are available for public or fictional text. A match is not a verdict on truth, meaning or authenticity. No automatic source discovery or monitoring. Pro is not yet available for purchase.
 
@@ -68,11 +72,11 @@ Free browser-local checks and a separate public MCP beta are available for publi
 
 **Expertは個人向け最上位、Teamは法人・チーム向けの別プラン。** 共有ワークスペース・権限管理・確認担当と承認・監査用出力・組織請求を検討中。席数・利用枠・最終料金・提供時期は未確定。[チーム利用を相談](https://verify.aiinfralab.dev/pricing.html?utm_source=github#team-research)（任意メール下書き、購入・契約なし、機密資料不要）。
 
-Expert/Team USD illustrations use the [Bank of Japan quotation, 21 Dec 2026, 17:00 JST](https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261221.pdf), midpoint ¥161.74 per US$1 (historical reference; not live rates or USD prices). See [pricing](https://verify.aiinfralab.dev/pricing.html#plans) for the dated reference used on the site. Expert・Teamは日銀2026年12月21日17:00 JST公表値の仲値161.74円/USDで参考換算したもので、固定USD価格・請求額ではありません。Proのみ独立固定価格です。
+Expert/Team USD illustrations use the [Bank of Japan quotation, 21 Dec 2026, 17:00 JST](https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261221.pdf), midpoint ¥161.74 per US$1 (historical reference; not live rates or USD prices). See [pricing](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) for the dated reference used on the site. Expert・Teamは日銀2026年12月21日17:00 JST公表値の仲値161.74円/USDで参考換算したもので、固定USD価格・請求額ではありません。Proのみ独立固定価格です。
 
-**What would make Pro worth paying for? / 月額で使うなら何が必要ですか？** [利用意向を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No automatic submission, confidential source text or payment.
+**What would make Pro worth paying for? / 月額で使うなら何が必要ですか？** [利用意向を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). No automatic submission, confidential source text or payment.
 
-**Recurring SEO, market research or client reports?** Try two revisions of the same public/fictional report using the [SEO example](docs/SEO_REPORT_QA.md) or [research report QA guide](docs/RESEARCH_REPORT_QA.md). Tell us which follow-up you repeat and whether saved cross-device history or an unresolved queue would make the proposed monthly plan worthwhile. [Optional beta feedback](https://github.com/norihisa5/ai-verify/issues/1). [Plan the next review in the optional 14-day diary](https://verify.aiinfralab.dev/trial.html?lang=en) ([日本語](https://verify.aiinfralab.dev/trial.html)): download a generic calendar event and import it yourself; no automatic reminder or submission. No purchase or commitment.
+**Recurring SEO, market research or client reports?** Try two revisions of the same public/fictional report using the [SEO example](docs/SEO_REPORT_QA.md) or [research report QA guide](docs/RESEARCH_REPORT_QA.md). Tell us which follow-up you repeat and whether saved cross-device history or an unresolved queue would make the proposed monthly plan worthwhile. [Optional beta feedback](https://github.com/norihisa5/ai-verify/issues/1). [Plan the next review in the optional 14-day diary](https://verify.aiinfralab.dev/trial.html?lang=en&utm_source=github) ([日本語](https://verify.aiinfralab.dev/trial.html?utm_source=github)): download a generic calendar event and import it yourself; no automatic reminder or submission. No purchase or commitment.
 
 **SEO・市場調査・顧客向けレポートを繰り返し作る方へ：**同じ公開・架空資料の2版で試し、前回から繰り返す作業と、履歴・未確認項目の保存が月額利用の理由になるかを教えてください。購入・契約は不要です。
 
