@@ -32,6 +32,34 @@ For `verify_source_text`, pass one request from [examples/requests.json](../exam
 
 `verify_draft_quotes` prepares at most 12 explicitly double-quoted spans. No quoted spans, unbalanced delimiters or overflow return UNKNOWN with zero checks. Quoted titles/examples/code strings are also candidates. It does not choose which source a quotation belongs to.
 
+## First numeric check: do not split the unit / 数値と単位は一緒に指定
+
+Try this fictional example with `verify_source_text` after normal client discovery and permission checks:
+
+```json
+{
+  "public_or_synthetic": true,
+  "text": "Fictional report. January: 14 tickets. February: 41 tickets.",
+  "checks": [
+    {"type": "number", "before": "February:", "after": ".", "expected": "14 tickets"}
+  ]
+}
+```
+
+The same source contains both values. Three separate calls, keeping the source unchanged, illustrate the difference:
+
+| Check | expected | after | Expected result |
+|---|---|---|---|
+| Unit placed in the anchor | `14` | ` tickets.` | UNKNOWN — `anchor_splits_numeric_field` |
+| Complete wrong value | `14 tickets` | `.` | FAIL — observed `41 tickets` |
+| Complete corrected value | `41 tickets` | `.` | PASS — evidence `February: 41 tickets.` |
+
+Keep `before: "February:"` in each call. If a number is split from its unit, fix the check definition before interpreting the result; never coerce UNKNOWN to PASS or edit the original source. These results were reproduced locally against the released 0.4.7-beta Worker, not a live client or an external-user conversion claim.
+
+[Try the free browser monthly example](https://verify.aiinfralab.dev/en/?example=monthly&utm_source=github#try), then repeat on a later public or fictional report. [Tell us whether you would reuse saved review conditions](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note) (optional; no purchase or confidential input).
+
+日本語：同じ原文に14件と41件が含まれていても、2月の値を確認するには一意の前後アンカーと単位込みの数値が必要です。単位を後方アンカーに含めるとUNKNOWN、誤った完全値はFAIL、修正値はPASSになる架空例です。[無料の月次検証例](https://verify.aiinfralab.dev/?example=monthly&utm_source=github#try)で試し、[次回の利用意向](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)を任意で教えてください。
+
 ## Limits and processing
 
 One source per call; 60,000 source Unicode code points; 1–12 selected checks; draft up to 20,000 code points; HTTP body up to 260,000 bytes. Quote checks are limited to 1,000 code points, numeric/date values and each anchor to 120. Complete units/currency and unique before/after anchors are required for numeric/date fields. UNKNOWN is unverified.
