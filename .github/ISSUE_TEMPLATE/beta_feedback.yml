@@ -53,4 +53,34 @@ body:
         - Request rejected or failed / 入力エラー・実行失敗
     validations:
       required: false
-
+  - type: markdown
+    attributes:
+      value: |
+        The following questions are optional. Pro is not currently available for purchase.
+        This public Issue is not a signup, preorder or payment. Do not include personal or confidential information.
+        For an optional anonymous usage-category response instead, see [usage feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github). The detailed price/workflow note on that page is prepared locally and does not submit automatically.
+  - type: dropdown
+    id: next_actual_task
+    attributes:
+      label: Next actual task / 次回の実務予定（任意）
+      description: A planned task is not completed usage. Please answer only if comfortable sharing publicly.
+      options:
+        - A specific public-source task within 7 days / 7日以内
+        - A specific public-source task within 30 days / 30日以内
+        - No specific task yet / 具体的な予定なし
+        - Not applicable or prefer not to answer / 対象外・回答しない
+    validations:
+      required: false
+  - type: dropdown
+    id: pro_price_interest
+    attributes:
+      label: Proposed Pro price / Pro予定価格への意向（任意）
+      description: "Pro is not on sale. Proposed monthly price: Japan ¥2,178 (planned total; tax treatment pending), or US$12.99 before applicable tax (international; region and tax review pending). This is feedback only, not a commitment."
+      options:
+        - Worth considering for recurring work / 実務の継続利用なら検討
+        - Only if saved history or rechecks save measurable time / 履歴・再照合の時短次第
+        - Depends on required features or workflow / 必要な機能・導入条件次第
+        - Free is enough or no recurring need / 無料で十分・継続用途なし
+        - Unsure or prefer not to answer / 未定・回答しない
+    validations:
+      required: false
