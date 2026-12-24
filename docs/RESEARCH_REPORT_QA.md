@@ -92,7 +92,7 @@ Share only aggregate timing and workflow notes, never source text or credentials
 | Would an account-based history and unresolved queue solve a recurring problem? | |
 | Would that justify US$12.99/month before applicable tax? Why or why not? | |
 
-[Share optional feedback](https://github.com/norihisa5/ai-verify/issues/1), or use the [anonymous workflow and proposed-price feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). Review the [proposed plan](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) before answering. No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
+[Share optional next-task and price feedback in a public GitHub Issue](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml), or [prepare a private workflow/price note locally](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). The note is not automatically submitted; if you choose to email it, the developer receives your sender address. The separate optional usage-category response on that page is anonymous and counted in aggregate. Review the [proposed plan](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) before answering. No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
 
 
 ## 5. Do not mistake a matching number for a matching claim
