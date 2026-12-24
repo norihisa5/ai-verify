@@ -14,6 +14,17 @@ Start with public source text already in hand. Compare selected quotations, corr
 
 Configure this exact endpoint using your client's [setup steps](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads). Preserve existing settings and normal tool approvals. Your AI provider's own plan, permissions and organization policy still apply. A configuration file alone does not confirm a working connection.
 
+### Connection troubleshooting / 接続の切り分け
+
+Opening the MCP URL in a browser sends a GET request. This beta returns HTTP 405 for that request because it does not offer a standalone SSE stream; 405 alone does not mean the MCP service is unavailable. This is permitted by the [MCP 2025-11-25 transport specification](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports).
+
+- To check basic availability, open the [public health endpoint](https://verify.aiinfralab.dev/api/health). A healthy response is not an end-to-end client test.
+- In an MCP client, select Streamable HTTP and use the exact endpoint above. Let the client initialize, discover tools and request approval for a fictional test. A POST initialization and tools/list should return the two named tools. No bearer token or OAuth login for AI VERIFY is required; your AI client may have its own login requirements.
+- An OAuth-discovery or legacy plugin-manifest URL returning 404 is not evidence that this public no-auth MCP endpoint is broken. Do not substitute an arbitrary manifest, enter a secret, or switch to a legacy SSE-only transport.
+- If the client cannot discover or invoke the tools, [use the connection guide](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) or [try the free browser checker](https://verify.aiinfralab.dev/en/?utm_source=github#try). Report just the client name, HTTP status and connection step, not request headers, tokens or source material.
+
+日本語：MCP URLをブラウザで開くGETは405が正常な場合があります。このβは単独SSEストリームを提供せず、Streamable HTTPのPOSTで接続・ツール一覧を確認します。ヘルス確認だけでは実機接続を証明できません。OAuthや旧プラグインの探索用URLは対応しない場合があり、秘密情報を入力しないでください。
+
 ## One fictional check
 
 After tool discovery, call `verify_draft_quotes` with:
