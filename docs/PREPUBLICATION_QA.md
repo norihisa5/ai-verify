@@ -95,7 +95,7 @@ For a recurring report, keep the local condition file from the [review set](http
 | 2 | — | — | — | — |
 | 3 | — | — | — | — |
 
-Keep notes and source text local; share only optional, non-sensitive feedback. This is a way to evaluate whether a saved, cross-device review history would be useful; there is no claimed time saving yet. The proposed Pro plan is not available for purchase.
+Keep notes and source text local; share only optional, non-sensitive feedback. Use these observations to evaluate whether keeping selected check-result history is worth paying for; no time saving has been established. Japan Pro is available at ¥2,178/month (tax included), including 2,000 checks per UTC calendar month, result history and manual rechecks with newly supplied source text. Saved conditions and automatic monitoring are not included in Pro. [Current pricing and purchase terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans).
 
 日本語：照合結果を編集メモにコピーし、前回の未確認項目を次回にも引き継ぐための手動Markdownテンプレートです。自動出力・公開承認ではありません。3回の記事作成で照合の準備・確認時間、修正件数、未確認件数を各自の手元に記録し、履歴保存が継続利用に役立つか確認してください。
 
@@ -105,15 +105,24 @@ For your next three editions or articles, try the free workflow first on public 
 
 - Did any selected quote, number or date need correction?
 - Was the time for selecting and reviewing checks worthwhile, including manual context review?
-- Would saving previous conditions and unresolved issues across devices be worth paying for?
+- Would keeping your check-result history and manually rechecking with newly supplied public source text be worth paying for?
 
-[Share optional, non-sensitive workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). Free is available now. Proposed Pro US$12.99/month before applicable tax is not yet for sale. No obligation.
+[Share optional, non-sensitive workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). Free browser checks and the public MCP remain free. Japan Pro is now available; [review current price and terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). International Pro, Expert and Team are not for sale.
 
 ## 日本語
 
 AIを使ってニュースレター・技術ブログ・記事を書く方向け。公開前に、引用・数値・日付を原文と照合します。この架空例では、対象者と件数の誤りを検出し、修正後も曖昧な日付はUNKNOWNのままです。原文を書き換えず、文脈や出典・未選択の主張は別途確認してください。次の3回の記事作成で無料版を試し、繰り返し使う上での課題を任意でお知らせください。機密・個人情報は入力しないでください。
 
-[無料で原文照合](https://verify.aiinfralab.dev/?utm_source=github#try) · [任意の利用意向](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)
+### 国内の編集・SEO・公開レポート担当者：次回の1本を検証する
+
+1. 公開予定のAI原稿から、誤っていると訂正が必要になる引用・数値・日付を3〜5個選ぶ。出典URLが不明な場合は[出典候補を探すための準備](https://verify.aiinfralab.dev/?utm_source=github#url-guide)を利用し、候補の原文を自分で開いて確認する。
+2. [無料で原文照合](https://verify.aiinfralab.dev/?utm_source=github#try)し、不一致は原文と文脈を確認して下書きを修正する。UNKNOWNと未照合部分は別途人が確認する。
+3. 次の公開予定の記事でも同様に照合し、準備から修正までの時間・修正した項目数・再利用したかを手元に残す。
+4. 反復利用が必要なら、[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)を確認。月額2,178円（税込）、月2,000照合枠（UTC暦月）、結果履歴・原文再入力の手動再照合に対応。ChatGPTアカウントが必要。毎月自動更新、次回更新前解約可。照合条件保存、自動監視・通知は未提供。無料ブラウザ・公開MCPは無料のまま。
+
+公開されている編集実務の参考：[日本ファクトチェックセンターのAI活用ガイドライン](https://www.factcheckcenter.jp/info/others/jfc-ai-guideline/)、[株式会社パンタグラフのAI記事制作工程](https://pantograph.co.jp/blog/seo/ai-content-flow.html)。原典確認・人による判断の重要性を理解するための参考であり、VERIFYの利用、提携、推奨または導入実績を意味しません。
+
+[任意の利用意向・改善点](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)。公開・架空資料のみ。機密や個人情報は入力しないでください。
 
 ## Two-source newsroom check: do not mix up attribution
 
