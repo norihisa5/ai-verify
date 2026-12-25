@@ -34,6 +34,20 @@ Free browser-local checks and a separate public MCP beta are available for publi
 > **Independent functional assessment / 限定的な独立機能評価 — 8/8 selected outcomes matched expectations.**
 > BeyondGlobal / 0XCON, 20 Dec 2026, engine v0.4.6-beta; one fictional browser workflow. Not certification, a comprehensive accuracy assessment, or proof of production readiness. [Assessment and scope / 評価内容・範囲](https://verify.aiinfralab.dev/?utm_source=github#independent-functional-assessment).
 
+## Development roadmap / 開発ロードマップ
+
+Updated 2026-12-25 (JST). Targets, not guaranteed release dates. Free web and MCP beta remain available.
+
+| Target | Planned milestone / 開発目標 | Status / 状況 |
+|---|---|---|
+| Late Dec 2026 / 2026年12月末 | Japan-first Pro early access: account-saved checks, manual rechecks and outcome history / 国内Pro先行提供：照合条件保存・手動再照合・履歴 | Preparing, sales OFF / 販売準備中 |
+| Early–mid Jan 2027 / 2027年1月上〜中旬 | Limited beta for scheduled rechecks, public-source change detection and notifications / 公開原文の定期再照合・変更検知・通知の限定β | In development / 開発対象 |
+| Late Jan 2027 onward / 2027年1月下旬以降 | Expand Pro monitoring and evaluate Expert workflows / Pro監視の拡張とExpert機能の検証 | Planned / 構想 |
+
+Japan Pro is planned at ¥2,178/month including tax. Launch requires successful production billing, access and cancellation verification. Automated monitoring is not included in the first-release commitment. Dates and scope may change based on safety and feedback.
+
+国内Proは月額2,178円（税込）を予定。本番決済・利用権限・解約の確認後に販売開始します。自動監視は初回提供を約束するものではありません。検証と利用者の要望に応じ、日程・機能を見直します。
+
 ## Plans and pricing / 無料・有料プラン
 
 **Free: verify a report today. Pro target: resume recurring reviews without rebuilding your work.**
@@ -52,7 +66,7 @@ Free browser-local checks and a separate public MCP beta are available for publi
 
 **First Pro release direction (not publicly available):** reduce repeat-review setup and missed follow-ups with an account-bound workspace. Reuse saved conditions against an updated supplied public or fictional source, retain previous results and unresolved items, and review changes with evidence where available. Up to 10 stored checks per recheck is the initial target, not a higher limit than Free. Data minimization and account isolation are design priorities; no confidential sources. These are proposed product requirements, not a claim that all features are implemented. Automatic monitoring is a later candidate.
 
-**Free is available now.** [Try recurring QA and local history](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) with public or fictional material. Pro features are proposals for reducing repeated work and avoiding missed follow-up checks, not features currently available. The separate international USD catalog price is US$12.99/month before applicable tax (fixed, not an exchange-rate conversion). Japan's planned customer-facing monthly total is ¥2,178. The domestic tax treatment, price configuration and billing route remain under review; no tax breakdown is confirmed. International country eligibility, final billing verification and sale availability are pending. No public checkout, subscription, charge, order or contract is available. No automatic monitoring is provided by the current beta. Verification is limited to agreement with supplied source text, not truth or authenticity.
+**Free is available now.** [Try recurring QA and local history](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) with public or fictional material. Pro features are proposals for reducing repeated work and avoiding missed follow-up checks, not features currently available. The separate international USD catalog price is US$12.99/month before applicable tax (fixed, not an exchange-rate conversion). Japan's planned customer-facing monthly total is ¥2,178. The Japan invoice preview confirms ¥1,980 net plus ¥198 consumption tax; production billing and access verification remain pending. International country eligibility, final billing verification and sale availability are pending. No public checkout, subscription, charge, order or contract is available. No automatic monitoring is provided by the current beta. Verification is limited to agreement with supplied source text, not truth or authenticity.
 
 **日本語：無料と有料の違い**
 
@@ -61,7 +75,7 @@ Free browser-local checks and a separate public MCP beta are available for publi
 
 初回Proの提供目標：更新された公開・架空原文に保存済みの最大10件の条件を再利用し、結果・根拠・未解決項目を確認する設計です。一括件数だけが有料の価値ではなく、Freeの複数項目照合は維持します。保存データの最小化とアカウント分離は設計上の優先事項です。これらは提供目標であり、全機能の実装済み宣言ではありません。公開原文の定期監視・変更通知、API・利用量管理は後続候補です。
 
-国内向け予定価格は月額総額2,178円です。税の扱い・価格構成・国内決済ルートは確認中で、税額内訳は確定していません。海外向けは月額US$12.99（税別）で、対象国・決済検証・販売開始を確認中。ドル表記は円からの為替換算ではありません。無料βは公開・架空資料のみ。Proは未提供で、一般ユーザーの購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
+国内向け予定価格は月額総額2,178円です。国内の請求プレビューでは税抜1,980円・消費税198円を確認済みです。本番決済と利用権限の検証は継続中です。海外向けは月額US$12.99（税別）で、対象国・決済検証・販売開始を確認中。ドル表記は円からの為替換算ではありません。無料βは公開・架空資料のみ。Proは未提供で、一般ユーザーの購入・契約・課金・カード登録はありません。Team等の検討案は[料金ページ](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)へ。検証品質は無料と有料で差を設けない方針です。
 
 **Expert — proposed at approximately ¥9,800/month (illustrative USD equivalent: about US$60.59/month; tax treatment undecided), not available or for sale.** Research for individual power users: mapped downstream claims, source-backed correction candidates, literal rechecks and reviewer handoff. [Try the fixed fictional workflow](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review). Mappings and candidate values are pre-authored for the demo; no automatic document discovery, edits, monitoring, or publication. Unknown evidence remains unresolved. No actual customer use, contract or payment.
 
