@@ -6,9 +6,9 @@
 
 Previously listed as AI VERIFY. The existing repository, website, MCP endpoint and tool identifiers are unchanged. / 旧表記はAI VERIFY。既存のURL・MCP接続先・ツール識別子は変更していません。
 
-**Check AI-generated reports against the source text you already have.** Select a quote, number or date, then see PASS, FAIL or UNKNOWN. Reuse saved conditions for manual rechecks when the source changes.
+**Check AI-generated reports against the source text you already have.** Select a quote, number or date, then see PASS, FAIL or UNKNOWN. In Free, reuse locally saved conditions for manual rechecks when the source changes.
 
-**AIが書いたレポートを、手元の原文と照合。** 引用・数値・日付を指定してPASS／FAIL／UNKNOWNを確認し、原文が更新されたら保存した条件で手動再照合できます。
+**AIが書いたレポートを、手元の原文と照合。** 引用・数値・日付を指定してPASS／FAIL／UNKNOWNを確認し、無料ブラウザ版では、端末に保存した条件を使って原文更新後に手動再照合できます。
 
 - [Try a prefilled example / 入力済みの例を試す](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) — no signup; check, correct and recheck.
 - [Use your own public source / 手元の公開原文で照合](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try)
@@ -21,7 +21,7 @@ Previously listed as AI VERIFY. The existing repository, website, MCP endpoint a
 - [Public-notice revision QA / 公開資料の改訂・金額と日付の再照合例](docs/GRANT_REVISION_QA.md)
 - [Connect your AI agent / MCP接続](https://verify.aiinfralab.dev/connect.html?utm_source=github#tool-choice) · [Tell us what would make recurring checks useful / 利用意向・改善点](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note) · [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)
 
-> **AI VERIFY Pro — available in Japan / 国内Pro提供中** — ¥2,178/month (tax included), 2,000 checks per UTC calendar month, result history and manual rechecks. [Review pricing and purchase terms / 料金・購入条件を確認](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). Public or fictional sources only. International Pro, Expert and Team not for sale.
+> **AI VERIFY Pro — available in Japan / 国内Pro提供中** — ¥2,178/month (tax included), 2,000 checks per UTC calendar month, account-based result history with outcome filters, and manual rechecks by re-entering public or fictional source text. [Review pricing and purchase terms / 料金・購入条件を確認](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). Public or fictional sources only. International Pro, Expert and Team not for sale.
 
 ### Start with one recurring report / 週次・月次レポートを検証する方へ
 
@@ -65,11 +65,14 @@ Future priorities, not promised release dates. / 今後の開発優先事項（�
 | | Free — ¥0 | Pro — Japan ¥2,178/month (税込) |
 |---|---|---|
 | Source-text matching | Browser-local checks; separate public MCP beta | Hosted selected quote, number and date matching |
-| Repeat review | Manual rechecks; local condition/history export | Result history and manual rechecks with newly supplied source |
+| Repeat review | Manual rechecks; local condition/history export | Manual rechecks with newly supplied source; saved conditions not included |
+| History | Local to your browser/work files | Account-based result history; browse older results and filter by PASS, FAIL or UNKNOWN (time and status only) |
 | Monthly quota | No Pro quota applied to the current Free beta | 2,000 checks per UTC calendar month; PASS/FAIL consume one each, UNKNOWN/errors do not; no rollover |
 | Subscription | No signup needed for browser demo | ChatGPT account; recurring monthly payment, cancel before renewal |
 
-**国内Pro：月額2,178円（税込）**。AIで作成した記事・公開資料・調査レポートの引用、数値、日付を原文と照合。月2,000照合枠（UTC暦月）、照合結果履歴、原文を再入力する手動再照合を提供します。PASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、翌月繰越なし。契約は毎月自動更新、次回更新前に解約でき、契約期間末まで利用可能です。正式な提供範囲、規約、特商法表示は購入前に確認してください。
+**国内Pro：月額2,178円（税込）**。AIで作成した記事・公開資料・調査レポートの引用、数値、日付を原文と照合。月2,000照合枠（UTC暦月）、本人アカウントの照合結果履歴（過去の結果を判定別に絞り込み）、原文を再入力する手動再照合を提供します。履歴の表示は実行時刻と判定のみで、原文・根拠・照合対象は表示しません。結果画面からは照合対象・判定・理由を含む記録を任意でコピーできます。PASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、翌月繰越なし。契約は毎月自動更新、次回更新前に解約でき、契約期間末まで利用可能です。正式な提供範囲、規約、特商法表示は購入前に確認してください。
+
+**Which plan is right for you? / こんな方に：** Free is a good fit when local review sets and files meet your needs, even if you check frequently. Consider Japan Pro if account-based result history and filtering fit your recurring workflow. It does not automatically save check conditions or source text. / 端末内の保存と手動照合で十分なら繰り返し利用でもFreeを。本人アカウントの結果履歴・判定フィルターを使いたい方にはProをご検討ください。照合条件や原文の自動保存は含まれません。
 
 **Current scope:** Japan only. Use public or fictional sources; do not submit personal or confidential content. Matching supplied text does not certify truth or authenticity. Saved conditions, condition-specific history, automatic source monitoring, alerts and paid APIs are not part of the first purchase commitment. Free continues unchanged. International Pro is not available.
 
