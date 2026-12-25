@@ -33,7 +33,7 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 ## How to use
 
 - [Try a fictional example](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try), or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try).
-- [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. Public ChatGPT plugin distribution is not yet available. Client access, plan and region requirements apply.
+- [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
 
 ## Connect an AI agent (MCP)
