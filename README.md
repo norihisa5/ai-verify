@@ -4,7 +4,7 @@
 
 Check AI-generated quotes, numbers and dates against the original text — before you publish or deliver your work.
 
-[**Start Free**](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [**Use with your AI**](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github) · [日本語](README.ja.md)
+[**Start Free**](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [**Use with your AI**](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github) · [Pricing](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans) · [Help](https://verify.aiinfralab.dev/en/support.html?utm_source=github) · [日本語](README.ja.md)
 
 ## Plans and pricing
 
@@ -21,12 +21,12 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 - Manual rechecks using newly supplied source text.
 - ChatGPT account required. Monthly subscription; cancel before renewal.
 
-[Japan Pro — pricing and purchase terms](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html)
+[Japan Pro — purchase terms (Japanese)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
 
 **Pro — International**
 
 - Not yet available. Price: to be announced.
-- Target: March 2027, initially in selected markets, subject to payment, tax and contract checks. Timing and markets may change.
+- Target: March 2027, initially in selected markets, subject to payment, tax and contract checks. An earlier release is under review; timing and markets may change. [Request launch updates](https://verify.aiinfralab.dev/en/support.html?utm_source=github#international).
 
 Expert, Team and paid API: not yet available; pricing and timing undecided.
 
@@ -79,6 +79,6 @@ Use only public or fictional material; never submit personal data, secrets or co
 - [Recurring Japanese reports](docs/JP_RECURRING_PUBLIC_REPORT_QA.md) · [Editorial review](docs/PLOS_EDITORIAL_QA.md) · [Localization](docs/LOCALIZATION_QA.md) · [Public document revisions](docs/GRANT_REVISION_QA.md)
 - [CI quickstart](https://verify.aiinfralab.dev/guides/ci-gate.html) · [Public test fixtures](https://verify.aiinfralab.dev/guides/public-fixtures.html)
 - [Optional independent assessment (limited fictional workflow)](https://verify.aiinfralab.dev/en/#independent-functional-assessment)
-- [Beta feedback](https://github.com/norihisa5/ai-verify/issues/1) · [Development roadmap](https://verify.aiinfralab.dev/en/#development-roadmap) · [Release history](https://verify.aiinfralab.dev/connect.html#updates)
+- [Beta feedback](https://github.com/norihisa5/ai-verify/issues/1) · [Updates & roadmap](https://verify.aiinfralab.dev/en/updates.html?utm_source=github) · [Technical release history](https://verify.aiinfralab.dev/connect.html#updates)
 
 This repository contains public documentation and examples, not the private verification engine. Maintained by AI INFRA LAB · contact@aiinfralab.dev.
