@@ -31,10 +31,10 @@ Results reproduced using the pinned web engine v0.4.7-beta in a local test on 24
 | Revised source, 140 items | FAIL | PASS | PASS |
 | Ambiguous date in source | PASS | UNKNOWN | PASS |
 
-This is a synthetic workflow, not a customer result or a translation-quality assessment. VERIFY does not translate text, assess translation meaning, automatically extract fields, convert currency or certify an entire document. Review exported conditions and inputs yourself. Free handles public or fictional text; Pro is not available for purchase. [Optional feedback on repeat-use needs](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note).
+This is a synthetic workflow, not a customer result or a translation-quality assessment. VERIFY does not translate text, assess translation meaning, automatically extract fields, convert currency or certify an entire document. Review exported conditions and inputs yourself. Free browser checks and the public MCP remain free for public or fictional text. Japan Pro is available: ¥2,178/month including tax, 2,000 checks per UTC calendar month, check-result history and manual rechecks using newly supplied source text. A ChatGPT account is required; automatic monitoring, alerts and saved conditions are not included. [Current pricing and purchase terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [Optional feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note).
 
 ## 翻訳・多言語資料の公開前チェック
 
 翻訳後の公開資料に含まれる件数・日付・金額を、人が選んで原文と照合する無料の架空例です。上記の元資料を貼り、翻訳側の指定値を原文側のアンカーで照合します。誤った3値はFAIL、修正すると3件PASS。元資料の件数が140に改訂されれば前回条件はFAIL、日付が曖昧ならUNKNOWNです。数値には単位を含め、曖昧な日付は原文の担当者に確認してください。
 
-[無料で再検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github)・[継続利用の改善意向（任意）](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)。翻訳・自動抽出・意味判断・為替換算・文書全体の品質保証は行いません。公開・架空資料のみ。Proは未販売です。
+[無料で再検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github)・[継続利用の改善意向（任意）](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)。翻訳・自動抽出・意味判断・為替換算・文書全体の品質保証は行いません。公開・架空資料のみ。国内Proは月額2,178円（税込）、UTC暦月2,000照合枠、照合結果履歴・原文再入力による手動再照合に対応（ChatGPTアカウント要）。無料ブラウザ・公開MCPは無料のままです。[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)。照合条件保存・自動監視・通知はProの提供範囲外です。
