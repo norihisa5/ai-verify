@@ -11,7 +11,7 @@ Previously listed as AI VERIFY. The existing repository, website, MCP endpoint a
 **AIが書いたレポートを、手元の原文と照合。** 引用・数値・日付を指定してPASS／FAIL／UNKNOWNを確認し、無料ブラウザ版では、端末に保存した条件を使って原文更新後に手動再照合できます。
 
 - [Try a prefilled example / 入力済みの例を試す](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) — no signup; check, correct and recheck.
-- [Use your own public source / 手元の公開原文で照合](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try)
+- [Use your own public source / 手元の公開原文で照合](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
 - [Not sure of the source? / 出典URLが分からない場合](https://verify.aiinfralab.dev/?utm_source=github#url-guide) · [English](https://verify.aiinfralab.dev/en/?utm_source=github#url-guide) — prepare a local prompt for your browsing-enabled AI to find candidate primary sources, then open and confirm a source yourself. VERIFY does not search, send the draft, retrieve pages or verify the candidates. Public or fictional material only.
 - [Try repeated report QA / 繰り返しレポートの検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github) · [Reproducible SEO example / SEO検証例](docs/SEO_REPORT_QA.md)
 - [Pre-publication QA for newsletters and articles / 記事公開前の照合例](docs/PREPUBLICATION_QA.md)
@@ -60,7 +60,7 @@ Future priorities, not promised release dates. / 今後の開発優先事項（�
 
 ## Plans and pricing / 無料・有料プラン
 
-[**Try Free / 無料で試す**](https://verify.aiinfralab.dev/?utm_source=github#try) · [**Japan Pro / 国内Proの料金・購入条件**](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
+[**Try Free with your own source / 手元の公開原文で無料照合**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**Japan Pro / 国内Proの料金・購入条件**](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
 
 | | Free — ¥0 | Pro — Japan ¥2,178/month (税込) |
 |---|---|---|
