@@ -33,7 +33,7 @@ This is a suggested time box, not a measured time-saving claim. No account or pa
 4. Inspect the evidence, explicitly save the conditions and result locally, and choose a return date one to seven days from now. In your next session, manually load the source in section 2 and the saved conditions. Keep the old selected values until you have reviewed the mismatches. The Free checker does not automatically fetch updates or calculate a status delta across different source texts.
 5. If you try it on another public document, report only your own usage category using the optional anonymous response after checking. For more detailed feedback, share the workflow type, frequency and whether restoring conditions or unresolved items was difficult via the [optional workflow feedback page](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). Never send the document itself or personal data.
 
-For Japanese public-notice and grant revision workflows, see the [bilingual guided example](GRANT_REVISION_QA.md). Japan Pro is available separately at ¥2,178/month including tax. [Review terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans); this free example is not a purchase or paid pilot.
+For Japanese public-notice and grant revision workflows, see the [bilingual guided example](GRANT_REVISION_QA.md). Japan Pro is available separately at ¥2,178/month including tax. [Review terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans); this free example requires no purchase.
 
 ## 1. First check
 
@@ -68,7 +68,7 @@ Actual hosted free-beta results checked on 2026-12-23 (engine 0.4.7-beta):
 | updated source, original checks | 1 | 3 | 0 |
 | updated source, reviewed checks | 4 | 0 | 0 |
 
-The method checks agreement with supplied text, not truth, meaning, source authenticity, or all claims; UNKNOWN is not PASS. This demo manually repeats selected checks; it does not imply automatic source retrieval, scheduled monitoring, or that paid access is available.
+The method checks agreement with supplied text, not truth, meaning, source authenticity, or all claims; UNKNOWN is not PASS. This demo manually repeats selected checks; it does not imply automatic source retrieval, scheduled monitoring, or access to any paid feature.
 
 ## 3. Tell us what would save you time
 
@@ -80,7 +80,7 @@ The paid-plan hypothesis is easier follow-up, not more accurate verdicts. To tes
 
 1. **Session A:** using the [free review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github), time how long it takes to configure the selected checks and review the first result. Explicitly export your conditions and local result records, where supported.
 2. **Session B (another day):** with the updated fictional source, time how long it takes to restore the conditions, run the checks, locate the three mismatches, inspect their evidence and recheck after correction. Include time spent locating the saved files.
-3. Compare the two sessions. Do not count faster review as a benefit unless you observed it. Japan Pro offers hosted checks, result history and manual rechecks; saved conditions and condition-specific history are future features.
+3. Compare the two sessions. Do not count faster review as a benefit unless you observed it. Japan Pro offers 2,000 checks per UTC calendar month, result history and manual rechecks by re-entering public or fictional source text. It requires a ChatGPT account and is Japan-only. Saved conditions, condition-specific history, automatic monitoring and notifications are not included.
 
 Share only aggregate timing and workflow notes, never source text or credentials:
 
@@ -89,10 +89,10 @@ Share only aggregate timing and workflow notes, never source text or credentials
 | Original setup + review (minutes) | |
 | Restore + repeat review (minutes) | |
 | Follow-up checks missed or difficult to locate | |
-| Would an account-based history and unresolved queue solve a recurring problem? | |
+| Would account-based result history solve a recurring problem? Would you need an unresolved queue (not currently included)? | |
 | Would that justify ¥2,178/month including tax (Japan Pro)? Why or why not? | |
 
-[Share optional next-task and price feedback in a public GitHub Issue](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml), or [prepare a private workflow/price note locally](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). The note is not automatically submitted; if you choose to email it, the developer receives your sender address. The separate optional usage-category response on that page is anonymous and counted in aggregate. Review the [proposed plan](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) before answering. No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
+[Share optional next-task and price feedback in a public GitHub Issue](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml), or [prepare a private workflow/price note locally](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). The note is not automatically submitted; if you choose to email it, the developer receives your sender address. The separate optional usage-category response on that page is anonymous and counted in aggregate. Review the [current Japan Pro plan](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) before answering. No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
 
 
 ## 5. Do not mistake a matching number for a matching claim
