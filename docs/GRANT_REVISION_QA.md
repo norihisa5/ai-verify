@@ -154,7 +154,9 @@ Freeでは照合条件を端末に保存し、次の原文を入力して手動�
 
 A two-session pilot over 14 days: use public material only, track total workflow time including manual selection, unresolved items and whether you would use it again. Compare with your usual manual review; do not interpret a match as eligibility or legal advice.
 
-Proは、アカウントに紐付いた保存条件・履歴・未確認項目の引継ぎを目指しています。自動監視・制度情報の自動取得・申請可否の判定は提供していません。Proは未販売です。
+国内Proは月額2,178円（税込）で提供中です。月2,000照合枠（UTC暦月）、照合結果履歴、原文を再入力する手動再照合に対応（ChatGPTアカウント要）。Proでの照合条件保存・自動監視・通知・制度情報の自動取得・申請可否の判定は提供していません。無料ブラウザと公開MCPは継続無料です。[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)。
+
+Japan Pro is available for ¥2,178/month including tax, with 2,000 checks per UTC calendar month, result history and manual rechecks with newly supplied public source text. A ChatGPT account is required. No saved conditions in Pro, automatic monitoring, alerts, source retrieval or grant eligibility assessment. [Current purchase terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans).
 
 [無料で照合する](https://verify.aiinfralab.dev/?utm_source=github#try) · [任意の利用意向・課題](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note)
 
