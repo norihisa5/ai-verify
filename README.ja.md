@@ -1,0 +1,52 @@
+# AI INFRA LAB / VERIFY
+
+AIが作成した記事・レポートの引用・数値・日付を、手元の公開原文と照合するツールです。
+
+[**Freeを始める**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [English](README.md)
+
+## 料金
+
+**Free — 日本向け・海外向け（¥0 / US$0）**
+
+- 登録不要。端末内で照合、手動再照合、条件・履歴の端末内保存。
+- 対応するAI向けに無料公開MCP βも利用可能。
+
+**Pro — 日本向け（月額2,178円・税込）**
+
+- 月2,000照合枠（UTC暦月）。
+- 本人アカウントの結果履歴（時刻・判定）と絞り込み。
+- 原文を再入力して手動再照合。ChatGPTアカウントが必要。
+- 毎月自動更新、次回更新前に解約可能。
+
+[国内Proの購入条件](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html)
+
+**Pro — 海外向け：未提供・価格未定**
+
+2027年3月の初期地域での開始を目標に、決済・税務・契約条件を確認中。時期・地域は変更の可能性があります。
+
+Expert、Team、有料APIは未提供。料金・時期は未定です。
+
+## 使い方
+
+- [架空例で試す](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try)
+- [手元の公開原文で照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
+- [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。一般公開ChatGPTプラグインは未公開。環境によって接続可否が異なります。
+- [繰り返しのレポートを照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github)
+
+### 開発者向け MCP
+
+無料の公開MCP β（Streamable HTTP、VERIFY APIキー不要）。
+
+```text
+https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
+```
+
+[接続手順・仕様](docs/MCP_BETA.md) · [AI別の設定](https://verify.aiinfralab.dev/connect.html#downloads) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
+
+## 照合の範囲
+
+PASS＝指定項目の原文との一致、FAIL＝不一致、UNKNOWN＝未確認。真偽・意味・資料の真正性や回答全体を保証しません。公開・架空資料のみ。個人情報・機密は送信しないでください。無料Webは端末内処理、MCPはサーバー処理。Proは原文や照合条件の自動保存、自動監視・通知を含みません。PASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、繰越なし。
+
+[プライバシー](https://verify.aiinfralab.dev/plugin-privacy.html) · [セキュリティ](SECURITY.md) · [開発ロードマップ](https://verify.aiinfralab.dev/#development-roadmap) · [実務例・開発者資料](README.md#examples-and-developer-resources)
+
+運営：AI INFRA LAB · contact@aiinfralab.dev
