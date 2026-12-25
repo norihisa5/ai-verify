@@ -20,7 +20,7 @@ Previously listed as AI VERIFY. The existing repository, website, MCP endpoint a
 - [Public-notice revision QA / 公開資料の改訂・金額と日付の再照合例](docs/GRANT_REVISION_QA.md)
 - [Connect your AI agent / MCP接続](https://verify.aiinfralab.dev/connect.html?utm_source=github#tool-choice) · [Tell us what would make recurring checks useful / 利用意向・改善点](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note) · [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)
 
-> **AI VERIFY Pro launched in Japan / 国内Pro販売開始（2026-12-26）** — ¥2,178/month (tax included), 2,000 checks per UTC calendar month, result history and manual rechecks. [Review pricing and purchase terms / 料金・購入条件を確認](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). Public or fictional sources only. International Pro, Expert and Team not for sale.
+> **AI VERIFY Pro — available in Japan / 国内Pro提供中** — ¥2,178/month (tax included), 2,000 checks per UTC calendar month, result history and manual rechecks. [Review pricing and purchase terms / 料金・購入条件を確認](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). Public or fictional sources only. International Pro, Expert and Team not for sale.
 
 ### Start with one recurring report / 週次・月次レポートを検証する方へ
 
@@ -51,13 +51,11 @@ Free browser-local checks and a separate public MCP beta are available for publi
 
 ## Development roadmap / 開発ロードマップ
 
-Updated 2026-12-26 (JST). Future targets are not guaranteed release dates.
+Future priorities, not promised release dates. / 今後の開発優先事項（提供時期は未定）。
 
-| Target | Milestone / 開発目標 | Status / 状況 |
-|---|---|---|
-| Dec 26 2026 / 2026年12月26日 | Japan Pro: hosted source checks, result history, manual rechecks / 国内Pro：原文照合・結果履歴・手動再照合 | Available in Japan / 国内販売開始 |
-| Early–mid Jan 2027 / 2027年1月上〜中旬 | Research and validation of saved conditions, scheduled public-source rechecks and alerts / 保存条件、定期再照合、通知の検証 | Development target / 開発目標 |
-| Late Jan 2027 onward / 2027年1月下旬以降 | Expert and Team workflows, subject to demand and verification / Expert・Teamの検討 | Research / 需要調査 |
+- **Pro workflow improvements / Proの実務改善** — improve use of history and result handoff. / 履歴活用と結果の引継ぎを改善。
+- **Reduce recheck effort / 再照合の省力化** — research saved conditions, public-source change detection and alerts; not available today. / 照合条件保存・公開原文の変更検知・通知を検討（未提供）。
+- **Expert, Team and API / Expert・Team・API** — research user needs; pricing and availability undecided. / ニーズ調査中。料金・提供時期は未定。
 
 ## Plans and pricing / 無料・有料プラン
 
@@ -74,18 +72,12 @@ Updated 2026-12-26 (JST). Future targets are not guaranteed release dates.
 
 **Current scope:** Japan only. Use public or fictional sources; do not submit personal or confidential content. Matching supplied text does not certify truth or authenticity. Saved conditions, condition-specific history, automatic source monitoring, alerts and paid APIs are not part of the first purchase commitment. Free continues unchanged. International Pro is not available.
 
-**Expert — proposed at approximately ¥9,800/month (illustrative USD equivalent: about US$60.59/month; tax treatment undecided), not available or for sale.** Research for individual power users: mapped downstream claims, source-backed correction candidates, literal rechecks and reviewer handoff. [Try the fixed fictional workflow](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review). Mappings and candidate values are pre-authored for the demo; no automatic document discovery, edits, monitoring, or publication. Unknown evidence remains unresolved. No actual customer use, contract or payment.
+**Planned / 検討中（未提供・未販売）**
 
-**Expert：個人の高度な利用を想定した月額約9,800円（参考換算約US$60.59/月、税の扱い未確定、未提供・未販売）**。紐付け済み影響先、原文根拠のある修正候補の再照合、担当者への確認結果の引継ぎを研究中。[固定架空デモ](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review)。事前設定済みの紐付け・候補のみ。自動探索・監視・編集・公開なし、根拠不足は未確認のまま。契約・課金・実顧客実績なし。Teamとは別の研究案。
+- **Expert:** advanced individual workflows, including source-backed correction candidates and reviewer handoff. [Fixed fictional demo](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review). / 個人向けの高度な照合・修正候補・引継ぎを検討中。[架空デモ](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#impact-review)。
+- **Team:** separate organizational plan for shared review, roles, approvals and exports. [Discuss team needs / チーム利用を相談](https://verify.aiinfralab.dev/pricing.html?utm_source=github#team-research). / 法人・チーム向けの共有照合、権限、承認、出力を検討中。
 
-**Team:** proposed from ¥9,800/month (illustrative equivalent from about US$60.59/month; not for sale, tax treatment undecided). **Team：月額9,800円〜（参考換算約US$60.59〜、未販売・税の扱い未確定）**。
-
-**Expert is the highest individual tier; Team is a separate organizational plan, not an Expert upgrade.** Team research: shared review workspace, role-based access, reviewer assignment and approvals, audit exports, and organization billing. Seats, allowances, pricing and availability are not finalized. [Discuss team needs](https://verify.aiinfralab.dev/pricing.html?utm_source=github#team-research) (optional email draft, no purchase or contract; please share no confidential documents).
-
-**Expertは個人向け最上位、Teamは法人・チーム向けの別プラン。** 共有ワークスペース・権限管理・確認担当と承認・監査用出力・組織請求を検討中。席数・利用枠・最終料金・提供時期は未確定。[チーム利用を相談](https://verify.aiinfralab.dev/pricing.html?utm_source=github#team-research)（任意メール下書き、購入・契約なし、機密資料不要）。
-
-Expert/Team USD amounts are dated illustrative conversions, not prices or charges. [Full plan comparison / 料金比較](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans).
-
+Pricing, allowances, seats and timing are undecided. No purchase or contract. The fictional demo does not automatically discover, edit, monitor or publish documents. / 料金・利用枠・席数・提供時期は未定。購入・契約なし。架空デモは文書の自動探索・編集・監視・公開を行いません。
 **Feedback / 利用意向:** [Share optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note). No automatic submission, confidential source text or payment through feedback. [Repeat with a public report](docs/RESEARCH_REPORT_QA.md).
 
 ## Pricing-update handoff (Web137, 2026-12-21)
@@ -149,7 +141,7 @@ BeyondGlobal / 0XCONによる独立機能評価（2026年12月20日、AI VERIFY�
 
 日本語：固定24件の結果を端末内でJSON保存できます。目標・実測・理由・版・ハッシュを含み、既知の2差分も隠しません。署名なしの自己実行記録であり独立評価・認証ではありません。
 
-**Web103 (2026-12-20):** [Optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github) / [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github). The local-only optional note now includes expected work frequency and whether the then-proposed Pro plan at ¥1,980/month would be worthwhile (historical wording; see current pricing above), including conditions, no interest and unsure. At Web103, review and copy only; since Web107 an optional email draft is also available for manual review and sending. No automatic send, storage, new tracking, order, contract or charge. Anonymous count-only reporting remains separate. Provider regression: 291/291. No paid plan is available.
+**Web103 (2026-12-20):** [Optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github) / [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github). The local-only optional note now includes expected work frequency and whether a then-proposed paid plan would be worthwhile (historical wording; see current pricing above), including conditions, no interest and unsure. At Web103, review and copy only; since Web107 an optional email draft is also available for manual review and sending. No automatic send, storage, new tracking, order, contract or charge. Anonymous count-only reporting remains separate. Provider regression: 291/291. No paid plan was available at that time.
 
 日本語：任意の利用メモに今後の実務利用頻度と仮料金への意向を追加。Web103時点はコピーのみ、Web107以降は任意のメール下書きも作成可能。自動送信・記録・課金なし。未提供の料金案への参考意向です。
 
@@ -163,17 +155,17 @@ BeyondGlobal / 0XCONによる独立機能評価（2026年12月20日、AI VERIFY�
 
 日本語：14日間の任意試用記録を端末内で保存・復元し、同じ確認対象で準備から再照合までの実測時間を比較できます。送信・課金はありません。
 
-**Web99 (2026-12-20):** [Discuss a recurring paid pilot](https://verify.aiinfralab.dev/pricing.html?utm_source=github#pilot). The optional inquiry asks for workflow, frequency, current method and whether the then-proposed Pro at ¥1,980/month would be worthwhile (historical wording; see current pricing above) (yes, conditional, no or unsure). Not a purchase, contract or charge; no confidential source text. Provider regression: 281/281 passed. No new engine, billing or tracking changes.
+**Web99 (2026-12-20):** [Discuss a recurring paid pilot](https://verify.aiinfralab.dev/pricing.html?utm_source=github#pilot). The optional inquiry asks for workflow, frequency, current method and whether a then-proposed paid plan would be worthwhile (historical wording; see current pricing above) (yes, conditional, no or unsure). Not a purchase, contract or charge; no confidential source text. Provider regression: 281/281 passed. No new engine, billing or tracking changes.
 
 **Web98:** [One AI INFRA LAB / VERIFY service](https://verify.aiinfralab.dev/pricing.html?utm_source=github#one-service) from AI INFRA LAB. Future rechecking and arithmetic verification are feature candidates within a common plan and allowance, not separate subscriptions. Neither planned features nor paid subscriptions are available to purchase.
 
-日本語：AI INFRA LAB / VERIFYはひとつのサービス。再照合・計算検証等は追加機能候補です。当時の月額1,980円の仮案への反応は任意で（現在の料金は冒頭参照）、購入・契約・請求ではありません。
+日本語：AI INFRA LAB / VERIFYはひとつのサービス。再照合・計算検証等は追加機能候補です。当時の有料プラン仮案への反応は任意で（現在の料金は冒頭参照）、購入・契約・請求ではありません。
 
 [Try free, no signup](https://verify.aiinfralab.dev/en/?utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?utm_source=github#try) · [Client setup](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) · [Latest changes](https://verify.aiinfralab.dev/connect.html?utm_source=github#updates) · [Planned paid pilot](https://verify.aiinfralab.dev/pricing.html?utm_source=github#pilot).
 
 AI INFRA LAB / VERIFY compares selected quotes, complete numeric fields (including units), and dates against source text you already have. A number anywhere in a source is not enough: select the intended field with its surrounding anchors. This is useful when a current month's report accidentally repeats another month's figure. Compare, correct the draft, and recheck separately. [Fictional monthly CSV example](https://verify.aiinfralab.dev/guides/csv-monthly-check.html?utm_source=github) · [Manual GitHub Actions gate, provider-tested](https://verify.aiinfralab.dev/guides/ci-gate.html?utm_source=github#github-action). No source fetching, truth or whole-answer guarantees. The browser processes inputs locally; remote MCP processes public/fictional inputs on the server.
 
-**Web97 (2026-12-20):** recurring public-source workflow and [paid-pilot interest inquiry](https://verify.aiinfralab.dev/pricing.html?utm_source=github#pilot). Historical proposal: Pro ¥1,980/month, Team ¥9,800/month from; see current pricing above. Availability and final terms were undecided. Inquiry is neither a purchase, contract nor charge. 280/280 provider automated tests passed. No confirmed paid customers or independent real-work adoption claimed.
+**Web97 (2026-12-20):** recurring public-source workflow and [paid-pilot interest inquiry](https://verify.aiinfralab.dev/pricing.html?utm_source=github#pilot). Historical pricing research only; see current plans above for availability and terms. Inquiry is neither a purchase, contract nor charge. 280/280 provider automated tests passed. No confirmed paid customers or independent real-work adoption claimed.
 
 **Web96:** [Optional usage measurement](https://verify.aiinfralab.dev/en/?utm_source=github#browser-usage) / [日本語](https://verify.aiinfralab.dev/?utm_source=github#browser-usage), off by default. Consenting browsers send only a random ID, broad channel and visit/check completion; hashed daily counts, withdrawal/delete controls, lazy 35-UTC-date retention and QA separation. No input or verification result is transmitted. Production provider QA: no measurement row before consent, 1 QA browser with 2 checks after consent, no measurement rows after withdrawal. These are not user counts or external adoption. [Privacy](docs/PRIVACY.md).
 
