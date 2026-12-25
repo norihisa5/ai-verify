@@ -56,7 +56,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        The following questions are optional. Pro is not currently available for purchase.
+        The following questions are optional. Japan Pro is available at ¥2,178/month including tax. See [pricing and purchase terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans); international sales are not available.
         This public Issue is not a signup, preorder or payment. Do not include personal or confidential information.
         For an optional anonymous usage-category response instead, see [usage feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github). The detailed price/workflow note on that page is prepared locally and does not submit automatically.
   - type: dropdown
@@ -74,8 +74,8 @@ body:
   - type: dropdown
     id: pro_price_interest
     attributes:
-      label: Proposed Pro price / Pro予定価格への意向（任意）
-      description: "Pro is not on sale. Proposed monthly price: Japan ¥2,178 (planned total; tax treatment pending), or US$12.99 before applicable tax (international; region and tax review pending). This is feedback only, not a commitment."
+      label: Japan Pro price / 国内Pro価格への意向（任意）
+      description: "Japan Pro is available at ¥2,178/month including tax; international Pro is not available. This is feedback only, not a commitment."
       options:
         - Worth considering for recurring work / 実務の継続利用なら検討
         - Only if saved history or rechecks save measurable time / 履歴・再照合の時短次第
