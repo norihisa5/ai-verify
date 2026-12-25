@@ -19,6 +19,18 @@ Previously listed as AI VERIFY. The existing repository, website, MCP endpoint a
 - [Public-notice revision QA / 公開資料の改訂・金額と日付の再照合例](docs/GRANT_REVISION_QA.md)
 - [Connect your AI agent / MCP接続](https://verify.aiinfralab.dev/connect.html?utm_source=github#tool-choice) · [Tell us what would make recurring checks useful / 利用意向・改善点](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note) · [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)
 
+### Start with one recurring report / 週次・月次レポートを検証する方へ
+
+**For analysts, consultants, SEO teams and editorial teams:** keep the claims you need to verify each week, such as a quoted sentence, a published price, or a reporting date. When an updated public source is supplied, run the same selected checks again. Review changed outcomes and leave UNKNOWN unresolved.
+
+**調査・コンサル・SEO・編集担当者へ：** 毎回同じ数値・引用・日付を原文で確認する作業を、照合条件と再照合の流れにまとめます。
+
+1. [Try a fictional pricing revision / 価格改定の架空例で再照合](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#run-pricing) — compare the previous and revised source.
+2. [Reuse a local review set / 無料の手動再照合・履歴](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) — try again with a public source you already use.
+3. [Share feedback / 実務で使った感想を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note) · [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note). If this saves you work, [get the Pro launch notice / Pro提供開始の案内](https://verify.aiinfralab.dev/pro-start?utm_source=github). Pro is not for sale yet.
+
+The free workflow is manual and uses supplied text, not automatic monitoring. It checks selected source fields, not the truth of every claim. Please use public or fictional material only.
+
 **First MCP call:** use `verify_source_text` for selected quotes, complete numbers or dates; use `verify_draft_quotes` only for explicit double-quoted spans. Confirm that every submitted passage is public or fictional and safe to share before including `public_or_synthetic: true` (boolean). Without a source or permission, do not call. Unchecked items and UNKNOWN are not PASS.
 
 **MCPの初回利用：** 指定済みの引用・数値・日付は `verify_source_text`、明示的な二重引用符の抽出は `verify_draft_quotes`。提出する文章すべてが公開・架空で共有可能と確認した場合だけ `public_or_synthetic: true`（真偽値）を指定。原文や許可がなければ呼び出さず、未照合・UNKNOWNをPASSと扱わない。
