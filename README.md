@@ -27,7 +27,7 @@ Previously listed as AI VERIFY. The existing repository, website, MCP endpoint a
 
 **調査・コンサル・SEO・編集担当者へ：** 毎回同じ数値・引用・日付を原文で確認する作業を、照合条件と再照合の流れにまとめます。
 
-1. [Try a fictional pricing revision / 価格改定の架空例で再照合](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#run-pricing) — compare the previous and revised source.
+1. [Try a fictional pricing revision / 価格改定の架空例で再照合](https://verify.aiinfralab.dev/guides/pricing-recheck.html?utm_source=github#run-pricing) — compare the previous and revised source. For monthly numerical reporting, [try a fictional CSV month-mixup / 月次報告の数値取り違えを試す](https://verify.aiinfralab.dev/guides/csv-monthly-check.html?utm_source=github): April's claim is corrected from May's value; fix the claim and rerun the check. The guide now links to the current domestic Pro offer and free comparison.
 2. [Reuse a local review set / 無料の手動再照合・履歴](https://verify.aiinfralab.dev/review-set.html?utm_source=github#history) — try again with a public source you already use.
 3. [Share feedback / 実務で使った感想を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note) · [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note). If this saves you work, [review Japan Pro pricing / 国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans).
 
