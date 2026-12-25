@@ -73,7 +73,7 @@ Try three actual reporting cycles (or three distinct revisions of a public or fi
 
 Keep both samples and timings locally. Use the same selected items in the manual and tool-assisted review. Record UNKNOWN separately and investigate it; do not count it as a verified match. Include time to examine the original context and check the final draft. Do not extrapolate the result to unselected claims.
 
-If the free workflow already meets your needs, keep using it. If repeated setup or organizing revision evidence remains a problem, tell us which workflow is worth paying for, how often you would use it, and whether the proposed Pro price is appropriate. The feedback form is optional; please share only non-sensitive observations, not original private reports.
+If the free workflow already meets your needs, keep using it. If organizing check results or repeating a review remains a problem, compare that workflow with [Japan Pro's current terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). Pro is ¥2,178/month including tax (Japan only), with 2,000 checks per UTC calendar month, result history and manual rechecks with newly supplied public source text. Pro requires a ChatGPT account; saved conditions, automatic monitoring and alerts are not included. The feedback form is optional; share only non-sensitive observations, not private client reports.
 
 日本語：3回のレポート作業で、条件設定・原文確認・修正・再照合を含む時間を手動確認と比較します。UNKNOWN は未確定として記録し、実際に繰り返して使いたい機能を任意でお知らせください。
 
@@ -83,8 +83,10 @@ Try it on public or fictional data only. No confidential client reports.
 
 - How often do you revisit reports before delivery?
 - Which checks take time: numbers, periods, caveats or revisions?
-- Would reusable selected checks and saved history save enough time to justify the proposed **US$12.99/month before applicable tax** Pro plan? Pro is not available for purchase yet; free beta is available.
+- Would check-result history and repeated manual source checks justify **¥2,178/month including tax** under the current domestic Pro terms? The browser-local workflow and public MCP remain free.
 
-[Share optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note) — no charge or obligation.
+[Share optional workflow feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note) — no charge or obligation. [Review Japan Pro pricing and purchase terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans).
 
-日本語：架空の月次SEOレポートで、10月のクリック数を11月に誤転記したケースと期間末日の誤りを照合します。修正前3 PASS／2 FAIL、修正後5 PASS（自社MCPの限定試験）。数値・日付の前後アンカーを指定して再確認。自動抽出、真偽・意味・網羅性の判定ではありません。[無料のレポート再検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github) · [任意の利用意向](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)。
+日本語：架空の月次SEOレポートで、10月のクリック数を11月に誤転記したケースと期間末日の誤りを照合します。修正前3 PASS／2 FAIL、修正後5 PASS（自社MCPの限定試験）。数値・日付の前後アンカーを指定して再確認。自動抽出、真偽・意味・網羅性の判定ではありません。[無料のレポート再検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github) · [任意の利用意向](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)。
+
+毎月の公開レポートに3〜5個の重要な数値・日付を選び、今回の照合→修正→次月の新しい原文で再照合を試してください。国内Pro（月額2,178円税込、UTC暦月2,000照合枠、結果履歴・原文を再入力する手動再照合、ChatGPTアカウント要）は[料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)から確認できます。無料ブラウザ/MCPは継続無料。照合条件保存・自動監視・通知のPro提供はありません。
