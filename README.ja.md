@@ -30,7 +30,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 
 - [架空例で試す](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try)
 - [手元の公開原文で照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
-- [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。一般公開ChatGPTプラグインは未公開。環境によって接続可否が異なります。
+- [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。スマホでは原文・引用の貼り付けボタン、または[JSON貼り付け](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)を使えます。通常の貼り付けも可能。ChatGPTのカスタムMCP追加はWeb版限定、一般公開プラグインは未公開。環境によって接続可否が異なります。
 - [繰り返しのレポートを照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github)
 
 ### 開発者向け MCP
