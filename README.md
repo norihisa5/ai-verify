@@ -15,6 +15,7 @@ Previously listed as AI VERIFY. The existing repository, website, MCP endpoint a
 - [Not sure of the source? / 出典URLが分からない場合](https://verify.aiinfralab.dev/?utm_source=github#url-guide) · [English](https://verify.aiinfralab.dev/en/?utm_source=github#url-guide) — prepare a local prompt for your browsing-enabled AI to find candidate primary sources, then open and confirm a source yourself. VERIFY does not search, send the draft, retrieve pages or verify the candidates. Public or fictional material only.
 - [Try repeated report QA / 繰り返しレポートの検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github) · [Reproducible SEO example / SEO検証例](docs/SEO_REPORT_QA.md)
 - [Pre-publication QA for newsletters and articles / 記事公開前の照合例](docs/PREPUBLICATION_QA.md)
+- [Japanese recurring public reports / 月次・週次の公開レポート更新前チェック（6項目の再照合例）](docs/JP_RECURRING_PUBLIC_REPORT_QA.md)
 - [Real open-access editorial recheck / 公開論文の原文照合・再検証例](docs/PLOS_EDITORIAL_QA.md)
 - [Translation and localization QA / 翻訳資料の件数・日付・金額照合例](docs/LOCALIZATION_QA.md)
 - [Public-notice revision QA / 公開資料の改訂・金額と日付の再照合例](docs/GRANT_REVISION_QA.md)
