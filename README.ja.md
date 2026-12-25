@@ -2,7 +2,7 @@
 
 AIが作成した記事・レポートの引用・数値・日付を、手元の公開原文と照合するツールです。
 
-[**Freeを始める**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [English](README.md)
+[**Freeを始める**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md)
 
 ## 料金
 
@@ -18,11 +18,11 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 - 原文を再入力して手動再照合。ChatGPTアカウントが必要。
 - 毎月自動更新、次回更新前に解約可能。
 
-[国内Proの購入条件](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html)
+[国内Proの購入条件](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
 **Pro — 海外向け：未提供・価格未定**
 
-2027年3月の初期地域での開始を目標に、決済・税務・契約条件を確認中。時期・地域は変更の可能性があります。
+2027年3月の初期地域での開始を目標に、決済・税務・契約条件を確認中。前倒しを検討中。時期・地域は変更の可能性があります。 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)。
 
 Expert、Team、有料APIは未提供。料金・時期は未定です。
 
@@ -47,6 +47,6 @@ https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
 
 PASS＝指定項目の原文との一致、FAIL＝不一致、UNKNOWN＝未確認。真偽・意味・資料の真正性や回答全体を保証しません。公開・架空資料のみ。個人情報・機密は送信しないでください。無料Webは端末内処理、MCPはサーバー処理。Proは原文や照合条件の自動保存、自動監視・通知を含みません。PASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、繰越なし。
 
-[プライバシー](https://verify.aiinfralab.dev/plugin-privacy.html) · [セキュリティ](SECURITY.md) · [開発ロードマップ](https://verify.aiinfralab.dev/#development-roadmap) · [実務例・開発者資料](README.md#examples-and-developer-resources)
+[プライバシー](https://verify.aiinfralab.dev/plugin-privacy.html) · [セキュリティ](SECURITY.md) · [更新情報・開発予定](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [実務例・開発者資料](README.md#examples-and-developer-resources)
 
 運営：AI INFRA LAB · contact@aiinfralab.dev
