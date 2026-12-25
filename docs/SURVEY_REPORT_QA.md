@@ -25,7 +25,7 @@ This is agreement with selected source text, not evidence of source authenticity
 
 ## Try it on a second report
 
-Re-run the same selected checks when you prepare the next public or fictional survey update. Record minutes spent locating evidence, re-entering or restoring the checks and resolving mismatches. No purchase or login is needed for the free browser check. Pro is not available for purchase today.
+Re-run the same selected checks when you prepare the next public or fictional survey update. Record minutes spent locating evidence, re-entering or restoring the checks and resolving mismatches. No purchase or login is needed for the free browser check. For one-off checks, Free may be enough. If this is a weekly or monthly task and you want account-based result history and manual rechecks by re-entering the source, Japan Pro is available at ¥2,178/month including tax, with 2,000 checks per UTC calendar month. A ChatGPT account is required. Automatic monitoring, notifications and saved check conditions are not included. [Review current pricing and purchase terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). Free browser and public MCP checks remain free.
 
 If you do this weekly or monthly, [share optional feedback](https://github.com/norihisa5/ai-verify/issues/1) with your approximate workflow time, recurring pain points and which steps you would pay to simplify. Never post confidential source text, credentials or customer details.
 
