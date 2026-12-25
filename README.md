@@ -21,7 +21,7 @@ Previously listed as AI VERIFY. The existing repository, website, MCP endpoint a
 - [Public-notice revision QA / 公開資料の改訂・金額と日付の再照合例](docs/GRANT_REVISION_QA.md)
 - [Connect your AI agent / MCP接続](https://verify.aiinfralab.dev/connect.html?utm_source=github#tool-choice) · [Tell us what would make recurring checks useful / 利用意向・改善点](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note) · [日本語](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)
 
-> **AI VERIFY Pro — available in Japan / 国内Pro提供中** — ¥2,178/month (tax included), 2,000 checks per UTC calendar month, account-based result history with outcome filters, and manual rechecks by re-entering public or fictional source text. [Review pricing and purchase terms / 料金・購入条件を確認](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). Public or fictional sources only. International Pro, Expert and Team not for sale.
+> **Free / フリー：Japan and international / 日本向け・海外向け（¥0 / US$0）**. **Pro / プロ：Japan / 日本向け（¥2,178/month, tax included）**, 2,000 checks per UTC calendar month, account-based result history with outcome filters and manual rechecks with supplied source text. International Pro / 海外向けPro：not yet available / 未提供（target / 目標 March 2027, initial markets; subject to payment, tax and contract checks, subject to change）. [Review pricing and purchase terms / 料金・購入条件を確認](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). Public or fictional sources only. Expert and Team not for sale.
 
 ### Start with one recurring report / 週次・月次レポートを検証する方へ
 
@@ -39,9 +39,9 @@ The free workflow is manual and uses supplied text, not automatic monitoring. It
 
 **MCPの初回利用：** 指定済みの引用・数値・日付は `verify_source_text`、明示的な二重引用符の抽出は `verify_draft_quotes`。提出する文章すべてが公開・架空で共有可能と確認した場合だけ `public_or_synthetic: true`（真偽値）を指定。原文や許可がなければ呼び出さず、未照合・UNKNOWNをPASSと扱わない。
 
-Free browser-local checks and a separate public MCP beta are available for public or fictional text. A match is not a verdict on truth, meaning or authenticity. No automatic source discovery or monitoring. Japan Pro is available; international sales are not available.
+Free browser-local checks and the separate public MCP beta are intended for Japan and international users of public or fictional text. A match is not a verdict on truth, meaning or authenticity. No automatic source discovery or monitoring. The paid Pro plan is Japan-only for now; international Pro remains unavailable.
 
-無料ブラウザ内照合と公開MCPβは公開・架空資料向け。原文一致は真偽・意味・真正性の保証ではありません。原文の自動探索・監視なし。国内Proは販売中、海外販売は対象外。
+無料ブラウザ内照合と公開MCPβは日本向け・海外向け（公開・架空資料のみ）。原文一致は真偽・意味・真正性の保証ではありません。原文の自動探索・監視なし。有料Proは日本向けのみ、海外向けは未提供。
 
 **Help us improve Free:** after a real source check, choose one optional anonymous response in the results — example, first real use, repeat use on another day, or not useful. Only the selected category and broad channel are counted; the source and verification result are not sent. [Security reporting / 脆弱性報告](SECURITY.md).
 
@@ -52,18 +52,20 @@ Free browser-local checks and a separate public MCP beta are available for publi
 
 ## Development roadmap / 開発ロードマップ
 
-Future priorities, not promised release dates. / 今後の開発優先事項（提供時期は未定）。
+Future priorities and provisional targets, not promised release dates. / 今後の開発優先事項・目標時期（変更の可能性あり）。
 
 - **Pro workflow improvements / Proの実務改善** — improve use of history and result handoff. / 履歴活用と結果の引継ぎを改善。
 - **Reduce recheck effort / 再照合の省力化** — research saved conditions, public-source change detection and alerts; not available today. / 照合条件保存・公開原文の変更検知・通知を検討（未提供）。
+- **International Pro / 海外向けPro** — target March 2027 for initial markets, pending payment, tax and contract checks. Timing and markets may change; pricing undecided. / 一部地域から2027年3月の提供開始を目標に、決済・税務・契約条件を確認。時期・対象地域は変更の可能性あり。価格未定。
 - **Expert, Team and API / Expert・Team・API** — research user needs; pricing and availability undecided. / ニーズ調査中。料金・提供時期は未定。
 
 ## Plans and pricing / 無料・有料プラン
 
-[**Try Free with your own source / 手元の公開原文で無料照合**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**Japan Pro / 国内Proの料金・購入条件**](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
+[**Start Free (English)**](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [**Freeを始める（日本語）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**Japan Pro / 国内Proの料金・購入条件**](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
 
-| | Free — ¥0 | Pro — Japan ¥2,178/month (税込) |
+| | Free — ¥0 / US$0 | Pro — Japan ¥2,178/month (税込) |
 |---|---|---|
+| Region / 対象地域 | Japan and international / 日本向け・海外向け | Japan / 日本向け。International / 海外向け: not yet available / 未提供 (March 2027 target; subject to change / 2027年3月目標・変更あり) |
 | Source-text matching | Browser-local checks; separate public MCP beta | Hosted selected quote, number and date matching |
 | Repeat review | Manual rechecks; local condition/history export | Manual rechecks with newly supplied source; saved conditions not included |
 | History | Local to your browser/work files | Account-based result history; browse older results and filter by PASS, FAIL or UNKNOWN (time and status only) |
@@ -74,7 +76,7 @@ Future priorities, not promised release dates. / 今後の開発優先事項（�
 
 **Which plan is right for you? / こんな方に：** Free is a good fit when local review sets and files meet your needs, even if you check frequently. Consider Japan Pro if account-based result history and filtering fit your recurring workflow. It does not automatically save check conditions or source text. / 端末内の保存と手動照合で十分なら繰り返し利用でもFreeを。本人アカウントの結果履歴・判定フィルターを使いたい方にはProをご検討ください。照合条件や原文の自動保存は含まれません。
 
-**Current scope:** Japan only. Use public or fictional sources; do not submit personal or confidential content. Matching supplied text does not certify truth or authenticity. Saved conditions, condition-specific history, automatic source monitoring, alerts and paid APIs are not part of the first purchase commitment. Free continues unchanged. International Pro is not available.
+**Current paid Pro scope:** Japan only. Free is for Japan and international users. Use public or fictional sources; do not submit personal or confidential content. Matching supplied text does not certify truth or authenticity. Saved conditions, condition-specific history, automatic source monitoring, alerts and paid APIs are not part of the first purchase commitment. Free continues unchanged. International Pro is not available.
 
 **Planned / 検討中（未提供・未販売）**
 
