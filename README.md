@@ -46,6 +46,8 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [日本語の入門ガイド](docs/getting-started-ja.md) · [日本語README](README.ja.md) · [公開前・月次レポートの例](docs/JP_RECURRING_PUBLIC_REPORT_QA.md) · [更新情報・今後の予定](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [お問い合わせメール](mailto:contact@aiinfralab.dev)
 
+利用改善への協力は任意です。[匿名の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ・ブラウザ単位。原文や照合結果は送信しません）。協力しなくても無料版は同じように使えます。
+
 Expert・Team・有料APIは未提供、料金・提供時期は未定です。
 
 ---
@@ -85,6 +87,8 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 - [Try a fictional example](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try), or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try).
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
+
+Optional: [help us improve through usage measurement](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#browser-usage) (off by default; counts browsers, not people; no source text or verdicts sent). Declining does not change Free features.
 
 ## Connect an AI agent (MCP)
 
