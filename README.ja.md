@@ -24,7 +24,7 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 **Pro — 海外向け：月額US$12.99（税別・予定）**
 
-現在未提供。シンガポール・オーストラリアを初期候補に、2027年1月中旬の開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期・地域は変更となる場合があります。公式サイトの旧日程表記は修正待ちです。 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)。
+現在未提供。シンガポール・オーストラリアを初期候補に、2027年1月中旬の開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期・地域は変更となる場合があります。 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)。
 
 Expert、Team、有料APIは未提供。料金・時期は未定です。
 
