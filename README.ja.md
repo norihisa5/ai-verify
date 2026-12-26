@@ -2,7 +2,7 @@
 
 AIが作成した記事・レポートの引用・数値・日付を、手元の公開原文と照合するツールです。
 
-[**サンプルで試す（登録不要）**](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) · [**手元の原文で照合**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md#english)
+[**日本語ページでサンプルを試す（登録不要）**](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) · [**手元の原文で照合**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md#english)
 
 ## 料金
 
@@ -36,7 +36,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 2. 確認したい引用・数値・日付を入力します。数値と日付は前後の言葉も指定します。
 3. 照合結果を確認し、必要なら修正して再照合します。
 
-- [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) — 「指定した項目をチェック」を押すと結果を確認できます。
+- [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) — **「一致・不一致・未確認を一度に試す」→「指定した項目をチェック」**。日本語の受注レポートで3種類の判定（各1件）を確認できます。
 - [手元の公開原文で照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
 - [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。スマホでは原文・引用の貼り付けボタン、または[JSON貼り付け](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)を使えます。通常の貼り付けも可能。ChatGPTのカスタムMCP追加はWeb版限定、一般公開プラグインは未公開。環境によって接続可否が異なります。
 - [繰り返しのレポートを照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github)
