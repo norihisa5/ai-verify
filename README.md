@@ -18,7 +18,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 **Free — 日本・海外 / ¥0・US$0**
 
-登録不要。ブラウザ内で照合、手動再照合、照合条件・結果の端末内保存。対応AIでは、別途無料の公開MCP βも利用できます。
+登録不要。ブラウザ内で照合、手動再照合、照合条件・結果の手動ローカル保存。対応AIでは、別途無料の公開MCP βも利用できます。
 
 [無料で始める](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
 
@@ -44,7 +44,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 公開・架空資料のみ。個人情報・機密資料は入力しないでください。照合は原文との一致を確認するもので、真偽や意味を保証しません。Proの枠はPASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、翌月繰越なし。自動監視・通知・Proの照合条件保存は未提供です。
 
-[日本語の詳しい使い方](README.ja.md) · [公開前・月次レポートの例](docs/JP_RECURRING_PUBLIC_REPORT_QA.md) · [更新情報・今後の予定](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [お問い合わせメール](mailto:contact@aiinfralab.dev)
+[日本語の入門ガイド](docs/getting-started-ja.md) · [日本語README](README.ja.md) · [公開前・月次レポートの例](docs/JP_RECURRING_PUBLIC_REPORT_QA.md) · [更新情報・今後の予定](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [お問い合わせメール](mailto:contact@aiinfralab.dev)
 
 Expert・Team・有料APIは未提供、料金・提供時期は未定です。
 
@@ -58,10 +58,10 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 
 ## Plans and pricing
 
-**Free — Japan and international · ¥0 / US$0**
+**Free — Japan and international · US$0 / ¥0**
 
 - Browser-local checks; no signup.
-- Manual rechecks and local condition/result records.
+- Manual rechecks and optional local condition/history files.
 - Separate free public MCP beta for compatible AI clients.
 
 **Pro — Japan · JPY 2,178/month (tax included)**
