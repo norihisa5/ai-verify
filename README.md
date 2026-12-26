@@ -47,7 +47,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 1. [無料版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)を開き、公開原文を貼ります。
 2. 確認したい引用・数値・日付を入力し、照合します。数値・日付は原文中の前後の言葉も指定します。
-3. 一致（PASS）、不一致（FAIL）、未確認（UNKNOWN）を確認し、必要なら修正して再照合します。 照合結果の絞り込みで、不一致・未確認だけを表示できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
+3. 一致（PASS）、不一致（FAIL）、未確認（UNKNOWN）を確認し、必要なら修正して再照合します。 不一致・未確認を直接表示するボタンで要確認箇所を見直し、全項目一致なら別タブから次の原稿を照合できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
 
 スマホで使う場合は、原文・引用の貼り付けボタンが便利です。AIと直接接続できない場合も、[接続不要の使い方](https://verify.aiinfralab.dev/use-ai.html?utm_source=github)から依頼文をコピーし、AIが作ったJSONを読み込めます。一般公開プラグインは未公開で、直接接続には対応する環境が必要です。
 
@@ -104,7 +104,7 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 
 [**Try three common errors: prices, swapped numbers and stale dates**](docs/QUICK_CHECKS.md#english)
 
-- [Open the free demo](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#try) and select **Try PASS, FAIL and UNKNOWN together** to see one of each result, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed. Use Filter results to focus on mismatches and unverified items; your verdict and shared record stay unchanged. Copy selected check types, verdicts and standard reasons to a spreadsheet (no source text or checked values).
+- [Open the free demo](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#try) and select **Try PASS, FAIL and UNKNOWN together** to see one of each result, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed. Use the result action to review mismatches and unverified items, or open a new draft when all selected items match. Your current verdict and shared record stay unchanged. Copy selected check types, verdicts and standard reasons to a spreadsheet (no source text or checked values).
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
 
