@@ -83,7 +83,7 @@ URLからの自動取得は行いません。公開資料を自分で開いて�
 
 - **Free（日本・海外）**：¥0 / US$0。登録不要、端末内照合、手動再照合。反復レポートでは確認条件や履歴を明示的にローカルファイルに保存できます。公開MCP βも無料。
 - **Pro（日本向け）**：月額2,178円（税込）、月2,000照合枠（UTC暦月）、本人アカウントの結果履歴（時刻・判定のみ、絞り込み可）、原文再入力による手動再照合。ChatGPTアカウントが必要。月次自動更新、次回の更新前に解約可能。PASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、繰越なし。原文や条件の自動保存、監視・通知は含みません。
-- **Pro（海外向け）**：未提供・価格未定。一部地域で2027年1月中旬の開始を予定。決済・税務・契約・動作確認の完了が条件で、時期・地域は変更となる場合があります。Expert・Team・有料APIも未提供。
+- **Pro（海外向け）**：月額US$12.99（税別・予定）。現在未提供。シンガポール・オーストラリアを初期候補に、2027年1月中旬の開始を予定。決済・税務・契約・動作確認の完了が条件で、時期・地域は変更となる場合があります。Expert・Team・有料APIも未提供。
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [国内外の料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account) · [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)
 
