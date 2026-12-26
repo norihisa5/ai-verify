@@ -46,7 +46,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [日本語の入門ガイド](docs/getting-started-ja.md) · [日本語README](README.ja.md) · [公開前・月次レポートの例](docs/JP_RECURRING_PUBLIC_REPORT_QA.md) · [更新情報・今後の予定](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [お問い合わせメール](mailto:contact@aiinfralab.dev)
 
-利用改善への協力は任意です。[匿名の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ・ブラウザ単位。原文や照合結果は送信しません）。協力しなくても無料版は同じように使えます。
+利用改善への協力は任意です。[任意の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ・ブラウザ単位。原文や照合結果は送信しません）。協力しなくても無料版は同じように使えます。
 
 Expert・Team・有料APIは未提供、料金・提供時期は未定です。
 
