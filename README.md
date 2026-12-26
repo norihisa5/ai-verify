@@ -28,9 +28,9 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
-**Pro — 海外向け / 未提供・価格未定**
+**Pro — 海外向け / 月額US$12.99（税別・予定）**
 
-一部地域で2027年1月中旬の開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期と対象地域は変更となる場合があります。公式サイトの旧日程表記は修正待ちです。
+現在未提供。シンガポール・オーストラリアを初期候補に、2027年1月中旬の開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期と対象地域は変更となる場合があります。公式サイトの旧日程表記は修正待ちです。
 
 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)
 
@@ -81,8 +81,8 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 
 **Pro — International**
 
-- Not yet available. Price: to be announced.
-- Planned for mid-January 2027 in selected markets, subject to payment, tax, contract and end-to-end checks. Timing and markets may change. The older timetable on the website is pending correction. [Request launch updates](https://verify.aiinfralab.dev/en/support.html?utm_source=github#international).
+- Not yet available. Planned price: US$12.99/month (before applicable tax).
+- Target launch: mid-January 2027, initially considering Singapore and Australia, subject to payment, tax, contract and end-to-end checks. Timing and markets may change. The older timetable on the website is pending correction. [Request launch updates](https://verify.aiinfralab.dev/en/support.html?utm_source=github#international).
 
 Expert, Team and paid API: not yet available; pricing and timing undecided.
 
