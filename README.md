@@ -40,7 +40,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [**よくある3つの間違いを試す（価格・数値・日付）**](docs/QUICK_CHECKS.md)
 
-初めての方は、[架空サンプル](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try)を開き、**「一致・不一致・未確認を一度に試す」→「指定した項目をチェック」**。日本語の受注レポートで3種類の判定（各1件）を確認できます。登録不要です。
+初めての方は、[架空サンプル](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try)を開き、**「一致・不一致・未確認を一度に試す」**を選び、結果を確認。日本語の受注レポートで3種類の判定（各1件）を確認できます。登録不要です。
 
 1. [無料版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)を開き、公開原文を貼ります。
 2. 確認したい引用・数値・日付を入力し、照合します。数値・日付は原文中の前後の言葉も指定します。
@@ -54,7 +54,9 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 利用改善への協力は任意です。[任意の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ・ブラウザ単位。原文や照合結果は送信しません）。協力しなくても無料版は同じように使えます。
 
-照合後、よければ[簡単な感想を送る（メール・任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20%E7%84%A1%E6%96%99%E7%89%88%E3%81%AE%E6%84%9F%E6%83%B3&body=%E7%85%A7%E5%90%88%E3%81%AF%E5%BD%B9%E7%AB%8B%E3%81%A1%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8B%EF%BC%9A%E3%81%AF%E3%81%84%EF%BC%8F%E3%81%84%E3%81%84%E3%81%88%0A%E3%81%BE%E3%81%9F%E4%BD%BF%E3%81%84%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9A%E3%81%AF%E3%81%84%EF%BC%8F%E3%81%84%E3%81%84%E3%81%88%0A%E6%94%B9%E5%96%84%E3%81%97%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E7%82%B9%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E5%8E%9F%E6%96%87%E3%83%BB%E7%85%A7%E5%90%88%E7%B5%90%E6%9E%9C%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。「役立ったか」「また使いたいか」「改善してほしい点」をお聞かせください。原文や照合結果は送らないでください。
+照合後は結果画面の「今回の照合は実務で使いましたか？」から、架空例・実務での初回・別日の再利用・役に立たなかった、を匿名で1回報告できます（任意・メールアドレス不要）。
+
+さらに、[簡単な感想を送る（メール・任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20%E7%84%A1%E6%96%99%E7%89%88%E3%81%AE%E6%84%9F%E6%83%B3&body=%E7%85%A7%E5%90%88%E3%81%AF%E5%BD%B9%E7%AB%8B%E3%81%A1%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8B%EF%BC%9A%E3%81%AF%E3%81%84%EF%BC%8F%E3%81%84%E3%81%84%E3%81%88%0A%E3%81%BE%E3%81%9F%E4%BD%BF%E3%81%84%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9A%E3%81%AF%E3%81%84%EF%BC%8F%E3%81%84%E3%81%84%E3%81%88%0A%E6%94%B9%E5%96%84%E3%81%97%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E7%82%B9%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E5%8E%9F%E6%96%87%E3%83%BB%E7%85%A7%E5%90%88%E7%B5%90%E6%9E%9C%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。「役立ったか」「また使いたいか」「改善してほしい点」をお聞かせください。原文や照合結果は送らないでください。
 
 Expert・Team・有料APIは未提供、料金・提供時期は未定です。
 
@@ -96,13 +98,15 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 
 [**Try three common errors: prices, swapped numbers and stale dates**](docs/QUICK_CHECKS.md#english)
 
-- [Try a prefilled fictional example](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try) and run the check, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed.
+- [Open the free demo](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try) and select **Try PASS, FAIL and UNKNOWN together** to see one of each result, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed.
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
 
 Optional: [help us improve through usage measurement](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#browser-usage) (off by default; counts browsers, not people; no source text or verdicts sent). Declining does not change Free features.
 
-After a check, [share quick feedback by email (optional)](mailto:contact@aiinfralab.dev?subject=VERIFY%20Free%20feedback&body=Was%20the%20check%20useful%3F%20Yes%20%2F%20No%0AWould%20you%20use%20VERIFY%20again%3F%20Yes%20%2F%20No%0AWhat%20should%20we%20improve%3F%20(optional)%0APlease%20do%20not%20include%20source%20text%2C%20results%2C%20personal%20or%20confidential%20information.): was it useful, would you use it again, and what should improve? Please do not include source text or check results.
+After a check, the results page has four optional anonymous buttons: **Tried an example / First use for real work / Used for real work on another day / Did not help**. No email address is required. This is separate from opt-in browser measurement.
+
+You can also [share quick feedback by email (optional)](mailto:contact@aiinfralab.dev?subject=VERIFY%20Free%20feedback&body=Was%20the%20check%20useful%3F%20Yes%20%2F%20No%0AWould%20you%20use%20VERIFY%20again%3F%20Yes%20%2F%20No%0AWhat%20should%20we%20improve%3F%20(optional)%0APlease%20do%20not%20include%20source%20text%2C%20results%2C%20personal%20or%20confidential%20information.): was it useful, would you use it again, and what should improve? Please do not include source text or check results.
 
 ## Connect an AI agent (MCP)
 
