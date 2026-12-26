@@ -39,7 +39,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 
 1. 無料版を開き、公開原文を貼ります。
 2. 確認したい引用・数値・日付を入力します。数値と日付は前後の言葉も指定します。
-3. 照合結果を確認し、必要なら修正して再照合します。 照合結果の絞り込みで、不一致・未確認だけを表示できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
+3. 照合結果を確認し、必要なら修正して再照合します。 不一致・未確認を直接表示するボタンで要確認箇所を見直し、全項目一致なら別タブから次の原稿を照合できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
 
 - [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#try) — **「一致・不一致・未確認を一度に試す」**を選び、結果を確認。日本語の受注レポートで3種類の判定（各1件）を確認できます。
 - [手元の公開原文で照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
