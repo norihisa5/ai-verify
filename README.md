@@ -4,7 +4,7 @@
 
 [**日本語 — 無料・料金・使い方**](#日本語) · [**English — Free, pricing and setup**](#english)
 
-[Start Free in English](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try)
+[**日本語でサンプルを試す**](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) · [**Try a sample in English**](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try)
 
 ## 日本語
 
@@ -35,6 +35,8 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)
 
 ### 使い方
+
+初めての方は、[入力済みの架空サンプル](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try)を開き、「指定した項目をチェック」を押すと結果を試せます。登録不要です。
 
 1. [無料版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)を開き、公開原文を貼ります。
 2. 確認したい引用・数値・日付を入力し、照合します。数値・日付は原文中の前後の言葉も指定します。
@@ -84,7 +86,7 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 
 ## How to use
 
-- [Try a fictional example](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try), or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try).
+- [Try a prefilled fictional example](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try) and run the check, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed.
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
 
