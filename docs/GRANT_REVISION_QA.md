@@ -1,6 +1,10 @@
 # 公開資料が改訂されたら：金額・締切・引用を再照合する
 # Recheck edited public notices — amounts, dates and exact quotes
 
+公開案内の改訂後に金額・日付・引用を確認します。下記の日英手順は架空例です。
+
+[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
+
 補助金支援者・顧客向け資料作成者が、公開された案内文の改訂後に旧版の数字や日付を見直すための架空練習例です。**実在の補助金・制度ではありません。** 申請可否、法的解釈、資格要件、原文の正当性・完全性は判定しません。専門家による確認が別途必要です。
 
 For professionals preparing client-facing summaries of public notices that change over time. This is a fictional exercise, not a real grant, qualification decision, legal or financial advice, or customer outcome.
@@ -154,9 +158,9 @@ Freeでは照合条件を端末に保存し、次の原文を入力して手動�
 
 A two-session pilot over 14 days: use public material only, track total workflow time including manual selection, unresolved items and whether you would use it again. Compare with your usual manual review; do not interpret a match as eligibility or legal advice.
 
-国内Proは月額2,178円（税込）で提供中です。月2,000照合枠（UTC暦月）、照合結果履歴、原文を再入力する手動再照合に対応（ChatGPTアカウント要）。Proでの照合条件保存・自動監視・通知・制度情報の自動取得・申請可否の判定は提供していません。無料ブラウザと公開MCPは継続無料です。[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)。
+国内Proは月額2,178円（税込）です。月2,000照合枠（UTC暦月）、照合結果履歴、原文を再入力する手動再照合に対応（ChatGPTアカウント要）。Proでの照合条件保存・自動監視・通知・制度情報の自動取得・申請可否の判定は提供していません。無料ブラウザと公開MCPは継続無料です。[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)。
 
-Japan Pro is available for ¥2,178/month including tax, with 2,000 checks per UTC calendar month, result history and manual rechecks with newly supplied public source text. A ChatGPT account is required. No saved conditions in Pro, automatic monitoring, alerts, source retrieval or grant eligibility assessment. [Current purchase terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans).
+Japan Pro is available for ¥2,178/month including tax, with 2,000 checks per UTC calendar month, result history and manual rechecks with newly supplied public source text. A ChatGPT account is required. No saved conditions in Pro, automatic monitoring, alerts, source retrieval or grant eligibility assessment. [Current purchase terms](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans).
 
 [無料で照合する](https://verify.aiinfralab.dev/?utm_source=github#try) · [任意の利用意向・課題](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note) · [English feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note)
 
