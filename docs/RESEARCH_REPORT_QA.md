@@ -1,5 +1,9 @@
 # Research report QA: detect stale numbers and dates
 
+定期レポートの数字と日付が旧版のまま残っていないか、公開原文で照合する架空例です。[日本語の月次・週次レポートの手順](JP_RECURRING_PUBLIC_REPORT_QA.md)
+
+[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
+
 A recurring research brief can still contain last month's numbers after its source is updated. This fictional example shows what AI VERIFY can check, without uploading confidential reports.
 
 ## Start with a 10-minute public-source trial
@@ -33,7 +37,7 @@ This is a suggested time box, not a measured time-saving claim. No account or pa
 4. Inspect the evidence, explicitly save the conditions and result locally, and choose a return date one to seven days from now. In your next session, manually load the source in section 2 and the saved conditions. Keep the old selected values until you have reviewed the mismatches. The Free checker does not automatically fetch updates or calculate a status delta across different source texts.
 5. If you try it on another public document, report only your own usage category using the optional anonymous response after checking. For more detailed feedback, share the workflow type, frequency and whether restoring conditions or unresolved items was difficult via the [optional workflow feedback page](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). Never send the document itself or personal data.
 
-For Japanese public-notice and grant revision workflows, see the [bilingual guided example](GRANT_REVISION_QA.md). Japan Pro is available separately at ¥2,178/month including tax. [Review terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans); this free example requires no purchase.
+For Japanese public-notice and grant revision workflows, see the [bilingual guided example](GRANT_REVISION_QA.md). Japan Pro is available separately at ¥2,178/month including tax. [Review terms](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans); this free example requires no purchase.
 
 ## 1. First check
 
@@ -72,7 +76,7 @@ The method checks agreement with supplied text, not truth, meaning, source authe
 
 ## 3. Tell us what would save you time
 
-If you produce research, consulting, or recurring SEO reports, try this with public or fictional text on two occasions, then share non-sensitive feedback in [issue #1](https://github.com/norihisa5/ai-verify/issues/1). We are especially interested in reusable checks, history, and batch verification. Japan Pro is now available: [pricing and terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). Feedback is not a preorder or commitment.
+If you produce research, consulting, or recurring SEO reports, try this with public or fictional text on two occasions, then share non-sensitive feedback in [issue #1](https://github.com/norihisa5/ai-verify/issues/1). We are especially interested in reusable checks, history, and batch verification. Japan Pro is now available: [pricing and terms](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans). Feedback is not a preorder or commitment.
 
 ## 4. Run a two-session timing trial (no purchase)
 
@@ -92,7 +96,7 @@ Share only aggregate timing and workflow notes, never source text or credentials
 | Would account-based result history solve a recurring problem? Would you need an unresolved queue (not currently included)? | |
 | Would that justify ¥2,178/month including tax (Japan Pro)? Why or why not? | |
 
-[Share optional next-task and price feedback in a public GitHub Issue](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml), or [prepare a private workflow/price note locally](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). The note is not automatically submitted; if you choose to email it, the developer receives your sender address. The separate optional usage-category response on that page is anonymous and counted in aggregate. Review the [current Japan Pro plan](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) before answering. No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
+[Share optional next-task and price feedback in a public GitHub Issue](https://github.com/norihisa5/ai-verify/issues/new?template=beta_feedback.yml), or [prepare a private workflow/price note locally](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). The note is not automatically submitted; if you choose to email it, the developer receives your sender address. The separate optional usage-category response on that page is anonymous and counted in aggregate. Review the [current Japan Pro plan](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans) before answering. No purchase, payment, or confidential material is required. The comparison measures your own workflow, not a validated performance benchmark. Free's selected checks and local rechecks remain available.
 
 
 ## 5. Do not mistake a matching number for a matching claim
