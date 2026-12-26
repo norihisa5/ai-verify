@@ -1,8 +1,12 @@
 # Check AI quotes before publishing / 公開前の引用照合
 
-**Japan Pro is now available / 国内Pro販売開始** — ¥2,178/month including tax, hosted checks and result history. [Pricing and purchase terms / 料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). The public MCP beta remains free and no API key or payment is required. Pro is separate from the free MCP beta; paid API access is not included.
+**Start Free: [English](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)** — no signup. Free browser checks and the separate public MCP beta are available in Japan and internationally.
 
-Start with public source text already in hand. Compare selected quotations, correct the quotation and recheck against the same source. [Try the browser checker without signup or AI setup](https://verify.aiinfralab.dev/en/?utm_source=github#try), or connect your AI below. Source discovery, reference management and judgement of meaning stay in your existing research workflow.
+**Use with your AI (including phones): [English](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github) · [日本語](https://verify.aiinfralab.dev/use-ai.html?utm_source=github).** If your AI cannot connect to MCP, copy the request from that guide, then paste its JSON into VERIFY and run the check yourself. This works without installing a custom connector. Custom MCP setup in ChatGPT requires the web; general plugin distribution is not yet available.
+
+**Pro (Japan only): JPY 2,178/month (tax included).** Hosted checks, 2,000 checks per UTC calendar month, account-based result history (time and verdict), and manual rechecks. Pro international: not yet available, price to be announced; initial markets targeted for March 2027, subject to readiness. [English pricing](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans) · [日本語の料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). The public MCP beta remains free; paid API access is not included in Pro.
+
+Start with public or fictional source text already in hand. Check the selected quote, number or date, correct the draft where appropriate, and recheck. Source discovery, reference management and judgement of meaning stay in your existing research workflow.
 
 [Choose your AI and download its setup kit](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML, Sitecube, mcptest.io and [Glama](https://glama.ai/mcp/connectors/io.github.norihisa5/ai-verify) are confirmed. The [official MCP Registry entry](https://registry.modelcontextprotocol.io/?q=io.github.norihisa5%2Fai-verify) is Active under `io.github.norihisa5/ai-verify` (registered metadata version 0.4.4-beta, checked Dec 25, 2026). The same published remote remains in use; registry metadata version is not the current runtime engine version. Listing does not establish usage or endorsement. See [the limited Claude Code connection status](https://verify.aiinfralab.dev/connect.html?utm_source=github#claude-status).
 
@@ -28,6 +32,28 @@ Opening the MCP URL in a browser sends a GET request. This beta returns HTTP 405
 日本語：MCP URLをブラウザで開くGETは405が正常な場合があります。このβは単独SSEストリームを提供せず、Streamable HTTPのPOSTで接続・ツール一覧を確認します。ヘルス確認だけでは実機接続を証明できません。OAuthや旧プラグインの探索用URLは対応しない場合があり、秘密情報を入力しないでください。
 
 ## One fictional check
+
+### Check three fields and recheck the mismatch / 3項目の照合と修正再照合
+
+After discovery and permission checks in a connected AI, use `verify_source_text` with this fictional source and selected checks:
+
+```json
+{
+  "public_or_synthetic": true,
+  "text": "Fictional public report. Orders: 48 tickets; Updated: 2026-12-24; Status: Final.",
+  "checks": [
+    {"type":"number","before":"Orders: ","expected":"48 tickets","after":"; Updated:"},
+    {"type":"date","before":"Updated: ","expected":"2026-12-25","after":"; Status:"},
+    {"type":"quote","expected":"Status: Final."}
+  ]
+}
+```
+
+Expected: PASS (orders), FAIL (date; observed 2026-12-24), PASS (quote). Review the original source and the intended date. If the draft date should be 2026-12-24, change only that selected value and separately check it again against the unchanged source. Do not edit the source to obtain PASS.
+
+On Dec 26, 2026 JST, the connected public-beta tool in this ChatGPT session actually returned 2 PASS and 1 FAIL; the corrected date separately returned PASS (hosted engine 0.4.7-beta). This was operator QA using fictional text, not mobile or third-party client validation, a customer trial or evidence of time savings. If not connected, use the [browser workflow](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#without-connection). / 未接続なら[日本語の手順](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection)から無料Web版へ。実機の接続・利用実績を示す試験ではありません。
+
+### Check an explicit quotation / 明示引用を照合
 
 After tool discovery, call `verify_draft_quotes` with:
 
