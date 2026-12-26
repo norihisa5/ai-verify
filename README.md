@@ -27,7 +27,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 **Pro — 日本向け / 月額2,178円（税込）**
 
-月2,000照合枠（UTC暦月）、本人アカウントの結果履歴（時刻・判定のみ、絞り込み可）、直前の結果画面から照合条件を引き継ぎ、新しい原文を入力して手動再照合（条件の永続保存・自動比較は未提供）。表示中の履歴（時刻・判定のみ）をCSV形式でコピーできます。ChatGPTアカウントが必要です。毎月自動更新、次回更新前に解約可能です。
+月2,000照合枠（UTC暦月）、本人アカウントの結果履歴（時刻・判定のみ、絞り込み可）、直前の結果画面から照合条件を引き継ぎ、新しい原文を入力して手動再照合。条件と判定の記録を手元にコピーし、次回読み込んで同一条件の判定を比較できます（持ち込み記録は確認済み履歴ではありません。アカウントへの条件保存・自動監視は未提供）。表示中の履歴（時刻・判定のみ）をCSV形式でコピーできます。ChatGPTアカウントが必要です。毎月自動更新、次回更新前に解約可能です。
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
@@ -86,7 +86,7 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 
 - 2,000 checks per UTC calendar month.
 - Account-based result history (time and verdict), with outcome filters. Copy the displayed history page (time and verdict only) as CSV.
-- Reuse editable check details from the current result and paste fresh source text for a manual recheck. Persistent saved conditions and automatic comparisons are not available.
+- Reuse editable check details from the current result and paste fresh source text for a manual recheck. Keep a user-held record of check details and verdict, then reload it to compare verdicts for identical conditions. The prior record is editable, not authenticated history. Account-based condition saving and automatic monitoring are not available.
 - ChatGPT account required. Monthly subscription; cancel before renewal.
 
 [**Get Japan Pro — review purchase terms (Japanese)**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
