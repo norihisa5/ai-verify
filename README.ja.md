@@ -22,11 +22,13 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 **Pro — 海外向け：未提供・価格未定**
 
-2027年1月中旬に一部地域での開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期・地域は変更となる場合があります。 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)。
+2027年1月中旬に一部地域での開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期・地域は変更となる場合があります。公式サイトの旧日程表記は修正待ちです。 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)。
 
 Expert、Team、有料APIは未提供。料金・時期は未定です。
 
 ## 使い方
+
+[**よくある3つの間違いを試す（価格・数値・日付）**](docs/QUICK_CHECKS.md)
 
 [初めての方向けの日本語ガイド](docs/getting-started-ja.md)
 
