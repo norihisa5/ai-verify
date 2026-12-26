@@ -2,9 +2,59 @@
 
 <img src="https://verify.aiinfralab.dev/assets/ai-verify-icon.png" alt="VERIFY logo" width="72" height="72">
 
+[**日本語 — 無料・料金・使い方**](#日本語) · [**English — Free, pricing and setup**](#english)
+
+[Start Free in English](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try)
+
+## 日本語
+
+AIが作った記事・資料・レポートの引用・数値・日付を、公開原文と照らし合わせます。
+
+- [**無料で始める（登録不要）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
+- [**いつものAIで使う（スマホの手順）**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github)
+- [料金・プラン比較](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github)
+
+### 料金・提供地域
+
+**Free — 日本・海外 / ¥0・US$0**
+
+登録不要。ブラウザ内で照合、手動再照合、照合条件・結果の端末内保存。対応AIでは、別途無料の公開MCP βも利用できます。
+
+[無料で始める](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
+
+**Pro — 日本向け / 月額2,178円（税込）**
+
+月2,000照合枠（UTC暦月）、本人アカウントの結果履歴（時刻・判定のみ、絞り込み可）、原文を再入力する手動再照合。ChatGPTアカウントが必要です。毎月自動更新、次回更新前に解約可能です。
+
+[**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
+
+**Pro — 海外向け / 未提供・価格未定**
+
+一部地域で2027年3月の開始を目標に、前倒しも検討中。時期・地域は決済・税務・契約条件の確認後に決まります。
+
+[海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)
+
+### 使い方
+
+1. [無料版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)を開き、公開原文を貼ります。
+2. 確認したい引用・数値・日付を入力し、照合します。数値・日付は原文中の前後の言葉も指定します。
+3. 一致（PASS）、不一致（FAIL）、未確認（UNKNOWN）を確認し、必要なら修正して再照合します。
+
+スマホで使う場合は、原文・引用の貼り付けボタンが便利です。AIと直接接続できない場合も、[接続不要の使い方](https://verify.aiinfralab.dev/use-ai.html?utm_source=github)から依頼文をコピーし、AIが作ったJSONを読み込めます。一般公開プラグインは未公開で、直接接続には対応する環境が必要です。
+
+公開・架空資料のみ。個人情報・機密資料は入力しないでください。照合は原文との一致を確認するもので、真偽や意味を保証しません。Proの枠はPASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、翌月繰越なし。自動監視・通知・Proの照合条件保存は未提供です。
+
+[日本語の詳しい使い方](README.ja.md) · [公開前・月次レポートの例](docs/JP_RECURRING_PUBLIC_REPORT_QA.md) · [更新情報・今後の予定](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [お問い合わせメール](mailto:contact@aiinfralab.dev)
+
+Expert・Team・有料APIは未提供、料金・提供時期は未定です。
+
+---
+
+## English
+
 Check AI-generated quotes, numbers and dates against the original text — before you publish or deliver your work.
 
-[**Start Free**](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [**Use with your AI**](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github) · [Pricing](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans) · [Help](https://verify.aiinfralab.dev/en/support.html?utm_source=github) · [日本語](README.ja.md)
+[**Start Free**](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [**Use with your AI**](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github) · [Pricing](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans) · [Help](https://verify.aiinfralab.dev/en/support.html?utm_source=github) · [日本語](#日本語)
 
 ## Plans and pricing
 
@@ -21,7 +71,7 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 - Manual rechecks using newly supplied source text.
 - ChatGPT account required. Monthly subscription; cancel before renewal.
 
-[Japan Pro — purchase terms (Japanese)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
+[**Get Japan Pro — review purchase terms (Japanese)**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
 
 **Pro — International**
 
@@ -34,7 +84,7 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 
 - [Try a fictional example](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try), or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try).
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
-- [Repeat a check when a report changes](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
+- [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
 
 ## Connect an AI agent (MCP)
 
@@ -47,7 +97,7 @@ https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
 - `verify_source_text` — selected quotations, complete numeric values and dates. Numeric/date fields require unique before/after anchors.
 - `verify_draft_quotes` — extract and check explicit quoted spans in a supplied draft, not unquoted claims.
 
-[Setup and protocol examples](docs/MCP_BETA.md) · [Client setup](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
+[Setup and protocol examples (English/Japanese)](docs/MCP_BETA.md) · [Client setup (English/Japanese)](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
 
 Example tool arguments (fictional):
 
@@ -71,7 +121,7 @@ Expected: PASS. Change only the expected quotation to "19 orders." to test FAIL.
 
 Use only public or fictional material; never submit personal data, secrets or confidential documents. Browser checks run locally; remote MCP processes input on a server. Matching is not a truth, meaning or source-authenticity guarantee. The service does not automatically find sources or monitor changes. Pro does not automatically save original text or check conditions; no automatic alerts. For Pro, PASS/FAIL consume one check each; UNKNOWN and errors do not, and allowances do not roll over.
 
-[Privacy and processing](https://verify.aiinfralab.dev/plugin-privacy.html) · [Security](SECURITY.md)
+[Privacy and processing (English/Japanese)](https://verify.aiinfralab.dev/plugin-privacy.html) · [Security](SECURITY.md)
 
 ## Examples and developer resources
 
@@ -79,6 +129,6 @@ Use only public or fictional material; never submit personal data, secrets or co
 - [Recurring Japanese reports](docs/JP_RECURRING_PUBLIC_REPORT_QA.md) · [Editorial review](docs/PLOS_EDITORIAL_QA.md) · [Localization](docs/LOCALIZATION_QA.md) · [Public document revisions](docs/GRANT_REVISION_QA.md)
 - [CI quickstart](https://verify.aiinfralab.dev/guides/ci-gate.html) · [Public test fixtures](https://verify.aiinfralab.dev/guides/public-fixtures.html)
 - [Optional independent assessment (limited fictional workflow)](https://verify.aiinfralab.dev/en/#independent-functional-assessment)
-- [Beta feedback](https://github.com/norihisa5/ai-verify/issues/1) · [Updates & roadmap](https://verify.aiinfralab.dev/en/updates.html?utm_source=github) · [Technical release history](https://verify.aiinfralab.dev/connect.html#updates)
+- [Beta feedback](https://github.com/norihisa5/ai-verify/issues/1) · [Updates & roadmap](https://verify.aiinfralab.dev/en/updates.html?utm_source=github) · [Technical release history (English/Japanese)](https://verify.aiinfralab.dev/connect.html#updates)
 
-This repository contains public documentation and examples, not the private verification engine. Maintained by AI INFRA LAB · contact@aiinfralab.dev.
+This repository contains public documentation and examples, not the private verification engine. Maintained by AI INFRA LAB · [Email support](mailto:contact@aiinfralab.dev).
