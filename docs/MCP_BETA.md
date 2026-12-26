@@ -1,10 +1,26 @@
 # Check AI quotes before publishing / 公開前の引用照合
 
+[日本語](#日本語) · [English](#english)
+
+## 日本語
+
+公開原文の引用・数値・日付を照合します。無料Web版は登録不要。対応するAIの公開MCP βも無料で、日本・海外で利用できます。
+
+- [無料で始める](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [いつものAIで使う（スマホの手順を含む）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github)
+- AIがMCPに直接接続できない場合は、手順ページの依頼文をコピーし、AIが返したJSONをWeb版に読み込んで照合します。一般公開プラグインは未公開、ChatGPTのカスタムMCP追加は対応アカウントのWeb版からです。
+- **国内Pro：月額2,178円（税込）**。月2,000照合枠（UTC暦月）、アカウントの結果履歴（時刻・判定のみ）、手動再照合。ChatGPTアカウントが必要です。[Proを始める（購入条件を確認）](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html)
+- **海外Pro：未提供・価格未定**。一部地域で2027年3月の開始を目標に、条件を確認中。前倒しを検討中。[料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
+- [実務での使い方](https://verify.aiinfralab.dev/guides/ai-quote-check-ja.html?utm_source=github) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [メール](mailto:contact@aiinfralab.dev)
+
+MCP接続の技術情報は以下の日英ガイドを参照してください。公開・架空資料のみ。真偽や意味、原文の真正性は保証しません。UNKNOWNは未確認です。
+
+## English
+
 **Start Free: [English](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [日本語](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)** — no signup. Free browser checks and the separate public MCP beta are available in Japan and internationally.
 
 **Use with your AI (including phones): [English](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github) · [日本語](https://verify.aiinfralab.dev/use-ai.html?utm_source=github).** If your AI cannot connect to MCP, copy the request from that guide, then paste its JSON into VERIFY and run the check yourself. This works without installing a custom connector. Custom MCP setup in ChatGPT requires the web; general plugin distribution is not yet available.
 
-**Pro (Japan only): JPY 2,178/month (tax included).** Hosted checks, 2,000 checks per UTC calendar month, account-based result history (time and verdict), and manual rechecks. Pro international: not yet available, price to be announced; initial markets targeted for March 2027, subject to readiness. [English pricing](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans) · [日本語の料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). The public MCP beta remains free; paid API access is not included in Pro.
+**Pro (Japan only): JPY 2,178/month (tax included).** Hosted checks, 2,000 checks per UTC calendar month, account-based result history (time and verdict), and manual rechecks. Pro international: not yet available, price to be announced; initial markets targeted for March 2027, subject to readiness. [English pricing](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans) · [日本語の料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans). The public MCP beta remains free; paid API access is not included in Pro. [Get Japan Pro — review purchase terms (Japanese)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Help and contact](https://verify.aiinfralab.dev/en/support.html?utm_source=github).
 
 Start with public or fictional source text already in hand. Check the selected quote, number or date, correct the draft where appropriate, and recheck. Source discovery, reference management and judgement of meaning stay in your existing research workflow.
 
@@ -49,7 +65,7 @@ After discovery and permission checks in a connected AI, use `verify_source_text
 }
 ```
 
-Expected: PASS (orders), FAIL (date; observed 2026-12-24), PASS (quote). Review the original source and the intended date. If the draft date should be 2026-12-24, change only that selected value and separately check it again against the unchanged source. Do not edit the source to obtain PASS.
+Expected: PASS (orders), FAIL (date; observed 2026-12-24), PASS (quote). 日本語：架空の原文に対し、件数は一致・日付は不一致・引用は一致。原文を正としてAIが書いた日付を確認し、必要なら2026-12-24に直して別の照合を実行します。原文を書き換えてPASSにしないでください。 Review the original source and the intended date. If the draft date should be 2026-12-24, change only that selected value and separately check it again against the unchanged source. Do not edit the source to obtain PASS.
 
 On Dec 26, 2026 JST, the connected public-beta tool in this ChatGPT session actually returned 2 PASS and 1 FAIL; the corrected date separately returned PASS (hosted engine 0.4.7-beta). This was operator QA using fictional text, not mobile or third-party client validation, a customer trial or evidence of time savings. If not connected, use the [browser workflow](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#without-connection). / 未接続なら[日本語の手順](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection)から無料Web版へ。実機の接続・利用実績を示す試験ではありません。
 
