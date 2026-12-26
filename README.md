@@ -30,11 +30,13 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 **Pro — 海外向け / 未提供・価格未定**
 
-一部地域で2027年1月中旬の開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期と対象地域は変更となる場合があります。
+一部地域で2027年1月中旬の開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期と対象地域は変更となる場合があります。公式サイトの旧日程表記は修正待ちです。
 
 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)
 
 ### 使い方
+
+[**よくある3つの間違いを試す（価格・数値・日付）**](docs/QUICK_CHECKS.md)
 
 初めての方は、[入力済みの架空サンプル](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try)を開き、「指定した項目をチェック」を押すと結果を試せます。登録不要です。
 
@@ -80,11 +82,13 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 **Pro — International**
 
 - Not yet available. Price: to be announced.
-- Planned for mid-January 2027 in selected markets, subject to payment, tax, contract and end-to-end checks. Timing and markets may change. [Request launch updates](https://verify.aiinfralab.dev/en/support.html?utm_source=github#international).
+- Planned for mid-January 2027 in selected markets, subject to payment, tax, contract and end-to-end checks. Timing and markets may change. The older timetable on the website is pending correction. [Request launch updates](https://verify.aiinfralab.dev/en/support.html?utm_source=github#international).
 
 Expert, Team and paid API: not yet available; pricing and timing undecided.
 
 ## How to use
+
+[**Try three common errors: prices, swapped numbers and stale dates**](docs/QUICK_CHECKS.md#english)
 
 - [Try a prefilled fictional example](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try) and run the check, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed.
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
