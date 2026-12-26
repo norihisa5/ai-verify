@@ -22,7 +22,7 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 **Pro — 海外向け：未提供・価格未定**
 
-2027年3月の初期地域での開始を目標に、決済・税務・契約条件を確認中。前倒しを検討中。時期・地域は変更の可能性があります。 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)。
+2027年1月中旬に一部地域での開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期・地域は変更となる場合があります。 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)。
 
 Expert、Team、有料APIは未提供。料金・時期は未定です。
 
