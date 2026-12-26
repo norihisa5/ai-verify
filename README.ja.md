@@ -38,14 +38,16 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 2. 確認したい引用・数値・日付を入力します。数値と日付は前後の言葉も指定します。
 3. 照合結果を確認し、必要なら修正して再照合します。
 
-- [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) — **「一致・不一致・未確認を一度に試す」→「指定した項目をチェック」**。日本語の受注レポートで3種類の判定（各1件）を確認できます。
+- [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) — **「一致・不一致・未確認を一度に試す」**を選び、結果を確認。日本語の受注レポートで3種類の判定（各1件）を確認できます。
 - [手元の公開原文で照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
 - [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。スマホでは原文・引用の貼り付けボタン、または[JSON貼り付け](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)を使えます。通常の貼り付けも可能。ChatGPTのカスタムMCP追加はWeb版限定、一般公開プラグインは未公開。環境によって接続可否が異なります。
 - [繰り返しのレポートを照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github)
 
 利用改善への協力は任意です。[任意の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ・ブラウザ単位。原文や照合結果は送信しません）。協力しなくても無料版は同じように使えます。
 
-照合後、よければ[簡単な感想を送る（メール・任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20%E7%84%A1%E6%96%99%E7%89%88%E3%81%AE%E6%84%9F%E6%83%B3&body=%E7%85%A7%E5%90%88%E3%81%AF%E5%BD%B9%E7%AB%8B%E3%81%A1%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8B%EF%BC%9A%E3%81%AF%E3%81%84%EF%BC%8F%E3%81%84%E3%81%84%E3%81%88%0A%E3%81%BE%E3%81%9F%E4%BD%BF%E3%81%84%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9A%E3%81%AF%E3%81%84%EF%BC%8F%E3%81%84%E3%81%84%E3%81%88%0A%E6%94%B9%E5%96%84%E3%81%97%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E7%82%B9%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E5%8E%9F%E6%96%87%E3%83%BB%E7%85%A7%E5%90%88%E7%B5%90%E6%9E%9C%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。「役立ったか」「また使いたいか」「改善してほしい点」をお聞かせください。原文や照合結果は送らないでください。
+照合後は結果画面の「今回の照合は実務で使いましたか？」から、架空例・実務での初回・別日の再利用・役に立たなかった、を匿名で1回報告できます（任意・メールアドレス不要）。ブラウザの任意計測とは別です。
+
+さらに、[簡単な感想を送る（メール・任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20%E7%84%A1%E6%96%99%E7%89%88%E3%81%AE%E6%84%9F%E6%83%B3&body=%E7%85%A7%E5%90%88%E3%81%AF%E5%BD%B9%E7%AB%8B%E3%81%A1%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8B%EF%BC%9A%E3%81%AF%E3%81%84%EF%BC%8F%E3%81%84%E3%81%84%E3%81%88%0A%E3%81%BE%E3%81%9F%E4%BD%BF%E3%81%84%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9A%E3%81%AF%E3%81%84%EF%BC%8F%E3%81%84%E3%81%84%E3%81%88%0A%E6%94%B9%E5%96%84%E3%81%97%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E7%82%B9%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E5%8E%9F%E6%96%87%E3%83%BB%E7%85%A7%E5%90%88%E7%B5%90%E6%9E%9C%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。「役立ったか」「また使いたいか」「改善してほしい点」をお聞かせください。原文や照合結果は送らないでください。
 
 ### 開発者向け MCP
 
