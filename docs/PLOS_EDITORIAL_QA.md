@@ -1,5 +1,9 @@
 # Check a real open-access editorial before publication
 
+公開論文・編集記事の指定した引用と数値を照合する例です。[日本語の説明](#日本語)
+
+[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
+
 A reproducible sample for researchers, editors and recurring research-report authors. This is a provider-run local test, not a customer outcome or an independent assessment. The intentionally incorrect selections below are invented teaching examples, not statements made by the article or PLOS.
 
 ## 1. Retrieve the original
