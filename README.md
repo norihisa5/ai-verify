@@ -28,6 +28,8 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
+**ChatGPTアカウントをお持ちでない方へ：** [無料版は登録なしで使えます](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)。Proは現在ChatGPTアカウントが必要です。[希望するログイン方法を教えてください（任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E3%81%AE%E5%B8%8C%E6%9C%9B&body=%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8FGoogle%EF%BC%8FApple%EF%BC%8FMicrosoft%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%81%84%E7%94%A8%E9%80%94%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E8%B3%87%E6%96%99%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。メールなど別のログイン方法は未提供です。
+
 **Pro — 海外向け / 月額US$12.99（税別・予定）**
 
 現在未提供。シンガポール・オーストラリアを初期候補に、2027年1月中旬の開始を予定しています。決済・税務・契約・動作確認の完了が条件で、時期と対象地域は変更となる場合があります。公式サイトの旧日程表記は修正待ちです。
@@ -80,6 +82,8 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 - ChatGPT account required. Monthly subscription; cancel before renewal.
 
 [**Get Japan Pro — review purchase terms (Japanese)**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
+
+**No ChatGPT account?** [Use Free without signing up](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). Japan Pro currently requires a ChatGPT account. [Tell us your preferred sign-in method (optional)](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20sign-in%20preference&body=Preferred%20sign-in%20(email%20%2F%20Google%20%2F%20Apple%20%2F%20Microsoft%20%2F%20other)%3A%0AIntended%20use%20(optional)%3A%0APlease%20do%20not%20include%20passwords%2C%20verification%20codes%2C%20personal%20or%20confidential%20information.). Alternative sign-in methods are not yet available.
 
 **Pro — International**
 
