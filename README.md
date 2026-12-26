@@ -27,7 +27,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 **Pro — 日本向け / 月額2,178円（税込）**
 
-月2,000照合枠（UTC暦月）、本人アカウントの結果履歴（時刻・判定のみ、絞り込み可）、原文を再入力する手動再照合。ChatGPTアカウントが必要です。毎月自動更新、次回更新前に解約可能です。
+月2,000照合枠（UTC暦月）、本人アカウントの結果履歴（時刻・判定のみ、絞り込み可）、原文を再入力する手動再照合。表示中の履歴（時刻・判定のみ）をCSV形式でコピーできます。ChatGPTアカウントが必要です。毎月自動更新、次回更新前に解約可能です。
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
@@ -47,7 +47,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 1. [無料版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)を開き、公開原文を貼ります。
 2. 確認したい引用・数値・日付を入力し、照合します。数値・日付は原文中の前後の言葉も指定します。
-3. 一致（PASS）、不一致（FAIL）、未確認（UNKNOWN）を確認し、必要なら修正して再照合します。 照合結果の絞り込みで、不一致・未確認だけを表示できます。
+3. 一致（PASS）、不一致（FAIL）、未確認（UNKNOWN）を確認し、必要なら修正して再照合します。 照合結果の絞り込みで、不一致・未確認だけを表示できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
 
 スマホで使う場合は、原文・引用の貼り付けボタンが便利です。AIと直接接続できない場合も、[接続不要の使い方](https://verify.aiinfralab.dev/use-ai.html?utm_source=github)から依頼文をコピーし、AIが作ったJSONを読み込めます。一般公開プラグインは未公開で、直接接続には対応する環境が必要です。
 
@@ -85,7 +85,7 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 **Pro — Japan · JPY 2,178/month (tax included)**
 
 - 2,000 checks per UTC calendar month.
-- Account-based result history (time and verdict), with outcome filters.
+- Account-based result history (time and verdict), with outcome filters. Copy the displayed history page (time and verdict only) as CSV.
 - Manual rechecks using newly supplied source text.
 - ChatGPT account required. Monthly subscription; cancel before renewal.
 
@@ -104,7 +104,7 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 
 [**Try three common errors: prices, swapped numbers and stale dates**](docs/QUICK_CHECKS.md#english)
 
-- [Open the free demo](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#try) and select **Try PASS, FAIL and UNKNOWN together** to see one of each result, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed. Use Filter results to focus on mismatches and unverified items; your verdict and shared record stay unchanged.
+- [Open the free demo](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#try) and select **Try PASS, FAIL and UNKNOWN together** to see one of each result, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed. Use Filter results to focus on mismatches and unverified items; your verdict and shared record stay unchanged. Copy selected check types, verdicts and standard reasons to a spreadsheet (no source text or checked values).
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
 
