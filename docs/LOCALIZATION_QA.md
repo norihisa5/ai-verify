@@ -1,5 +1,9 @@
 # Translation and localization QA: selected numbers and dates
 
+翻訳・多言語資料に含まれる数字と日付を原文と比較する架空例です。[日本語の手順](#翻訳多言語資料の公開前チェック)
+
+[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
+
 日本語の説明は後半にあります。
 
 When a public product announcement or report is translated, a human reviewer may need to verify that selected amounts, counts and dates still agree with the supplied source. W3C's [Internationalization Best Practices](https://www.w3.org/TR/2026/NOTE-international-specs-20260716/) explains why locale-dependent numbers and dates can be misinterpreted. This is a reason to test selected fields, not evidence of customer demand or endorsement.
@@ -31,7 +35,7 @@ Results reproduced using the pinned web engine v0.4.7-beta in a local test on 24
 | Revised source, 140 items | FAIL | PASS | PASS |
 | Ambiguous date in source | PASS | UNKNOWN | PASS |
 
-This is a synthetic workflow, not a customer result or a translation-quality assessment. VERIFY does not translate text, assess translation meaning, automatically extract fields, convert currency or certify an entire document. Review exported conditions and inputs yourself. Free browser checks and the public MCP remain free for public or fictional text. Japan Pro is available: ¥2,178/month including tax, 2,000 checks per UTC calendar month, check-result history and manual rechecks using newly supplied source text. A ChatGPT account is required; automatic monitoring, alerts and saved conditions are not included. [Current pricing and purchase terms](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [Optional feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note).
+This is a synthetic workflow, not a customer result or a translation-quality assessment. VERIFY does not translate text, assess translation meaning, automatically extract fields, convert currency or certify an entire document. Review exported conditions and inputs yourself. Free browser checks and the public MCP remain free for public or fictional text. Japan Pro is available: ¥2,178/month including tax, 2,000 checks per UTC calendar month, check-result history and manual rechecks using newly supplied source text. A ChatGPT account is required; automatic monitoring, alerts and saved conditions are not included. [Current pricing and purchase terms](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans) · [Optional feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note).
 
 ## 翻訳・多言語資料の公開前チェック
 
