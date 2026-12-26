@@ -4,7 +4,7 @@
 
 [**日本語 — 無料・料金・使い方**](#日本語) · [**English — Free, pricing and setup**](#english)
 
-[**日本語でサンプルを試す**](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) · [**Try a sample in English**](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try)
+[**日本語ページでサンプルを試す**](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try) · [**Try a sample in English**](https://verify.aiinfralab.dev/en/?example=release-note&utm_source=github#try)
 
 ## 日本語
 
@@ -38,7 +38,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [**よくある3つの間違いを試す（価格・数値・日付）**](docs/QUICK_CHECKS.md)
 
-初めての方は、[入力済みの架空サンプル](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try)を開き、「指定した項目をチェック」を押すと結果を試せます。登録不要です。
+初めての方は、[架空サンプル](https://verify.aiinfralab.dev/?example=release-note&utm_source=github#try)を開き、**「一致・不一致・未確認を一度に試す」→「指定した項目をチェック」**。日本語の受注レポートで3種類の判定（各1件）を確認できます。登録不要です。
 
 1. [無料版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)を開き、公開原文を貼ります。
 2. 確認したい引用・数値・日付を入力し、照合します。数値・日付は原文中の前後の言葉も指定します。
