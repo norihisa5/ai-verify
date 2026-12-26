@@ -1,12 +1,16 @@
 # AI VERIFY for AI agents / エージェント向け導入
 
+日本語：普段のAIから公開原文の引用・数値・日付を照合。直接接続できない場合も、依頼文とJSONで無料Web版を使えます。[日本語の利用手順（スマホを含む）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [無料で始める](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
+
+[Use VERIFY with your AI](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github) · [Start Free](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [Pricing](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
+
 Before publishing an AI-written article or report, compare selected quotes with public source text already in hand, correct the quotation and recheck against the same source. The browser entry needs no signup or AI setup. Explicit anchored numeric/date checks remain available. Source discovery, reference management, attribution and judgement of meaning remain in your research workflow. It does not decide truth or source authenticity.
 
 | Need | Entry point | Current access |
 |---|---|---|
 | A human or browser agent tries one document | [Public verification page](https://verify.aiinfralab.dev/?utm_source=github) | Free, no login; works through the visible form. |
 | A compatible browser agent calls a structured tool | `ai_verify_check_text` on the open verification page | Experimental WebMCP; availability is shown on the page. Not verified with every client. |
-| An AI client or server calls the public MCP | [Public MCP setup](MCP_BETA.md) · [Choose your AI](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) | Two read-only tools, Streamable HTTP, no API key. Target-client installation/calls remain unverified; no SDK or automatic billing. |
+| An AI client or server calls the public MCP | [Public MCP setup](MCP_BETA.md) · [Choose your AI](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) | Two read-only tools, Streamable HTTP, no API key. Calls in an already-connected ChatGPT session have been verified using fictional material. Other target-client installations and mobile calls remain unverified; no paid API/SDK or automatic billing through these public tools. |
 
 ## Discover the interface
 
@@ -22,7 +26,7 @@ These static files describe the service. They are not an MCP Registry entry, an 
 ## Give this task to a browser agent
 
 ```text
-Open https://ai-verify-web-beta.pointypivot1024.chatgpt.site/ .
+Open https://verify.aiinfralab.dev/en/?mode=own#try .
 Check the quotations, complete numeric fields and dates from my public-source report.
 If available, call ai_verify_check_text with public_or_synthetic=true.
 Otherwise use the visible form, or report that browser access is unavailable.
@@ -50,7 +54,7 @@ PASS means literal/field agreement only, not truth, entailment or authenticity.
 
 The synthetic example returns `status: "pass"` and `execution_mode: "browser_local"`, with per-check evidence shown in the same page. The browser tool and public MCP `verify_source_text` require `public_or_synthetic: true`; the lower-level engine input schema describes only `text` and `checks`. Changing the number to `600百万円` returns `fail`. Passing only `500` with `after: "百万円。公表日："` returns `unknown`.
 
-No URL/PDF retrieval or arbitrary unit conversion. Limits: 60,000 source Unicode code points, 1–12 checks, quote 1,000, numeric/date values and each anchor 120. For this browser tool, inputs/results stay in the page and the page does not submit them to AI VERIFY servers. Public MCP calls process supplied inputs on the server. Your agent or extension provider may process tool inputs independently. See [privacy](PRIVACY.md).
+No automatic URL/PDF retrieval or arbitrary unit conversion by these tools. The separate visible web form offers local import of public PDF text and supported files. Limits: 60,000 source Unicode code points, 1–12 checks, quote 1,000, numeric/date values and each anchor 120. For this browser tool, inputs/results stay in the page and the page does not submit them to AI VERIFY servers. Public MCP calls process supplied inputs on the server. Your agent or extension provider may process tool inputs independently. See [privacy](PRIVACY.md).
 
 ## Public MCP draft-quote preparation
 
