@@ -8,6 +8,8 @@
 
 登録不要・入力済みの架空サンプル。開いて「指定した項目をチェック」を押すだけ。 / No signup. Open the prefilled fictional sample and press “Check selected details”.
 
+[公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
+
 ## 日本語
 
 AIが作った記事・資料・レポートの引用・数値・日付を、公開原文と照らし合わせます。
