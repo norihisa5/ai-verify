@@ -6,6 +6,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 架空のサンプルはリンクを開き「指定した項目をチェック」を1回押すだけ。登録・インストールは不要です。
 
+[公式X (@AIInfraLab_)](https://x.com/AIInfraLab_)
+
 **用途から選ぶ：** [記事・SNSの引用](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes) · [PDF・CSVの原文](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source-file-panel) · [繰り返しレポート](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [複数資料](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AIの照合JSON](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)
 
 ## 料金
