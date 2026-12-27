@@ -69,6 +69,10 @@ Expected: PASS (orders), FAIL (date; observed 2026-12-24), PASS (quote). 日本�
 
 On Dec 26, 2026 JST, the connected public-beta tool in this ChatGPT session actually returned 2 PASS and 1 FAIL; the corrected date separately returned PASS (hosted engine 0.4.7-beta). This was operator QA using fictional text, not mobile or third-party client validation, a customer trial or evidence of time savings. If not connected, use the [browser workflow](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#without-connection). / 未接続なら[日本語の手順](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection)から無料Web版へ。実機の接続・利用実績を示す試験ではありません。
 
+**Fixed fictional QA reporting (Web260):** When running fixed synthetic smoke or CI examples, set `params._meta["ai-verify/qa"] = true` on JSON-RPC `tools/call` (outside `arguments`). Omit the marker for real work; the reusable caller defaults to unclassified. This field is self-reported, cannot retrospectively classify old calls and does not establish unique users or external use. [Updated client and QA examples](https://verify.aiinfralab.dev/connect.html#updates).
+
+日本語：固定架空例の動作確認は `tools/call` の `params._meta["ai-verify/qa"] = true` を指定して自己申告QAとして区分します（`arguments` 外）。実務利用では指定せず、過去の呼出は遡って分類できません。呼出回数は実利用者数の証明ではありません。
+
 ### Check an explicit quotation / 明示引用を照合
 
 After tool discovery, call `verify_draft_quotes` with:
