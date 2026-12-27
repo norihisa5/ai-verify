@@ -10,6 +10,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 **用途から選ぶ：** [記事・SNSの引用](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes) · [PDF・CSVの原文](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source-file-panel) · [繰り返しレポート](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [複数資料](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AIの照合JSON](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)
 
+[普段の確認方法と無料版を同じ資料で比較する](docs/WORKFLOW_COMPARISON.md#日本語)
+
 ## 料金
 
 **Free — 日本向け・海外向け（¥0 / US$0）**
