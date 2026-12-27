@@ -2,7 +2,7 @@
 
 月次SEOレポートの数字・日付の転記違いを照合する架空例です。[日本語の月次・週次レポートの手順](JP_RECURRING_PUBLIC_REPORT_QA.md)
 
-[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
+[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
 
 When an AI-assisted monthly SEO report mixes up two months, a number can exist in the original source but still be wrong in context. This is a **fictional** practice example, not customer data.
 
