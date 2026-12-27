@@ -23,6 +23,8 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 **用途から選ぶ：** [記事・SNSの引用](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes) · [PDF・CSVの原文](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source-file-panel) · [繰り返しレポート](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [複数資料](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AIの照合JSON](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)
 
+[普段の確認方法と無料版を同じ資料で比較する](docs/WORKFLOW_COMPARISON.md#日本語)
+
 ### 料金・提供地域
 
 **Free — 日本・海外 / ¥0・US$0**
@@ -89,6 +91,8 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 
 
 **Choose a workflow:** [Article and social quotes](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#draft-quotes) · [PDF/CSV source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source-file-panel) · [Recurring reports](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [Multiple sources](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AI-prepared JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import)
+
+[Compare Free with your usual workflow on the same source](docs/WORKFLOW_COMPARISON.md#english)
 
 ## Plans and pricing
 
