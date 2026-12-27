@@ -2,7 +2,7 @@
 
 定期レポートの数字と日付が旧版のまま残っていないか、公開原文で照合する架空例です。[日本語の月次・週次レポートの手順](JP_RECURRING_PUBLIC_REPORT_QA.md)
 
-[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
+[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
 
 A recurring research brief can still contain last month's numbers after its source is updated. This fictional example shows what AI VERIFY can check, without uploading confidential reports.
 
@@ -41,7 +41,7 @@ For Japanese public-notice and grant revision workflows, see the [bilingual guid
 
 ## 1. First check
 
-Open the [free Web beta](https://verify.aiinfralab.dev/en/?utm_source=github). Use the selected-field verification workflow (or the AI VERIFY MCP tool) with this source text:
+Open the [free Web beta](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source). Use the selected-field verification workflow (or the AI VERIFY MCP tool) with this source text:
 
 ```text
 Monthly research brief: Reviewed records: 48; Matched records: 36; Cutoff date: 2026-11-30. Note: Demonstration only.
@@ -117,6 +117,6 @@ If a revised draft says "June orders: 48", the number 48 exists in the source, b
 
 The second result proves only the selected May field matches; it cannot verify the June statement. The third is ambiguous because its anchor occurs more than once. Avoid treating an ambiguous or unreviewed selection as approval.
 
-For your next recurring report, try a deliberate period/metric swap, then check the intended anchor using the [free browser checker](https://verify.aiinfralab.dev/en/?utm_source=github). If locating the right evidence or repeating the same checks is still painful, tell us which step and roughly how often you do it in [issue #1](https://github.com/norihisa5/ai-verify/issues/1). Use public or fictional examples only. This is a local demonstration, not a claim of accuracy on real-world reports.
+For your next recurring report, try a deliberate period/metric swap, then check the intended anchor using the [free browser checker](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source). If locating the right evidence or repeating the same checks is still painful, tell us which step and roughly how often you do it in [issue #1](https://github.com/norihisa5/ai-verify/issues/1). Use public or fictional examples only. This is a local demonstration, not a claim of accuracy on real-world reports.
 
 For editorial or survey reports, see also the [survey report QA example](SURVEY_REPORT_QA.md), which exercises unit ambiguity, date mismatches and a changed literal qualification.
