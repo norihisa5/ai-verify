@@ -12,7 +12,7 @@
 
 1. 普段の仕事で使う公開原文を1つ選び、確認したい引用・数値・日付を3〜5項目決めます。個人情報・機密資料は使わないでください。
 2. いつも通りの方法で確認します（AI、検索、目視など）。準備から結果の見直しまでの時間と、判断できなかった項目数をメモします。
-3. 同じ原文・同じ項目を無料版で照合し、同じ基準で記録します。数値・日付は前後の言葉も指定します。各方法5分程度を目安に、終わらなければ未完了と記録してください。
+3. 同じ原文・同じ項目を無料版で照合し、同じ基準で記録します。手入力のほか、[下書きの確認候補を抽出（β）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes)して選べます。候補は一部のみ、選ぶだけでは未照合です。数値・日付は原文の前後の言葉も指定します。抽出・選択・目印入力も所要時間に含めます。各方法5分程度を目安に、終わらなければ未完了と記録してください。
 4. 原文を改めて確認し、見落とし・誤判定・確認できなかった項目を比べます。複数回試す場合は順番を入れ替えると、慣れによる偏りを減らせます。
 
 | 記録 | 普段の方法 | VERIFY Free |
@@ -40,7 +40,7 @@ Try VERIFY on a public document from your normal article, report or research wor
 
 1. Choose one public source from your work and select 3–5 quotes, numbers or dates to check. Do not use personal or confidential material.
 2. Check them with your usual method (AI, search, manual review, etc.). Record the elapsed time from setup through review and the number of unresolved items.
-3. Check the same source and details with VERIFY Free, using the same recording rules. Specify surrounding words for numbers and dates. Allow roughly five minutes per method; mark unfinished items rather than assuming a result.
+3. Check the same source and details with VERIFY Free, using the same recording rules. Enter details manually or [find and select check candidates in a draft (beta)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#draft-quotes). Candidates are not exhaustive and do not run checks automatically. Specify surrounding source text for numbers and dates. Count extraction, selection and anchor preparation in the elapsed time. Allow roughly five minutes per method; mark unfinished items rather than assuming a result.
 4. Review the original source again and compare missed items, incorrect results and unresolved items. If repeating the experiment, alternate the order to reduce familiarity bias.
 
 | Record | Usual method | VERIFY Free |
