@@ -8,7 +8,7 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 [公式X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
-**用途から選ぶ：** [記事・SNSの引用](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes) · [PDF・CSVの原文](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source-file-panel) · [繰り返しレポート](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [複数資料](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AIの照合JSON](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)
+**用途から選ぶ：** [AI下書きの引用・数値・日付候補（β）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes) · [PDF・CSVの原文](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source-file-panel) · [繰り返しレポート](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [複数資料](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AIの照合JSON](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)
 
 [普段の確認方法と無料版を同じ資料で比較する](docs/WORKFLOW_COMPARISON.md#日本語)
 
@@ -46,7 +46,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 [初めての方向けの日本語ガイド](docs/getting-started-ja.md)
 
 1. 無料版を開き、公開原文を貼ります。
-2. 確認したい引用・数値・日付を入力します。数値と日付は前後の言葉も指定します。
+2. 確認したい引用・数値・日付を入力するか、下書きから対応形式の確認候補を抽出して選びます（β）。数値・日付は原文の前後の言葉も指定します。候補は全項目を網羅せず、選ぶだけでは未照合です。「指定した項目をチェック」を押して照合します。
 3. 照合結果を確認し、必要なら修正して再照合します。 不一致・未確認を直接表示するボタンで要確認箇所を見直し、全項目一致なら別タブから次の原稿を照合できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
 
 - [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run) — **「指定した項目をチェック」**を1回押すだけ。日本語の受注レポートで3種類の判定（各1件）を確認できます。
