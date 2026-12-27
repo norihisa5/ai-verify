@@ -2,7 +2,7 @@
 
 AIが作成した記事・レポートの引用・数値・日付を、手元の公開原文と照合するツールです。
 
-[**入力済みサンプルを無料で試す（登録不要）**](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run) · [**手元の原文で照合**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md#english)
+[**手元の公開原文で無料照合（登録不要）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) · [入力済みサンプルを試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md#english)
 
 架空のサンプルはリンクを開き「指定した項目をチェック」を1回押すだけ。登録・インストールは不要です。
 
@@ -29,7 +29,7 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
-**ChatGPTアカウントをお持ちでない方へ：** [無料版は登録なしで使えます](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)。Proは現在ChatGPTアカウントが必要です。[希望するログイン方法を教えてください（任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E3%81%AE%E5%B8%8C%E6%9C%9B&body=%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8FGoogle%EF%BC%8FApple%EF%BC%8FMicrosoft%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%81%84%E7%94%A8%E9%80%94%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E8%B3%87%E6%96%99%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。メールなど別のログイン方法は未提供です。
+**ChatGPTアカウントをお持ちでない方へ：** [無料版は登録なしで使えます](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)。Proは現在ChatGPTアカウントが必要です。[希望するログイン方法を教えてください（任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E3%81%AE%E5%B8%8C%E6%9C%9B&body=%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8FGoogle%EF%BC%8FApple%EF%BC%8FMicrosoft%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%81%84%E7%94%A8%E9%80%94%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E8%B3%87%E6%96%99%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。メールなど別のログイン方法は未提供です。
 
 **Pro — 海外向け：月額US$12.99（税別・予定）**
 
@@ -48,7 +48,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 3. 照合結果を確認し、必要なら修正して再照合します。 不一致・未確認を直接表示するボタンで要確認箇所を見直し、全項目一致なら別タブから次の原稿を照合できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
 
 - [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run) — **「指定した項目をチェック」**を1回押すだけ。日本語の受注レポートで3種類の判定（各1件）を確認できます。
-- [手元の公開原文で照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
+- [手元の公開原文で照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)
 - [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。スマホでは原文・引用の貼り付けボタン、または[JSON貼り付け](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)を使えます。通常の貼り付けも可能。ChatGPTのカスタムMCP追加はWeb版限定、一般公開プラグインは未公開。環境によって接続可否が異なります。
 - [繰り返しのレポートを照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) — 架空初稿を1回押して照合、修正版をもう1回押して判定比較。原文を含まない概要をテキスト保存できます。
 
@@ -62,13 +62,15 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 
 無料の公開MCP β（Streamable HTTP、VERIFY APIキー不要）。
 
+**接続できても照合エラーになる場合：** 公開または架空の原文であることを確認し、`public_or_synthetic: true`（JSONの真偽値）をツール引数に含めてください。原文が未取得・機密の場合は呼び出さず、[無料Web版で安全な資料を試す](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)を選べます。
+
 固定の架空動作確認はJSON-RPC `tools/call` の `params._meta["ai-verify/qa"] = true` で自己申告のQAとして区分します（ツール引数には入れません）。実務利用では指定しません。呼出回数は利用人数ではありません。 [動作確認の更新情報](https://verify.aiinfralab.dev/connect.html#updates)。
 
 ```text
 https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
 ```
 
-[接続しなくても使える手順](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection) · [AI連携の選び方](https://verify.aiinfralab.dev/connect.html?utm_source=github#ja) · [開発者向け・AI別の接続設定](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) · [MCP仕様](docs/MCP_BETA.md) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
+[接続しなくても使える手順](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection) · [AI連携の選び方](https://verify.aiinfralab.dev/connect-ja.html?utm_source=github) · [開発者向け・AI別の接続設定](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) · [MCP仕様](docs/MCP_BETA.md) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
 
 ## 照合の範囲
 
