@@ -12,7 +12,7 @@
 - **海外Pro：月額US$12.99（税別・予定）**。現在未提供。シンガポール・オーストラリアを初期候補に、2027年1月中旬の開始を予定。決済・税務・契約・動作確認の完了が条件で、時期・地域は変更となる場合があります。[料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
 - [実務での使い方](https://verify.aiinfralab.dev/guides/ai-quote-check-ja.html?utm_source=github) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [メール](mailto:contact@aiinfralab.dev)
 
-MCP接続の技術情報は以下の日英ガイドを参照してください。公開・架空資料のみ。真偽や意味、原文の真正性は保証しません。UNKNOWNは未確認です。
+初めての方は[AI連携の選び方（日本語）](https://verify.aiinfralab.dev/connect.html?utm_source=github#ja)へ。設定なしのWeb利用と、対応環境での手動MCP接続を区別しています。MCP接続の技術情報は以下の日英ガイドを参照してください。公開・架空資料のみ。真偽や意味、原文の真正性は保証しません。UNKNOWNは未確認です。
 
 ## English
 
@@ -24,7 +24,7 @@ MCP接続の技術情報は以下の日英ガイドを参照してください�
 
 Start with public or fictional source text already in hand. Check the selected quote, number or date, correct the draft where appropriate, and recheck. Source discovery, reference management and judgement of meaning stay in your existing research workflow.
 
-[Choose your AI and download its setup kit](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML, Sitecube, mcptest.io and [Glama](https://glama.ai/mcp/connectors/io.github.norihisa5/ai-verify) are confirmed. The [official MCP Registry entry](https://registry.modelcontextprotocol.io/?q=io.github.norihisa5%2Fai-verify) is Active under `io.github.norihisa5/ai-verify` (registered metadata version 0.4.4-beta, checked Dec 25, 2026). The same published remote remains in use; registry metadata version is not the current runtime engine version. Listing does not establish usage or endorsement. See [the limited Claude Code connection status](https://verify.aiinfralab.dev/connect.html?utm_source=github#claude-status).
+[Advanced setup: choose your AI and download its setup kit](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads). ChatGPT has a manual beta plugin package; Claude, Claude Code, GitHub Copilot CLI and Gemini CLI have client-specific setup kits. The guides are published, but ZIP import and calls in those target clients remain unverified. Independent listings at AIAnytime, Better Than HTML, Sitecube, mcptest.io and [Glama](https://glama.ai/mcp/connectors/io.github.norihisa5/ai-verify) are confirmed. The [official MCP Registry entry](https://registry.modelcontextprotocol.io/?q=io.github.norihisa5%2Fai-verify) is Active under `io.github.norihisa5/ai-verify` (registered metadata version 0.4.4-beta, checked Dec 25, 2026). The same published remote remains in use; registry metadata version is not the current runtime engine version. Listing does not establish usage or endorsement. See [the limited Claude Code connection status](https://verify.aiinfralab.dev/connect.html?utm_source=github#claude-status).
 
 ## Connection
 
