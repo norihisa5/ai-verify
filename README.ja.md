@@ -2,8 +2,9 @@
 
 AIが作成した記事・レポートの引用・数値・日付を、手元の公開原文と照合するツールです。
 
-[**日本語ページでサンプルを試す（登録不要）**](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#try) · [**手元の原文で照合**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md#english)
+[**入力済みサンプルを無料で試す（登録不要）**](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run) · [**手元の原文で照合**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md#english)
 
+架空のサンプルはリンクを開き「指定した項目をチェック」を1回押すだけ。登録・インストールは不要です。
 
 **用途から選ぶ：** [記事・SNSの引用](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes) · [PDF・CSVの原文](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source-file-panel) · [繰り返しレポート](https://verify.aiinfralab.dev/review-set.html?utm_source=github) · [複数資料](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AIの照合JSON](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)
 
@@ -15,6 +16,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 - 対応するAI向けに無料公開MCP βも利用可能。
 
 **Pro — 日本向け（月額2,178円・税込）**
+
+繰り返し記事・公開レポートを確認する方向け。
 
 - 月2,000照合枠（UTC暦月）。
 - 本人アカウントの結果履歴（時刻・判定）と絞り込み。 表示中の履歴（時刻・判定のみ）をCSV形式でコピーできます。
@@ -42,7 +45,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 2. 確認したい引用・数値・日付を入力します。数値と日付は前後の言葉も指定します。
 3. 照合結果を確認し、必要なら修正して再照合します。 不一致・未確認を直接表示するボタンで要確認箇所を見直し、全項目一致なら別タブから次の原稿を照合できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
 
-- [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#try) — **「一致・不一致・未確認を一度に試す」**を選び、結果を確認。日本語の受注レポートで3種類の判定（各1件）を確認できます。
+- [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run) — **「指定した項目をチェック」**を1回押すだけ。日本語の受注レポートで3種類の判定（各1件）を確認できます。
 - [手元の公開原文で照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)
 - [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。スマホでは原文・引用の貼り付けボタン、または[JSON貼り付け](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)を使えます。通常の貼り付けも可能。ChatGPTのカスタムMCP追加はWeb版限定、一般公開プラグインは未公開。環境によって接続可否が異なります。
 - [繰り返しのレポートを照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github)
