@@ -2,7 +2,7 @@
 
 記事・ニュースレターの公開前に、AIが書いた引用・数字・日付を公開原文と照合する手順です。[日本語の説明](#日本語)
 
-[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
+[無料で始める（日本語）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) · [日本語の料金・提供範囲](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [Start Free (English)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source) · [Pricing (English)](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans)
 
 For newsletter authors, technical bloggers and editors who use AI to draft from a release announcement or public report. Repeat this checklist for each article, not just your first trial. This is a fictional practice example, not customer data.
 
@@ -10,7 +10,7 @@ For newsletter authors, technical bloggers and editors who use AI to draft from 
 
 1. Keep the original public passage and the draft side by side.
 2. Select up to 12 important quotes, numbers and dates; include units and unique surrounding labels for numeric/date fields.
-3. Run the [free browser-local check](https://verify.aiinfralab.dev/en/?utm_source=github#try) or the [recurring review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
+3. Run the [free browser-local check](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source) or the [recurring review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
 4. Correct the draft, not the source. Recheck the affected conditions. If UNKNOWN, consult the source or ask for clarification; do not assume a match.
 5. Independently inspect attribution, context, unselected claims and the final draft before publishing.
 
@@ -120,7 +120,7 @@ AIを使ってニュースレター・技術ブログ・記事を書く方向け
 ### 国内の編集・SEO・公開レポート担当者：次回の1本を検証する
 
 1. 公開予定のAI原稿から、誤っていると訂正が必要になる引用・数値・日付を3〜5個選ぶ。出典URLが不明な場合は[出典候補を探すための準備](https://verify.aiinfralab.dev/?utm_source=github#url-guide)を利用し、候補の原文を自分で開いて確認する。
-2. [無料で原文照合](https://verify.aiinfralab.dev/?utm_source=github#try)し、不一致は原文と文脈を確認して下書きを修正する。UNKNOWNと未照合部分は別途人が確認する。
+2. [無料で原文照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)し、不一致は原文と文脈を確認して下書きを修正する。UNKNOWNと未照合部分は別途人が確認する。
 3. 次の公開予定の記事でも同様に照合し、準備から修正までの時間・修正した項目数・再利用したかを手元に残す。
 4. 反復利用が必要なら、[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)を確認。月額2,178円（税込）、月2,000照合枠（UTC暦月）、結果履歴・原文再入力の手動再照合に対応。ChatGPTアカウントが必要。毎月自動更新、次回更新前解約可。照合条件保存、自動監視・通知は未提供。無料ブラウザ・公開MCPは無料のまま。
 
