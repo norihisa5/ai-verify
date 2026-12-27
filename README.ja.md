@@ -66,7 +66,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
 ```
 
-[接続手順・仕様](docs/MCP_BETA.md) · [AI別の設定](https://verify.aiinfralab.dev/connect.html#downloads) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
+[接続しなくても使える手順](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection) · [AI連携の選び方](https://verify.aiinfralab.dev/connect.html?utm_source=github#ja) · [開発者向け・AI別の接続設定](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) · [MCP仕様](docs/MCP_BETA.md) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
 
 ## 照合の範囲
 
