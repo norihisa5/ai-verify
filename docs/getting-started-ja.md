@@ -12,7 +12,7 @@
 
 [スマホ・ChatGPT・Claude・Geminiでの使い方](https://verify.aiinfralab.dev/use-ai.html?utm_source=github)を確認してください。直接接続できない環境でも、依頼文をAIに渡し、返されたJSONを[無料Web版で読み込む](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)方法があります。スマホでは原文・引用の貼り付けボタンも利用できます。
 
-直接接続は環境・アカウント・地域・各AIのプランにより異なります。ChatGPTのカスタムMCP追加は対象アカウントのWeb版から。一般公開プラグインは未公開です。公開MCPの接続済みChatGPTで実ツール呼び出しを確認済みですが、各AIのスマホ実機・ZIP導入は未確認です。[開発者向け設定](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads)・[MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.norihisa5%2Fai-verify)（登録済みのメタデータ版は0.4.4-beta、現在のエンジン版とは別です）。
+直接接続は環境・アカウント・地域・各AIのプランにより異なります。ChatGPTのカスタムMCP追加は対象アカウントのWeb版から。一般公開プラグインは未公開です。公開MCPの接続済みChatGPTで実ツール呼び出しを確認済みですが、各AIのスマホ実機・ZIP導入は未確認です。[AI連携の選び方](https://verify.aiinfralab.dev/connect.html?utm_source=github#ja)・[開発者向け設定](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads)・[MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.norihisa5%2Fai-verify)（登録済みのメタデータ版は0.4.4-beta、現在のエンジン版とは別です）。
 
 公開MCPβは認証・APIキー・支払登録なしで接続を試せます。接続版はサーバーで処理するため、公開・架空資料のみを渡してください。原文と引用を含む回答案があれば、verify_draft_quotesで最大12の明示引用候補を準備できます。接続だけで全回答を自動検査する機能ではありません。
 
