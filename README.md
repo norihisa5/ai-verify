@@ -4,7 +4,9 @@
 
 [**日本語 — 無料・料金・使い方**](#日本語) · [**English — Free, pricing and setup**](#english)
 
-[**日本語ページでサンプルを試す**](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#try) · [**Try a sample in English**](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#try)
+[**無料サンプルを試す（日本語）**](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run) · [**Try Free sample (English)**](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#run)
+
+登録不要・入力済みの架空サンプル。開いて「指定した項目をチェック」を押すだけ。 / No signup. Open the prefilled fictional sample and press “Check selected details”.
 
 ## 日本語
 
@@ -27,7 +29,13 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 **Pro — 日本向け / 月額2,178円（税込）**
 
-月2,000照合枠（UTC暦月）、本人アカウントの結果履歴（時刻・判定のみ、絞り込み可）、直前の結果画面から照合条件を引き継ぎ、新しい原文を入力して手動再照合。条件と判定の記録を手元にコピーし、次回読み込んで同一条件の判定を比較できます（持ち込み記録は確認済み履歴ではありません。アカウントへの条件保存・自動監視は未提供）。新旧原文を各8,000文字・200行まで入力して変更行を比較・コピー（照合枠消費なし、原文は履歴に保存しません）。表示中の履歴（時刻・判定のみ）をCSV形式でコピーできます。ChatGPTアカウントが必要です。毎月自動更新、次回更新前に解約可能です。
+繰り返し記事・公開レポートを確認する方向け。
+
+- **再照合・比較：** 直前の条件を引き継ぎ、新しい原文で再照合。手元にコピーした条件・判定記録を読み込んで同じ条件の判定を比較（持ち込み記録は確認済みのアカウント履歴ではありません）。
+- **原文の差分：** 新旧原文各8,000文字・200行までの変更行を比較・コピー（枠消費なし、原文は履歴に保存しません）。
+- **履歴・集計：** 月2,000照合枠（UTC暦月）、本人アカウントの時刻・判定履歴、絞り込み・表示中の履歴CSVコピー。
+
+ChatGPTアカウント必須。毎月自動更新、次回更新前に解約可能。アカウントへの条件保存・自動監視は未提供。
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
@@ -43,7 +51,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [**よくある3つの間違いを試す（価格・数値・日付）**](docs/QUICK_CHECKS.md)
 
-初めての方は、[架空サンプル](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#try)を開き、**「一致・不一致・未確認を一度に試す」**を選び、結果を確認。日本語の受注レポートで3種類の判定（各1件）を確認できます。登録不要です。
+初めての方は[入力済みの架空サンプル](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run)を開き、**「指定した項目をチェック」**を1回押します。一致・不一致・未確認が各1件表示されます。登録不要です。
 
 1. [無料版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)を開き、公開原文を貼ります。
 2. 確認したい引用・数値・日付を入力し、照合します。数値・日付は原文中の前後の言葉も指定します。
@@ -84,6 +92,8 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 
 **Pro — Japan · JPY 2,178/month (tax included)**
 
+For recurring article and public-report reviews.
+
 - 2,000 checks per UTC calendar month.
 - Account-based result history (time and verdict), with outcome filters. Copy the displayed history page (time and verdict only) as CSV.
 - Reuse editable check details from the current result and paste fresh source text for a manual recheck. Keep a user-held record of check details and verdict, then reload it to compare verdicts for identical conditions. The prior record is editable, not authenticated history. Account-based condition saving and automatic monitoring are not available.
@@ -105,7 +115,7 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 
 [**Try three common errors: prices, swapped numbers and stale dates**](docs/QUICK_CHECKS.md#english)
 
-- [Open the free demo](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#try) and select **Try PASS, FAIL and UNKNOWN together** to see one of each result, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed. Use the result action to review mismatches and unverified items, or open a new draft when all selected items match. Your current verdict and shared record stay unchanged. Copy selected check types, verdicts and standard reasons to a spreadsheet (no source text or checked values).
+- [Open the prefilled free sample](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#run) and press **Check selected details** once to see PASS, FAIL and UNKNOWN, one of each, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#try). No signup needed. Use the result action to review mismatches and unverified items, or open a new draft when all selected items match. Your current verdict and shared record stay unchanged. Copy selected check types, verdicts and standard reasons to a spreadsheet (no source text or checked values).
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
 
