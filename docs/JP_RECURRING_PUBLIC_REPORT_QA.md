@@ -4,7 +4,7 @@
 
 ## 1. 初回の照合（無料）
 
-[AI VERIFYの無料ブラウザ版](https://verify.aiinfralab.dev/?utm_source=github#try) を開き、下記の架空原文を貼ります。アカウント登録は不要です。数値・日付は一意の前後アンカー（前後にある文字列）で指定してください。
+[AI VERIFYの無料ブラウザ版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) を開き、下記の架空原文を貼ります。アカウント登録は不要です。数値・日付は一意の前後アンカー（前後にある文字列）で指定してください。
 
 ```text
 架空の公開業務レポート。問い合わせ件数: 36件; 対応完了: 24件; 対応率: 66.7%; 集計日: 2026-11-30; 公表日: 2026-12-05; 注意: 速報値です。
@@ -53,7 +53,7 @@
 
 端末内での条件・履歴保存と手動照合で十分なら、繰り返しの確認にも無料ブラウザ版を利用できます。本人アカウントの結果履歴を見返し、PASS・FAIL・UNKNOWNごとに絞り込みたい場合は、国内Pro（月額2,178円税込、UTC暦月2,000照合枠、ChatGPTアカウントが必要）をご検討ください。Proの履歴に表示するのは実行時刻・判定のみです。原文・根拠・照合対象は履歴に表示されません。照合直後の結果画面では、照合対象・判定・理由を含む記録を任意でコピーできます。手動再照合は原文を再入力します。Proでは直前の条件の引き継ぎ、手元の条件・判定記録の読み込み比較、新旧原文の変更行比較も利用できます。アカウントへの条件保存・自動監視・通知は未提供です。無料ブラウザ版・公開MCPは引き続き無料です。
 
-[現行の料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)
+[無料・有料プランを比較](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [国内Proの正式購入条件](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html)
 
 ## 参考：公開前確認を重視する理由
 
