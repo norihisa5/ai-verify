@@ -47,7 +47,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 - [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。スマホでは原文・引用の貼り付けボタン、または[JSON貼り付け](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)を使えます。通常の貼り付けも可能。ChatGPTのカスタムMCP追加はWeb版限定、一般公開プラグインは未公開。環境によって接続可否が異なります。
 - [繰り返しのレポートを照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github)
 
-利用改善への協力は任意です。[任意の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ・ブラウザ単位。原文や照合結果は送信しません）。協力しなくても無料版は同じように使えます。
+利用改善への協力は任意です。[任意の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ。許可後の照合のみを日別に集計します。人数・再訪人数ではありません。原文や照合結果の内容は送信しません）。協力しなくても無料版は同じように使えます。
 
 照合後は結果画面の「今回の照合は実務で使いましたか？」から、架空例・実務での初回・別日の再利用・役に立たなかった、を匿名で1回報告できます（任意・メールアドレス不要）。ブラウザの任意計測とは別です。
 
@@ -56,6 +56,8 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 ### 開発者向け MCP
 
 無料の公開MCP β（Streamable HTTP、VERIFY APIキー不要）。
+
+固定の架空動作確認はJSON-RPC `tools/call` の `params._meta["ai-verify/qa"] = true` で自己申告のQAとして区分します（ツール引数には入れません）。実務利用では指定しません。呼出回数は利用人数ではありません。 [動作確認の更新情報](https://verify.aiinfralab.dev/connect.html#updates)。
 
 ```text
 https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
