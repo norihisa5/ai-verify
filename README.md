@@ -55,7 +55,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [日本語の入門ガイド](docs/getting-started-ja.md) · [日本語README](README.ja.md) · [公開前・月次レポートの例](docs/JP_RECURRING_PUBLIC_REPORT_QA.md) · [更新情報・今後の予定](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [お問い合わせメール](mailto:contact@aiinfralab.dev)
 
-利用改善への協力は任意です。[任意の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ・ブラウザ単位。原文や照合結果は送信しません）。協力しなくても無料版は同じように使えます。
+利用改善への協力は任意です。[任意の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ。許可後の照合のみを日別に集計します。人数・再訪人数ではありません。原文や照合結果の内容は送信しません）。協力しなくても無料版は同じように使えます。
 
 照合後は結果画面の「今回の照合は実務で使いましたか？」から、架空例・実務での初回・別日の再利用・役に立たなかった、を匿名で1回報告できます（任意・メールアドレス不要）。
 
@@ -109,7 +109,7 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github).
 
-Optional: [help us improve through usage measurement](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#browser-usage) (off by default; counts browsers, not people; no source text or verdicts sent). Declining does not change Free features.
+Optional: [help us improve through usage measurement](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#browser-usage) (off by default; aggregates checks after consent by day, not unique or returning people; no source text or verdict content sent). Declining does not change Free features.
 
 After a check, the results page has four optional anonymous buttons: **Tried an example / First use for real work / Used for real work on another day / Did not help**. No email address is required. This is separate from opt-in browser measurement.
 
@@ -141,6 +141,10 @@ Example tool arguments (fictional):
 ```
 
 Expected: PASS. Change only the expected quotation to "19 orders." to test FAIL.
+
+For fixed fictional connection and CI tests, add `params._meta["ai-verify/qa"] = true` to the JSON-RPC `tools/call` request, not the tool arguments. Omit it for real work. This is a self-reported QA marker, not user identification or proof of external usage. [Updated test steps / 日英の動作確認手順](https://verify.aiinfralab.dev/connect.html#updates).
+
+固定の架空動作確認には上記のQA区分を指定し、実務利用では指定しません。MCP呼出回数は利用人数ではありません。
 
 ## Results and safety
 
