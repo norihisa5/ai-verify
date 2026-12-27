@@ -59,7 +59,7 @@ ChatGPTアカウント必須。毎月自動更新、次回更新前に解約可�
 
 [繰り返しレポートの架空例](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start)は初稿と修正版を2回のボタン操作で比較し、原文なしの結果概要を保存できます。
 
-スマホで使う場合は、原文・引用の貼り付けボタンが便利です。AIと直接接続できない場合も、[接続不要の使い方](https://verify.aiinfralab.dev/use-ai.html?utm_source=github)から依頼文をコピーし、AIが作ったJSONを読み込めます。一般公開プラグインは未公開で、直接接続には対応する環境が必要です。
+**スマホ・AI連携の選び方：** [Webで無料照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try)（設定不要）／[いつものAIと接続なしで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection)（依頼文・JSON）／[対応環境でMCPを手動接続](https://verify.aiinfralab.dev/connect.html?utm_source=github#ja)。一般公開プラグインは未公開です。
 
 公開・架空資料のみ。個人情報・機密資料は入力しないでください。照合は原文との一致を確認するもので、真偽や意味を保証しません。Proの枠はPASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、翌月繰越なし。自動監視・通知・Proの照合条件保存は未提供です。
 
@@ -138,7 +138,7 @@ https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
 - `verify_source_text` — selected quotations, complete numeric values and dates. Numeric/date fields require unique before/after anchors.
 - `verify_draft_quotes` — extract and check explicit quoted spans in a supplied draft, not unquoted claims.
 
-[Setup and protocol examples (English/Japanese)](docs/MCP_BETA.md) · [Client setup (English/Japanese)](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
+[Setup and protocol examples (English/Japanese)](docs/MCP_BETA.md) · [Connection choices (English/Japanese)](https://verify.aiinfralab.dev/connect.html?utm_source=github) · [Advanced client setup](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
 
 Example tool arguments (fictional):
 
