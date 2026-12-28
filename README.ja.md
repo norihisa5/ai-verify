@@ -14,6 +14,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 **2026-12-28 更新：** 架空の数値不一致例を、拡大できる実画面とともに[公式トップ](https://verify.aiinfralab.dev/?utm_source=github#actual-example)に掲載。 [更新履歴](https://verify.aiinfralab.dev/updates.html?utm_source=github)。
 
+**2026-12-28 Proリンク修正：** ChatGPT内から開いた際に付加される参照元タグでエラーが発生する不具合を修正しました。[Pro専用サイト](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html)・[契約管理](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/account)。購入・利用条件は変更していません。
+
 [公式X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
 **第三者による無料版の実使用レビュー：** [AI Hustle World（英語）](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [指摘への対応・改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review)
