@@ -48,13 +48,13 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 - 月2,000照合枠（UTC暦月）。
 - 本人アカウントの結果履歴（時刻・判定）と絞り込み。 表示中の履歴（時刻・判定のみ）をCSV形式でコピーできます。
-- 直前の結果画面から照合条件を引き継ぎ、新しい原文を入力して手動再照合。条件と判定の記録を手元にコピーし、次回読み込んで同一条件の判定を比較できます（持ち込み記録は確認済み履歴ではありません。アカウントへの条件保存・自動監視は未提供）。ChatGPTアカウントが必要。
+- 直前の結果画面から照合条件を引き継ぎ、新しい原文を入力して手動再照合。条件と判定の記録を手元にコピーし、次回読み込んで同一条件の判定を比較できます（持ち込み記録は確認済み履歴ではありません。アカウントへの条件保存・自動監視は未提供）。メールログイン・購入は新規3アカウント限定で先行提供中。
 - 新旧原文を各8,000文字・200行まで入力して変更行を比較・コピー（照合枠消費なし、原文は履歴に保存しません）。
 - 毎月自動更新、次回更新前に解約可能。
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
-**ChatGPTアカウントをお持ちでない方へ：** [無料版は登録なしで使えます](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)。Proは現在ChatGPTアカウントが必要です。[希望するログイン方法を教えてください（任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E3%81%AE%E5%B8%8C%E6%9C%9B&body=%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8FGoogle%EF%BC%8FApple%EF%BC%8FMicrosoft%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%81%84%E7%94%A8%E9%80%94%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E8%B3%87%E6%96%99%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。メールでの契約状況確認には対応していますが、メールによるProの購入・利用権限連携はまだ未提供です。[詳細](https://verify.aiinfralab.dev/support.html#account)。
+**ChatGPTアカウントをお持ちでない方へ：** 国内Proのメールログイン・購入を新規3アカウント限定で先行公開しました（月額2,178円・税込）。[メールで登録・購入](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。決済画面の作成時に枠を確保します。既存のChatGPTでの契約は自動連携されないため、契約済みの方は再購入せず従来のログイン方法をご利用ください。海外Proと無制限の一般提供は未公開です。
 
 **Pro — 海外向け：月額US$12.99（税別・予定）**
 
