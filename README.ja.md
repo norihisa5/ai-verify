@@ -8,6 +8,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 依頼文をコピー → ChatGPT・Claudeなどに貼り付け → 未接続なら返されたJSONをVERIFYで読み込んで照合。自動送信なし。
 
+[練習用JSONで試す](https://verify.aiinfralab.dev/?mode=own&practice=ai&utm_source=github#request-import) — AIアカウント不要。架空の照合依頼を反映し、内容を確認して実際の照合を試せます。
+
 [ChatGPTの実際の利用画面を見る（接続設定なしの使い方）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example)
 
 <a href="https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/verify-mismatch-ja-20261228.jpg" width="540" alt="実際の照合結果：指定210人、原文120人。不一致（FAIL）"></a>
