@@ -25,6 +25,11 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [普段の確認方法と無料版を同じ資料で比較する](docs/WORKFLOW_COMPARISON.md#日本語)
 
+### 第三者レビュー・掲載実績
+
+- [AI Hustle World の実使用レビュー（英語）](https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test) — 無料版を4回・30項目で試用。誤った金額・日付・架空の引用の検出に加え、引用の文脈と入力形式の課題も報告。
+- [レビューへの対応・外部掲載一覧](https://verify.aiinfralab.dev/updates.html#external-review) — 改善内容と外部掲載先を確認できます。
+
 ### 料金・提供地域
 
 **Free — 日本・海外 / ¥0・US$0**
@@ -93,6 +98,11 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 **Choose a workflow:** [Find quotes, numbers and dates in drafts (beta)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#draft-quotes) · [PDF/CSV source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source-file-panel) · [Recurring reports](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [Multiple sources](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AI-prepared JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import)
 
 [Compare Free with your usual workflow on the same source](docs/WORKFLOW_COMPARISON.md#english)
+
+## Independent review and listings
+
+- [AI Hustle World hands-on review](https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test) — 30 checks across four runs on Free; the review reports detected mismatches and limitations around quote context and input formats.
+- [Our response and external listings](https://verify.aiinfralab.dev/en/updates.html#external-review) — see the improvements and directory links. Listings are not endorsements.
 
 ## Plans and pricing
 
