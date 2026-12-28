@@ -14,6 +14,8 @@
 
 依頼文をコピー → いつものAIに貼り付け → 未接続の場合はJSONをVERIFYで読み込んで照合。 / Copy the request, paste into your AI chat, and if not connected, import its JSON into VERIFY. No automatic submission.
 
+[練習用JSONで試す（日本語）](https://verify.aiinfralab.dev/?mode=own&practice=ai&utm_source=github#request-import) · [Try a fictional JSON request (English)](https://verify.aiinfralab.dev/en/?mode=own&practice=ai&utm_source=github#request-import) — AIアカウント不要。内容を反映・確認してから照合 / No AI account needed; load, review and run the check.
+
 [ChatGPTの実際の利用画面（日本語）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example) · [Actual ChatGPT workflow (English)](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example) — 接続設定なしの使い方 / No connection setup required for this example.
 
 <a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/chatgpt-web-result-20261228.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
