@@ -82,7 +82,7 @@ ChatGPTアカウント必須。毎月自動更新、次回更新前に解約可�
 
 1. [無料版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)を開き、公開原文を貼ります。
 2. 確認したい引用・数値・日付を入力するか、下書きから対応形式の確認候補を抽出して選びます（β）。数値・日付は原文の前後の言葉も指定します。候補は全項目を網羅せず、選ぶだけでは未照合です。「指定した項目をチェック」を押して照合します。
-3. 一致（PASS）、不一致（FAIL）、未確認（UNKNOWN）を確認し、必要なら修正して再照合します。 不一致・未確認を直接表示するボタンで要確認箇所を見直し、全項目一致なら別タブから次の原稿を照合できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
+3. 一致（PASS）、不一致（FAIL）、未確認（UNKNOWN）を確認し、必要なら修正して再照合します。 結果の件数カードをタップすると判定別に絞り込めます。指定した内容と原文の値（特定できた場合）を比較し、要確認項目から修正欄へ移動できます。全項目一致なら別タブから次の原稿を照合できます。 選択した照合項目の種類・判定・定型理由を表計算用にコピーできます（原文・照合値は含みません）。 [公開原文で練習](https://verify.aiinfralab.dev/guides/public-source-pilot.html?utm_source=github)。
 
 [繰り返しレポートの架空例](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start)は初稿と修正版を2回のボタン操作で比較し、原文なしの結果概要を保存できます。
 
@@ -155,7 +155,7 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 
 [**Try three common errors: prices, swapped numbers and stale dates**](docs/QUICK_CHECKS.md#english)
 
-- [Open the prefilled free sample](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#quick-start) and press **Try a sample** once to see PASS, FAIL and UNKNOWN, one of each, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source). No signup needed. Use the result action to review mismatches and unverified items, or open a new draft when all selected items match. Your current verdict and shared record stay unchanged. Copy selected check types, verdicts and standard reasons to a spreadsheet (no source text or checked values).
+- [Open the prefilled free sample](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#quick-start) and press **Try a sample** once to see PASS, FAIL and UNKNOWN, one of each, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source). No signup needed. Tap a verdict count to filter the results. Compare the selected value with the source value (when identified), and return to the check field to correct unresolved items. Open a new draft when all selected items match. Your current verdict and shared record stay unchanged. Copy selected check types, verdicts and standard reasons to a spreadsheet (no source text or checked values).
 - Select supported quotes, numbers and dates from a public or fictional draft using the candidate finder above, or enter details manually. For numbers and dates, specify the surrounding source text. Candidates are not exhaustive and do not run checks automatically.
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#without-connection): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start). Check the fictional draft, then check the corrected version to see the verdict changes in two clicks. Save a status-only text summary without source text.
