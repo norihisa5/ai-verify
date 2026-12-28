@@ -2,9 +2,11 @@
 
 AIが作成した記事・レポートの引用・数値・日付を、手元の公開原文と照合するツールです。
 
-[**手元の公開原文で無料照合（登録不要）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) · [入力済みサンプルを試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#quick-start) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md#english)
+[**手元の公開原文で無料照合（登録不要）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) · [入力済みサンプルを試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#quick-start) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md#english)
 
 架空のサンプルはリンクを開き「サンプルで試す」を1回押すだけ。登録・インストールは不要です。結果の上部から、自分の原文用の空欄フォームを別タブで開けます。
+
+依頼文をコピー → ChatGPT・Claudeなどに貼り付け → 未接続なら返されたJSONをVERIFYで読み込んで照合。自動送信なし。
 
 [ChatGPTの実際の利用画面を見る（接続設定なしの使い方）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example)
 
@@ -62,7 +64,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 
 - [入力済みの架空例で試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#quick-start) — **「サンプルで試す」**を1回押すだけ。日本語の受注レポートで3種類の判定（各1件）を確認できます。
 - [手元の公開原文で照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)
-- [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。スマホでは原文・引用の貼り付けボタン、または[JSON貼り付け](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)を使えます。通常の貼り付けも可能。ChatGPTのカスタムMCP追加はWeb版限定、一般公開プラグインは未公開。環境によって接続可否が異なります。
+- [ChatGPT・Claude・Geminiなどで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection) — 対応AIの接続方法、接続不要の依頼文・JSON読み込みを案内。スマホでは原文・引用の貼り付けボタン、または[JSON貼り付け](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)を使えます。通常の貼り付けも可能。ChatGPTのカスタムMCP追加はWeb版限定、一般公開プラグインは未公開。環境によって接続可否が異なります。
 - [繰り返しのレポートを照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) — 架空初稿を1回押して照合、修正版をもう1回押して判定比較。原文を含まない概要をテキスト保存できます。
 
 利用改善への協力は任意です。[任意の利用計測設定](https://verify.aiinfralab.dev/?mode=own&utm_source=github#browser-usage)（初期オフ。許可後の照合のみを日別に集計します。人数・再訪人数ではありません。原文や照合結果の内容は送信しません）。協力しなくても無料版は同じように使えます。
