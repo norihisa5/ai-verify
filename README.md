@@ -12,6 +12,8 @@
 
 [公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
+**第三者による無料版の実使用レビュー / Independent Free hands-on review:** [AI Hustle World](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review) / [Our response (English)](https://verify.aiinfralab.dev/en/updates.html#external-review)
+
 ## 日本語
 
 AIが作った記事・資料・レポートの引用・数値・日付を、公開原文と照らし合わせます。
@@ -29,6 +31,8 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 - [AI Hustle World の実使用レビュー（英語）](https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test) — 無料版を4回・30項目で試用。誤った金額・日付・架空の引用の検出に加え、引用の文脈と入力形式の課題も報告。
 - [レビューへの対応・外部掲載一覧](https://verify.aiinfralab.dev/updates.html#external-review) — 改善内容と外部掲載先を確認できます。
+
+レビュー公開後のリンク依頼に応じて掲載。報酬・アフィリエイト契約なし。架空資料を使った限定的な試用で、Proは未検証です。
 
 ### 料金・提供地域
 
@@ -103,6 +107,8 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 
 - [AI Hustle World hands-on review](https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test) — 30 checks across four runs on Free; the review reports detected mismatches and limitations around quote context and input formats.
 - [Our response and external listings](https://verify.aiinfralab.dev/en/updates.html#external-review) — see the improvements and directory links. Listings are not endorsements.
+
+Linked at the reviewer's request after publication. No payment or affiliate agreement. This was a limited test using fictional material; Pro was not tested.
 
 ## Plans and pricing
 
