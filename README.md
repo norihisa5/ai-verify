@@ -6,9 +6,11 @@
 
 [**手元の公開原文で無料照合（日本語）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) · [**Check your own public source for free (English)**](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source)
 
-[無料サンプル（日本語）](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run) · [Try a sample (English)](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#run)
+[無料サンプル（日本語）](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#quick-start) · [Try a sample (English)](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#quick-start)
 
-登録不要・入力済みの架空サンプル。開いて「指定した項目をチェック」を押すだけ。 / No signup. Open the prefilled fictional sample and press “Check selected details”.
+登録・インストール不要。リンクを開いて「サンプルで試す」を1回押すだけ。結果の上部から自分の原文用の空欄フォームを別タブで開けます。 / No signup or installation. Open the link and press “Try a sample” once. Start checking your own source from the result summary in a new tab.
+
+[ChatGPTの実際の利用画面（日本語）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example) · [Actual ChatGPT workflow (English)](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example) — 接続設定なしの使い方 / No connection setup required for this example.
 
 [公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
@@ -66,7 +68,7 @@ ChatGPTアカウント必須。毎月自動更新、次回更新前に解約可�
 
 [**よくある3つの間違いを試す（価格・数値・日付）**](docs/QUICK_CHECKS.md)
 
-初めての方は[入力済みの架空サンプル](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#run)を開き、**「指定した項目をチェック」**を1回押します。一致・不一致・未確認が各1件表示されます。登録不要です。
+初めての方は[入力済みの架空サンプル](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#quick-start)を開き、**「サンプルで試す」**を1回押します。一致・不一致・未確認が各1件表示されます。登録不要です。
 
 1. [無料版](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)を開き、公開原文を貼ります。
 2. 確認したい引用・数値・日付を入力するか、下書きから対応形式の確認候補を抽出して選びます（β）。数値・日付は原文の前後の言葉も指定します。候補は全項目を網羅せず、選ぶだけでは未照合です。「指定した項目をチェック」を押して照合します。
@@ -143,7 +145,7 @@ Expert, Team and paid API: not yet available; pricing and timing undecided.
 
 [**Try three common errors: prices, swapped numbers and stale dates**](docs/QUICK_CHECKS.md#english)
 
-- [Open the prefilled free sample](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#run) and press **Check selected details** once to see PASS, FAIL and UNKNOWN, one of each, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source). No signup needed. Use the result action to review mismatches and unverified items, or open a new draft when all selected items match. Your current verdict and shared record stay unchanged. Copy selected check types, verdicts and standard reasons to a spreadsheet (no source text or checked values).
+- [Open the prefilled free sample](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#quick-start) and press **Try a sample** once to see PASS, FAIL and UNKNOWN, one of each, or [check your own public source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source). No signup needed. Use the result action to review mismatches and unverified items, or open a new draft when all selected items match. Your current verdict and shared record stay unchanged. Copy selected check types, verdicts and standard reasons to a spreadsheet (no source text or checked values).
 - Select supported quotes, numbers and dates from a public or fictional draft using the candidate finder above, or enter details manually. For numbers and dates, specify the surrounding source text. Candidates are not exhaustive and do not run checks automatically.
 - [Use VERIFY with your AI, including mobile options](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github): compatible MCP connections, a copyable AI request and a no-connection JSON workflow. On phones, tap Paste source / Paste quote, or [Paste JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import). Normal paste remains available. Custom MCP setup in ChatGPT requires the web; public plugin distribution is not yet available. Client, plan and region requirements apply.
 - [Repeat a check when a report changes (English/Japanese)](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start). Check the fictional draft, then check the corrected version to see the verdict changes in two clicks. Save a status-only text summary without source text.
