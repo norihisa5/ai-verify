@@ -8,6 +8,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 [公式X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
+**第三者による無料版の実使用レビュー：** [AI Hustle World（英語）](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [指摘への対応・改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review)
+
 **用途から選ぶ：** [AI下書きの引用・数値・日付候補（β）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes) · [PDF・CSVの原文](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source-file-panel) · [繰り返しレポート](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [複数資料](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AIの照合JSON](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)
 
 [普段の確認方法と無料版を同じ資料で比較する](docs/WORKFLOW_COMPARISON.md#日本語)
@@ -16,6 +18,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 - [AI Hustle World の実使用レビュー（英語）](https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test) — 無料版を4回・30項目で試用。誤った金額・日付・架空の引用の検出に加え、引用の文脈と入力形式の課題も報告。
 - [レビューへの対応・外部掲載一覧](https://verify.aiinfralab.dev/updates.html#external-review) — 改善内容と外部掲載先を確認できます。
+
+レビュー公開後のリンク依頼に応じて掲載。報酬・アフィリエイト契約なし。架空資料を使った限定的な試用で、Proは未検証です。
 
 ## 料金
 
