@@ -26,6 +26,15 @@
 
 **2026-12-28 Pro workspace usability:** clearer input steps, remaining monthly checks, PASS/FAIL/UNKNOWN explanations, expected-versus-observed values when available, and a more direct manual recheck action. No change to verification logic, credits, or purchase terms.
 
+**利用できる場所 / Where you can use VERIFY (2026-12-29)**
+
+| | ブラウザ / Web | ChatGPT・Claude等の対応AI / Compatible AI clients |
+|---|---|---|
+| Free | 登録不要・複数項目 / No signup, multiple checks | 無料MCP β（接続対応環境のみ） / Free MCP beta (supported clients only) |
+| Pro | 国内向け・購入条件あり / Japan; purchase eligibility applies | **未対応 / Not available** |
+
+Pro契約をしてもChatGPTやClaude内のMCPにPro利用権限は付与されません。AIで利用するだけならFree連携から試せます。 / A Pro subscription does not unlock Pro tools in ChatGPT or Claude. Try the Free AI integration if you want to work inside your AI chat.
+
 [公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
 **第三者による無料版の実使用レビュー / Independent Free hands-on review:** [AI Hustle World](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review) / [Our response (English)](https://verify.aiinfralab.dev/en/updates.html#external-review)
@@ -66,11 +75,11 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 - **原文の差分：** 新旧原文各8,000文字・200行までの変更行を比較・コピー（枠消費なし、原文は履歴に保存しません）。
 - **履歴・集計：** 月2,000照合枠（UTC暦月）、本人アカウントの時刻・判定履歴、絞り込み・表示中の履歴CSVコピー。
 
-ChatGPTアカウント必須。毎月自動更新、次回更新前に解約可能。アカウントへの条件保存・自動監視は未提供。
+**Proは現在ブラウザ専用です。ChatGPT・Claude内でのPro機能・契約枠の利用には未対応です。** 一般販売はChatGPTアカウントが必要です。毎月自動更新、次回更新前に解約可能。アカウントへの条件保存・自動監視は未提供。
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
-**ChatGPTアカウントをお持ちでない方へ：** [無料版は登録なしで使えます](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)。Proは現在ChatGPTアカウントが必要です。[希望するログイン方法を教えてください（任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E3%81%AE%E5%B8%8C%E6%9C%9B&body=%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8FGoogle%EF%BC%8FApple%EF%BC%8FMicrosoft%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%81%84%E7%94%A8%E9%80%94%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E8%B3%87%E6%96%99%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。メールでの契約状況確認には対応していますが、メールによるProの購入・利用権限連携はまだ未提供です。[詳細](https://verify.aiinfralab.dev/support.html#account)。
+**ChatGPTアカウントをお持ちでない方へ：** [無料版は登録なしで使えます](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)。Proの一般販売は現在ChatGPTアカウントが必要です。[希望するログイン方法を教えてください（任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E3%81%AE%E5%B8%8C%E6%9C%9B&body=%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8FGoogle%EF%BC%8FApple%EF%BC%8FMicrosoft%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%81%84%E7%94%A8%E9%80%94%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E8%B3%87%E6%96%99%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。メールによる独立ログイン・購入・利用権限連携は限定検証中で、一般公開前です。[詳細](https://verify.aiinfralab.dev/support.html#account)。
 
 **Pro — 海外向け / 月額US$12.99（税別・予定）**
 
@@ -142,11 +151,11 @@ For recurring article and public-report reviews.
 - Account-based result history (time and verdict), with outcome filters. Copy the displayed history page (time and verdict only) as CSV.
 - Reuse editable check details from the current result and paste fresh source text for a manual recheck. Keep a user-held record of check details and verdict, then reload it to compare verdicts for identical conditions. The prior record is editable, not authenticated history. Account-based condition saving and automatic monitoring are not available.
 - Compare two pasted versions of public or fictional source text (up to 8,000 characters and 200 lines each), and copy changed lines. No check credits are used and neither source is added to account history.
-- ChatGPT account required. Monthly subscription; cancel before renewal.
+- **Pro is currently browser-only. Pro tools and subscription credits are not available inside ChatGPT or Claude.** A ChatGPT account is required for general sales. Monthly subscription; cancel before renewal.
 
 [**Get Japan Pro — review purchase terms (Japanese)**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
 
-**No ChatGPT account?** [Use Free without signing up](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source). Japan Pro currently requires a ChatGPT account. [Tell us your preferred sign-in method (optional)](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20sign-in%20preference&body=Preferred%20sign-in%20(email%20%2F%20Google%20%2F%20Apple%20%2F%20Microsoft%20%2F%20other)%3A%0AIntended%20use%20(optional)%3A%0APlease%20do%20not%20include%20passwords%2C%20verification%20codes%2C%20personal%20or%20confidential%20information.). Email sign-in is available for account-status checks only; purchasing and using Japan Pro still require a ChatGPT account. [Details](https://verify.aiinfralab.dev/en/support.html#account).
+**No ChatGPT account?** [Use Free without signing up](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source). General sales of Japan Pro currently require a ChatGPT account. [Tell us your preferred sign-in method (optional)](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20sign-in%20preference&body=Preferred%20sign-in%20(email%20%2F%20Google%20%2F%20Apple%20%2F%20Microsoft%20%2F%20other)%3A%0AIntended%20use%20(optional)%3A%0APlease%20do%20not%20include%20passwords%2C%20verification%20codes%2C%20personal%20or%20confidential%20information.). Independent email sign-in, purchasing and access are undergoing limited verification and are not generally available yet. [Details](https://verify.aiinfralab.dev/en/support.html#account).
 
 **Pro — International**
 
