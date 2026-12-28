@@ -6,6 +6,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 架空のサンプルはリンクを開き「サンプルで試す」を1回押すだけ。登録・インストールは不要です。結果の上部から、自分の原文用の空欄フォームを別タブで開けます。
 
+**国内Pro — 月額2,178円（税込）：** [メールで登録・購入（ChatGPTアカウント不要）](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。新規3アカウント限定の先行提供です。Proは現在ブラウザ専用で、海外販売は準備中です。
+
 依頼文をコピー → ChatGPT・Claudeなどに貼り付け → 未接続なら返されたJSONをVERIFYで読み込んで照合。自動送信なし。
 
 [練習用JSONで試す](https://verify.aiinfralab.dev/?mode=own&practice=ai&utm_source=github#request-import) — AIアカウント不要。架空の照合依頼を反映し、内容を確認して実際の照合を試せます。
@@ -51,6 +53,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 - 直前の結果画面から照合条件を引き継ぎ、新しい原文を入力して手動再照合。条件と判定の記録を手元にコピーし、次回読み込んで同一条件の判定を比較できます（持ち込み記録は確認済み履歴ではありません。アカウントへの条件保存・自動監視は未提供）。メールログイン・購入は新規3アカウント限定で先行提供中。
 - 新旧原文を各8,000文字・200行まで入力して変更行を比較・コピー（照合枠消費なし、原文は履歴に保存しません）。
 - 毎月自動更新、次回更新前に解約可能。
+
+**Proは現在ブラウザ専用です。ChatGPT・Claude内のPro機能・契約枠は一般提供されていません。**
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
