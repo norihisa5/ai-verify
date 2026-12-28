@@ -10,6 +10,10 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 [ChatGPTの実際の利用画面を見る（接続設定なしの使い方）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example)
 
+<a href="https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/verify-mismatch-ja-20261228.jpg" width="540" alt="実際の照合結果：指定210人、原文120人。不一致（FAIL）"></a>
+
+**2026-12-28 更新：** 架空の数値不一致例を、拡大できる実画面とともに[公式トップ](https://verify.aiinfralab.dev/?utm_source=github#actual-example)に掲載。 [更新履歴](https://verify.aiinfralab.dev/updates.html?utm_source=github)。
+
 [公式X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
 **第三者による無料版の実使用レビュー：** [AI Hustle World（英語）](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [指摘への対応・改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review)
@@ -44,7 +48,7 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
-**ChatGPTアカウントをお持ちでない方へ：** [無料版は登録なしで使えます](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)。Proは現在ChatGPTアカウントが必要です。[希望するログイン方法を教えてください（任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E3%81%AE%E5%B8%8C%E6%9C%9B&body=%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8FGoogle%EF%BC%8FApple%EF%BC%8FMicrosoft%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%81%84%E7%94%A8%E9%80%94%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E8%B3%87%E6%96%99%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。メールなど別のログイン方法は未提供です。
+**ChatGPTアカウントをお持ちでない方へ：** [無料版は登録なしで使えます](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)。Proは現在ChatGPTアカウントが必要です。[希望するログイン方法を教えてください（任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E3%81%AE%E5%B8%8C%E6%9C%9B&body=%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8FGoogle%EF%BC%8FApple%EF%BC%8FMicrosoft%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%81%84%E7%94%A8%E9%80%94%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E8%B3%87%E6%96%99%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。メールでの契約状況確認には対応していますが、メールによるProの購入・利用権限連携はまだ未提供です。[詳細](https://verify.aiinfralab.dev/support.html#account)。
 
 **Pro — 海外向け：月額US$12.99（税別・予定）**
 
