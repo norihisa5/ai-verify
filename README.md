@@ -22,6 +22,8 @@
 
 **2026-12-28 Pro link fix:** [Pro pricing](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) and [account management](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/account) now open correctly when ChatGPT adds a source tracking tag. Purchase and access requirements are unchanged. / ChatGPT内で開いた際のProリンクの表示不具合を修正しました。購入・利用条件は変更していません。
 
+**2026-12-28 Pro workspace usability:** clearer input steps, remaining monthly checks, PASS/FAIL/UNKNOWN explanations, expected-versus-observed values when available, and a more direct manual recheck action. No change to verification logic, credits, or purchase terms.
+
 [公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
 **第三者による無料版の実使用レビュー / Independent Free hands-on review:** [AI Hustle World](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review) / [Our response (English)](https://verify.aiinfralab.dev/en/updates.html#external-review)
