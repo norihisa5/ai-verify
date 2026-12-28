@@ -12,6 +12,11 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 [普段の確認方法と無料版を同じ資料で比較する](docs/WORKFLOW_COMPARISON.md#日本語)
 
+## 第三者レビュー・掲載実績
+
+- [AI Hustle World の実使用レビュー（英語）](https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test) — 無料版を4回・30項目で試用。誤った金額・日付・架空の引用の検出に加え、引用の文脈と入力形式の課題も報告。
+- [レビューへの対応・外部掲載一覧](https://verify.aiinfralab.dev/updates.html#external-review) — 改善内容と外部掲載先を確認できます。
+
 ## 料金
 
 **Free — 日本向け・海外向け（¥0 / US$0）**
