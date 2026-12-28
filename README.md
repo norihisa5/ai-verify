@@ -31,11 +31,13 @@
 | | ブラウザ / Web | ChatGPT・Claude等の対応AI / Compatible AI clients |
 |---|---|---|
 | Free | 登録不要・複数項目 / No signup, multiple checks | 無料MCP β（接続対応環境のみ） / Free MCP beta (supported clients only) |
-| Pro | 国内向け・購入条件あり / Japan; purchase eligibility applies | **未対応 / Not available** |
+| Pro | 国内向け・メール先行3枠 / Japan; 3 email pilot slots | **未対応 / Not available** |
 
 Pro契約をしてもChatGPTやClaude内のMCPにPro利用権限は付与されません。AIで利用するだけならFree連携から試せます。 / A Pro subscription does not unlock Pro tools in ChatGPT or Claude. Try the Free AI integration if you want to work inside your AI chat.
 
-**2026-12-29 workflow update / 操作体験改善:** Free の照合結果から公開・架空原文を含む照合依頼JSONを手動コピーでき、メールログインの限定検証中のPro作業画面で読み込み、1件ずつ選択して照合できます。Proの履歴・利用枠更新で編集中の入力を保持し、結果をコピー可能にしました。 / Free can copy a request JSON (including public or fictional source text). The limited email-login Pro workspace imports it, lets you choose one check at a time, preserves draft input on history/credit refresh and supports result copying. No automatic submission or native AI Pro access; general email login and overseas Pro remain unreleased.
+**2026-12-29 国内Pro先行販売 / Japan Pro email pilot:** [日本語](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [English](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/en/pro/email-login) — ChatGPTアカウント不要・新規3枠限定 / no ChatGPT account required; limited to three new accounts in Japan.
+
+**2026-12-29 workflow update / 操作体験改善:** Free の照合結果から公開・架空原文を含む照合依頼JSONを手動コピーでき、メールログインの限定検証中のPro作業画面で読み込み、1件ずつ選択して照合できます。Proの履歴・利用枠更新で編集中の入力を保持し、結果をコピー可能にしました。 / Free can copy a request JSON (including public or fictional source text). The limited email-login Pro workspace imports it, lets you choose one check at a time, preserves draft input on history/credit refresh and supports result copying. No automatic submission or generally available native AI Pro access; unrestricted email sales and overseas Pro remain unreleased.
 
 [公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
@@ -77,11 +79,11 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 - **原文の差分：** 新旧原文各8,000文字・200行までの変更行を比較・コピー（枠消費なし、原文は履歴に保存しません）。
 - **履歴・集計：** 月2,000照合枠（UTC暦月）、本人アカウントの時刻・判定履歴、絞り込み・表示中の履歴CSVコピー。
 
-**Proは現在ブラウザ専用です。ChatGPT・Claude内でのPro機能・契約枠の利用には未対応です。** 一般販売はChatGPTアカウントが必要です。毎月自動更新、次回更新前に解約可能。アカウントへの条件保存・自動監視は未提供。
+**Proは現在ブラウザ専用です。ChatGPT・Claude内でのPro機能・契約枠の利用には未対応です。** 国内のメール購入は新規3枠限定で先行提供中です。毎月自動更新、次回更新前に解約可能。アカウントへの条件保存・自動監視は未提供。
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
-**ChatGPTアカウントをお持ちでない方へ：** [無料版は登録なしで使えます](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)。Proの一般販売は現在ChatGPTアカウントが必要です。[希望するログイン方法を教えてください（任意）](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E3%81%AE%E5%B8%8C%E6%9C%9B&body=%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8FGoogle%EF%BC%8FApple%EF%BC%8FMicrosoft%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%81%84%E7%94%A8%E9%80%94%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0A%E2%80%BB%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%83%BB%E6%A9%9F%E5%AF%86%E8%B3%87%E6%96%99%E3%81%AF%E8%A8%98%E8%BC%89%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)。メールによる独立ログイン・購入・利用権限連携は限定検証中で、一般公開前です。[詳細](https://verify.aiinfralab.dev/support.html#account)。
+**ChatGPTアカウントをお持ちでない方へ：** 国内Proのメールログイン・購入を新規3アカウント限定で先行公開しました（月額2,178円・税込）。[メールで登録・購入](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。決済画面の作成時に枠を確保します。既存のChatGPTでの契約は自動連携されないため、契約済みの方は再購入せず従来のログイン方法をご利用ください。海外Proと無制限の一般提供は未公開です。
 
 **Pro — 海外向け / 月額US$12.99（税別・予定）**
 
@@ -153,11 +155,11 @@ For recurring article and public-report reviews.
 - Account-based result history (time and verdict), with outcome filters. Copy the displayed history page (time and verdict only) as CSV.
 - Reuse editable check details from the current result and paste fresh source text for a manual recheck. Keep a user-held record of check details and verdict, then reload it to compare verdicts for identical conditions. The prior record is editable, not authenticated history. Account-based condition saving and automatic monitoring are not available.
 - Compare two pasted versions of public or fictional source text (up to 8,000 characters and 200 lines each), and copy changed lines. No check credits are used and neither source is added to account history.
-- **Pro is currently browser-only. Pro tools and subscription credits are not available inside ChatGPT or Claude.** A ChatGPT account is required for general sales. Monthly subscription; cancel before renewal.
+- **Pro is currently browser-only. Pro tools and subscription credits are not available inside ChatGPT or Claude.** Email-based purchases are available in a limited Japan pilot for three new accounts. Monthly subscription; cancel before renewal.
 
 [**Get Japan Pro — review purchase terms (Japanese)**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
 
-**No ChatGPT account?** [Use Free without signing up](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source). General sales of Japan Pro currently require a ChatGPT account. [Tell us your preferred sign-in method (optional)](mailto:contact@aiinfralab.dev?subject=VERIFY%20Pro%20sign-in%20preference&body=Preferred%20sign-in%20(email%20%2F%20Google%20%2F%20Apple%20%2F%20Microsoft%20%2F%20other)%3A%0AIntended%20use%20(optional)%3A%0APlease%20do%20not%20include%20passwords%2C%20verification%20codes%2C%20personal%20or%20confidential%20information.). Independent email sign-in, purchasing and access are undergoing limited verification and are not generally available yet. [Details](https://verify.aiinfralab.dev/en/support.html#account).
+**No ChatGPT account?** Japan Pro email sign-in and purchasing are now available in a limited pilot for three new accounts (JPY 2,178/month, tax included). [Sign in with email and start Pro](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/en/pro/email-login). A slot is reserved when checkout is created. Existing ChatGPT-based subscriptions are not automatically linked; please use your original sign-in method rather than purchasing again. International Pro and unrestricted email purchasing are not yet available.
 
 **Pro — International**
 
