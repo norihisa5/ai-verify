@@ -16,6 +16,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 **2026-12-28 Proリンク修正：** ChatGPT内から開いた際に付加される参照元タグでエラーが発生する不具合を修正しました。[Pro専用サイト](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html)・[契約管理](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/account)。購入・利用条件は変更していません。
 
+**2026-12-28 Pro利用画面改善：** 照合の入力手順、月間残枠、PASS・FAIL・UNKNOWNの説明、照合対象と原文内の値（取得できる場合）の比較、手動再照合への動線を改善しました。判定処理・利用枠・購入条件は変更していません。
+
 [公式X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
 **第三者による無料版の実使用レビュー：** [AI Hustle World（英語）](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [指摘への対応・改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review)
