@@ -2,13 +2,17 @@
 
 <img src="https://verify.aiinfralab.dev/assets/ai-verify-icon.png" alt="VERIFY logo" width="72" height="72">
 
-[**日本語 — 無料・料金・使い方**](#日本語) · [**English — Free, pricing and setup**](#english)
+AIが作った引用・数値・日付を公開原文と照合。 / Check AI-generated quotes, numbers and dates against the supplied public source.
+
+[**日本語**](#日本語) · [**English**](#english)
 
 [**手元の公開原文で無料照合（日本語）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) · [**Check your own public source for free (English)**](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source)
 
 [無料サンプル（日本語）](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#quick-start) · [Try a sample (English)](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#quick-start)
 
 登録・インストール不要。リンクを開いて「サンプルで試す」を1回押すだけ。結果の上部から自分の原文用の空欄フォームを別タブで開けます。 / No signup or installation. Open the link and press “Try a sample” once. Start checking your own source from the result summary in a new tab.
+
+**国内Pro / Japan Pro email pilot — ¥2,178/月・month（税込 / tax included）:** [メールで登録・購入 (JA)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [Email sign-in and purchase (EN)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en). ChatGPTアカウント不要・日本国内の新規3アカウント限定。Proは現在ブラウザ専用、海外販売は準備中。 / No ChatGPT account needed; limited to three new accounts in Japan. Pro is currently browser-only; overseas sales are not yet available.
 
 [**接続設定なしでAIと使う（日本語）**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection) · [**Use your AI without connection setup (English)**](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#without-connection)
 
@@ -34,8 +38,6 @@
 | Pro | 国内向け・メール先行3枠 / Japan; 3 email pilot slots | **未対応 / Not available** |
 
 Pro契約をしてもChatGPTやClaude内のMCPにPro利用権限は付与されません。AIで利用するだけならFree連携から試せます。 / A Pro subscription does not unlock Pro tools in ChatGPT or Claude. Try the Free AI integration if you want to work inside your AI chat.
-
-**2026-12-29 国内Pro先行販売 / Japan Pro email pilot:** [日本語](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [English](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en) — ChatGPTアカウント不要・新規3枠限定 / no ChatGPT account required; limited to three new accounts in Japan.
 
 **2026-12-29 workflow update / 操作体験改善:** Free の照合結果から公開・架空原文を含む照合依頼JSONを手動コピーでき、メールログインの限定検証中のPro作業画面で読み込み、1件ずつ選択して照合できます。Proの履歴・利用枠更新で編集中の入力を保持し、結果をコピー可能にしました。 / Free can copy a request JSON (including public or fictional source text). The limited email-login Pro workspace imports it, lets you choose one check at a time, preserves draft input on history/credit refresh and supports result copying. No automatic submission or generally available native AI Pro access; unrestricted email sales and overseas Pro remain unreleased.
 
