@@ -1,6 +1,6 @@
 # AI VERIFYを無料で始める：日本語ガイド
 
-2026年12月26日更新（公開照合エンジン 0.4.7-beta）
+2026年12月29日更新（公開照合エンジン 0.4.7-beta）
 
 [**無料で始める（登録不要）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#try) · [いつものAIで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](../README.md#english)
 
@@ -82,10 +82,19 @@ URLからの自動取得は行いません。公開資料を自分で開いて�
 ## 料金と契約について
 
 - **Free（日本・海外）**：¥0 / US$0。登録不要、端末内照合、手動再照合。反復レポートでは確認条件や履歴を明示的にローカルファイルに保存できます。公開MCP βも無料。
-- **Pro（日本向け）**：月額2,178円（税込）、月2,000照合枠（UTC暦月）、本人アカウントの結果履歴（時刻・判定のみ、絞り込み可）、原文再入力による手動再照合。ChatGPTアカウントが必要。月次自動更新、次回の更新前に解約可能。PASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、繰越なし。原文や条件の自動保存、監視・通知は含みません。
+- **Pro（日本向け）**：月額2,178円（税込）、月2,000照合枠（UTC暦月）、本人アカウントの結果履歴（時刻・判定のみ、絞り込み可）、原文再入力による手動再照合。従来のChatGPT契約経路に加え、メールだけで登録・購入できる国内新規3アカウント限定の先行提供があります。Proは現在ブラウザ専用で、ChatGPT・Claude内のPro利用枠は一般提供していません。月次自動更新、次回の更新前に解約可能。PASS・FAIL各1枠、UNKNOWN・処理エラーは消費なし、繰越なし。原文や条件の自動保存、監視・通知は含みません。
 - **Pro（海外向け）**：月額US$12.99（税別・予定）。現在未提供。シンガポール・オーストラリアを初期候補に、2027年1月中旬の開始を予定。決済・税務・契約・動作確認の完了が条件で、時期・地域は変更となる場合があります。Expert・Team・有料APIも未提供。
 
-[**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [国内外の料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account) · [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)
+[**メールで国内Proを始める（新規3アカウント限定）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [従来のChatGPT契約経路](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [国内外の料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account) · [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)
+
+### メールログイン・購入で困ったとき
+
+1. [メールログイン](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)を通常のSafariやChromeで開きます。不正利用防止の確認が表示されたら、画面の案内に沿って完了します。
+2. 確認が進まない、または「認証コードを送る」が押せない場合は、エラー表示と通信状態を確認し、ページの再試行ボタンがあれば1回試してください。アプリ内ブラウザで開いている場合は通常のブラウザで開き直せます。確認を無効にする必要はありません。
+3. 認証コードが届かない場合は入力したアドレス、迷惑メールフォルダを確認し、少し待ってから画面で可能な場合に限り再送します。届いたコードはログイン画面にのみ入力してください。
+4. 既存のChatGPT経由の契約は別アカウントに自動連携されません。購入済み・決済状況不明の場合は二重購入を避け、元のログイン経路で契約状態を確認するか、[請求サポート](https://verify.aiinfralab.dev/support.html?utm_source=github#account)へ。再購入しないでください。
+
+解決しない場合は、[お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github)に端末・ブラウザ名、発生した操作、表示されたエラー（認証コード、カード情報、個人情報を除く）をお知らせください。上記は一般的な切り分けで、各端末での復旧・購入完走を保証するものではありません。
 
 公開MCP βはサーバー処理です。[MCPの接続方法](MCP_BETA.md)・[データ処理の説明](PRIVACY.md)・[更新情報と今後の予定](https://verify.aiinfralab.dev/updates.html?utm_source=github)を参照してください。
 
