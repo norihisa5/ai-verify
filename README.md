@@ -101,6 +101,8 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)
 
+[シンガポール・オーストラリアの現地先行検証に協力](https://verify.aiinfralab.dev/support.html?utm_source=github#local-pilot) — 各国1名を募集中。応募だけでは契約・請求されません。
+
 ### 使い方
 
 [**よくある3つの間違いを試す（価格・数値・日付）**](docs/QUICK_CHECKS.md)
@@ -175,6 +177,7 @@ For recurring article and public-report reviews.
 
 - Not yet available. Planned price: US$12.99/month (before applicable tax).
 - Target launch: mid-January 2027, initially considering Singapore and Australia, subject to payment, tax, contract and end-to-end checks. Timing and markets may change. [Request launch updates](https://verify.aiinfralab.dev/en/support.html?utm_source=github#international).
+- [Help verify Pro locally in Singapore or Australia](https://verify.aiinfralab.dev/en/support.html?utm_source=github#local-pilot). Seeking one consenting local participant per market; expressing interest is not an order or charge.
 
 Expert, Team and paid API: not yet available; pricing and timing undecided.
 
