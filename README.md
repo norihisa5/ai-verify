@@ -43,6 +43,8 @@ Pro契約をしてもChatGPTやClaude内のMCPにPro利用権限は付与され�
 
 **2026-12-29 sign-in journey update / メールログイン導線改善:** 日英トップと無料照合後の案内から国内Proのメールログインに直接進めるようにしました。認証コード送信・確認中の表示、送信結果が不明でも受信したコードを入力できる動線を追加しました。 / The bilingual homepage and Free results now link directly to the Japan email pilot. Sign-in shows progress and lets users enter a received code even when delivery could not be confirmed. [困ったとき (JA)](https://verify.aiinfralab.dev/support.html#account) · [Account troubleshooting (EN)](https://verify.aiinfralab.dev/en/support.html#account). General availability, international sales, and Pro native AI access remain unchanged.
 
+**2026-12-29 resend and overseas interest / 認証コード再送・海外公開案内:** 再送までの待ち時間を秒単位で表示し、待機中も受信済みコードを入力できます。先行枠満了時の問い合わせと、シンガポール・オーストラリア向けの公開案内希望リンクを追加しました（登録・決済なし）。 / The sign-in page shows the resend countdown while accepting a code already received. A contact link for full pilot capacity and separate Singapore/Australia launch-update links are available without registration or payment. Overseas Pro remains unreleased. [JA](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [EN](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en).
+
 [公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
 **第三者による無料版の実使用レビュー / Independent Free hands-on review:** [AI Hustle World](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review) / [Our response (English)](https://verify.aiinfralab.dev/en/updates.html#external-review)
