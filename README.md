@@ -12,7 +12,7 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 登録・インストール不要。リンクを開いて「サンプルで試す」を1回押すだけ。結果の上部から自分の原文用の空欄フォームを別タブで開けます。 / No signup or installation. Open the link and press “Try a sample” once. Start checking your own source from the result summary in a new tab.
 
-**国内Pro / Japan Pro email pilot — ¥2,178/月・month（税込 / tax included）:** [メールで登録・購入 (JA)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [Email sign-in and purchase (EN)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en). ChatGPTアカウント不要・日本国内の新規3アカウント限定。Proは現在ブラウザ専用、海外販売は準備中。 / No ChatGPT account needed; limited to three new accounts in Japan. Pro is currently browser-only; overseas sales are not yet available.
+**国内Pro / Japan Pro email sign-in — ¥2,178/月・month（税込 / tax included）:** [メールで登録・購入 (JA)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [Email sign-in and purchase (EN)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en). ChatGPTアカウント不要・日本国内の一般販売（人数制限なし）。Proは現在ブラウザ専用、海外販売は準備中。 / No ChatGPT account needed; generally available to customers in Japan. Pro is currently browser-only; overseas sales are not yet available.
 
 [**接続設定なしでAIと使う（日本語）**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection) · [**Use your AI without connection setup (English)**](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#without-connection)
 
@@ -23,6 +23,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 [ChatGPTの実際の利用画面（日本語）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example) · [Actual ChatGPT workflow (English)](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example) — 接続設定なしの使い方 / No connection setup required for this example.
 
 <a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/chatgpt-web-result-20261228.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
+
+**2026-12-30 Japan Pro general email purchasing / 国内Proメール購入一般公開:** 新規3アカウントの先行枠を解除。日本国内の方はChatGPTアカウント不要でメール認証から購入できます。 / The three-account pilot cap is removed, and Japan customers can start Pro with email. ¥2,178/month including tax; browser-only. Existing ChatGPT subscriptions are not automatically linked. Singapore and Australia are still in preparation. [日英の更新情報 / Updates](https://verify.aiinfralab.dev/en/updates.html).
 
 **2026-12-29 Free → Pro handoff:** 無料照合の結果で「照合条件をAI・Proへ引き継ぐ」を開き、JSONをコピーして対象者向け国内Proへメールログイン（別タブ）。同じ条件を手動で読み込めます。原文の自動転送はありません。 / From a completed Free check, open “Reuse these checks with AI or Pro,” copy the JSON, and open the eligible Japan Pro email workspace in a new tab. Import the same checks manually; no automatic source transfer. [日英更新履歴 / Updates](https://verify.aiinfralab.dev/en/updates.html).
 
@@ -37,7 +39,7 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 | | ブラウザ / Web | ChatGPT・Claude等の対応AI / Compatible AI clients |
 |---|---|---|
 | Free | 登録不要・複数項目 / No signup, multiple checks | 無料MCP β（接続対応環境のみ） / Free MCP beta (supported clients only) |
-| Pro | 国内向け・メール先行3枠 / Japan; 3 email pilot slots | **未対応 / Not available** |
+| Pro | 国内向け・メール購入一般公開 / Japan; general email purchase | **未対応 / Not available** |
 
 Pro契約をしてもChatGPTやClaude内のMCPにPro利用権限は付与されません。AIで利用するだけならFree連携から試せます。 / A Pro subscription does not unlock Pro tools in ChatGPT or Claude. Try the Free AI integration if you want to work inside your AI chat.
 
@@ -87,11 +89,11 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 - **原文の差分：** 新旧原文各8,000文字・200行までの変更行を比較・コピー（枠消費なし、原文は履歴に保存しません）。
 - **履歴・集計：** 月2,000照合枠（UTC暦月）、本人アカウントの時刻・判定履歴、絞り込み・表示中の履歴CSVコピー。
 
-**Proは現在ブラウザ専用です。ChatGPT・Claude内でのPro機能・契約枠の利用には未対応です。** 国内のメール購入は新規3枠限定で先行提供中です。毎月自動更新、次回更新前に解約可能。アカウントへの条件保存・自動監視は未提供。
+**Proは現在ブラウザ専用です。ChatGPT・Claude内でのPro機能・契約枠の利用には未対応です。** 国内のメール購入は一般提供中です。毎月自動更新、次回更新前に解約可能。アカウントへの条件保存・自動監視は未提供。
 
 [**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
-**ChatGPTアカウントをお持ちでない方へ：** 国内Proのメールログイン・購入を新規3アカウント限定で先行公開しました（月額2,178円・税込）。[メールで登録・購入](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。決済画面の作成時に枠を確保します。既存のChatGPTでの契約は自動連携されないため、契約済みの方は再購入せず従来のログイン方法をご利用ください。海外Proと無制限の一般提供は未公開です。
+**ChatGPTアカウントをお持ちでない方へ：** 国内Proのメールログイン・購入を一般公開しました（月額2,178円・税込）。[メールで登録・購入](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。既存のChatGPTでの契約は自動連携されないため、契約済みの方は再購入せず従来のログイン方法をご利用ください。海外Proは未公開です。
 
 **Pro — 海外向け / 月額US$12.99（税別・予定）**
 
@@ -163,11 +165,11 @@ For recurring article and public-report reviews.
 - Account-based result history (time and verdict), with outcome filters. Copy the displayed history page (time and verdict only) as CSV.
 - Reuse editable check details from the current result and paste fresh source text for a manual recheck. Keep a user-held record of check details and verdict, then reload it to compare verdicts for identical conditions. The prior record is editable, not authenticated history. Account-based condition saving and automatic monitoring are not available.
 - Compare two pasted versions of public or fictional source text (up to 8,000 characters and 200 lines each), and copy changed lines. No check credits are used and neither source is added to account history.
-- **Pro is currently browser-only. Pro tools and subscription credits are not available inside ChatGPT or Claude.** Email-based purchases are available in a limited Japan pilot for three new accounts. Monthly subscription; cancel before renewal.
+- **Pro is currently browser-only. Pro tools and subscription credits are not available inside ChatGPT or Claude.** Email-based purchases are generally available in Japan. Monthly subscription; cancel before renewal.
 
 [**Get Japan Pro — review purchase terms (Japanese)**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
 
-**No ChatGPT account?** Japan Pro email sign-in and purchasing are now available in a limited pilot for three new accounts (JPY 2,178/month, tax included). [Sign in with email and start Pro](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en). A slot is reserved when checkout is created. Existing ChatGPT-based subscriptions are not automatically linked; please use your original sign-in method rather than purchasing again. International Pro and unrestricted email purchasing are not yet available.
+**No ChatGPT account?** Japan Pro email sign-in and purchasing are now generally available (JPY 2,178/month, tax included). [Sign in with email and start Pro](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en). Existing ChatGPT-based subscriptions are not automatically linked; please use your original sign-in method rather than purchasing again. International Pro is not yet available.
 
 **Pro — International**
 
