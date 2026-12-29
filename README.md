@@ -24,6 +24,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 <a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/chatgpt-web-result-20261228.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
 
+**2026-12-29 Free → Pro handoff:** 無料照合の結果で「照合条件をAI・Proへ引き継ぐ」を開き、JSONをコピーして対象者向け国内Proへメールログイン（別タブ）。同じ条件を手動で読み込めます。原文の自動転送はありません。 / From a completed Free check, open “Reuse these checks with AI or Pro,” copy the JSON, and open the eligible Japan Pro email workspace in a new tab. Import the same checks manually; no automatic source transfer. [日英更新履歴 / Updates](https://verify.aiinfralab.dev/en/updates.html).
+
 **2026-12-28 update:** See an actual verification screen (fictional input) directly on the [Japanese homepage](https://verify.aiinfralab.dev/?utm_source=github#actual-example) or [English homepage](https://verify.aiinfralab.dev/en/?utm_source=github#actual-example). Images can be enlarged. [日英更新履歴 / Release notes](https://verify.aiinfralab.dev/en/updates.html?utm_source=github).
 
 **2026-12-28 Pro link fix:** [Pro pricing](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) and [account management](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/account) now open correctly when ChatGPT adds a source tracking tag. Purchase and access requirements are unchanged. / ChatGPT内で開いた際のProリンクの表示不具合を修正しました。購入・利用条件は変更していません。
