@@ -41,6 +41,8 @@ Pro契約をしてもChatGPTやClaude内のMCPにPro利用権限は付与され�
 
 **2026-12-29 workflow update / 操作体験改善:** Free の照合結果から公開・架空原文を含む照合依頼JSONを手動コピーでき、メールログインの限定検証中のPro作業画面で読み込み、1件ずつ選択して照合できます。Proの履歴・利用枠更新で編集中の入力を保持し、結果をコピー可能にしました。 / Free can copy a request JSON (including public or fictional source text). The limited email-login Pro workspace imports it, lets you choose one check at a time, preserves draft input on history/credit refresh and supports result copying. No automatic submission or generally available native AI Pro access; unrestricted email sales and overseas Pro remain unreleased.
 
+**2026-12-29 sign-in journey update / メールログイン導線改善:** 日英トップと無料照合後の案内から国内Proのメールログインに直接進めるようにしました。認証コード送信・確認中の表示、送信結果が不明でも受信したコードを入力できる動線を追加しました。 / The bilingual homepage and Free results now link directly to the Japan email pilot. Sign-in shows progress and lets users enter a received code even when delivery could not be confirmed. [困ったとき (JA)](https://verify.aiinfralab.dev/support.html#account) · [Account troubleshooting (EN)](https://verify.aiinfralab.dev/en/support.html#account). General availability, international sales, and Pro native AI access remain unchanged.
+
 [公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
 **第三者による無料版の実使用レビュー / Independent Free hands-on review:** [AI Hustle World](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review) / [Our response (English)](https://verify.aiinfralab.dev/en/updates.html#external-review)
