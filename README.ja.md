@@ -6,7 +6,9 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 架空のサンプルはリンクを開き「サンプルで試す」を1回押すだけ。登録・インストールは不要です。結果の上部から、自分の原文用の空欄フォームを別タブで開けます。
 
-**国内Pro — 月額2,178円（税込）：** [メールで登録・購入（ChatGPTアカウント不要）](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。新規3アカウント限定の先行提供です。Proは現在ブラウザ専用で、海外販売は準備中です。
+編集・調査担当の方： [月次・週次レポートの数値・日付・引用を改稿時に再照合する実務例（架空）](docs/JP_RECURRING_PUBLIC_REPORT_QA.md)
+
+**国内Pro — 月額2,178円（税込）：** [メールで登録・購入（ChatGPTアカウント不要）](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。日本国内の一般販売です。Proは現在ブラウザ専用で、海外販売は準備中です。
 
 依頼文をコピー → ChatGPT・Claudeなどに貼り付け → 未接続なら返されたJSONをVERIFYで読み込んで照合。自動送信なし。
 
@@ -50,15 +52,15 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 - 月2,000照合枠（UTC暦月）。
 - 本人アカウントの結果履歴（時刻・判定）と絞り込み。 表示中の履歴（時刻・判定のみ）をCSV形式でコピーできます。
-- 直前の結果画面から照合条件を引き継ぎ、新しい原文を入力して手動再照合。条件と判定の記録を手元にコピーし、次回読み込んで同一条件の判定を比較できます（持ち込み記録は確認済み履歴ではありません。アカウントへの条件保存・自動監視は未提供）。メールログイン・購入は新規3アカウント限定で先行提供中。
+- 直前の結果画面から照合条件を引き継ぎ、新しい原文を入力して手動再照合。条件と判定の記録を手元にコピーし、次回読み込んで同一条件の判定を比較できます（持ち込み記録は確認済み履歴ではありません。アカウントへの条件保存・自動監視は未提供）。日本国内ではメールログイン・購入が利用できます。
 - 新旧原文を各8,000文字・200行まで入力して変更行を比較・コピー（照合枠消費なし、原文は履歴に保存しません）。
 - 毎月自動更新、次回更新前に解約可能。
 
 **Proは現在ブラウザ専用です。ChatGPT・Claude内のPro機能・契約枠は一般提供されていません。**
 
-[**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
+[**Proを始める（メールでログイン・購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [契約・請求の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
-**ChatGPTアカウントをお持ちでない方へ：** 国内Proのメールログイン・購入を新規3アカウント限定で先行公開しました（月額2,178円・税込）。[メールで登録・購入](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。決済画面の作成時に枠を確保します。既存のChatGPTでの契約は自動連携されないため、契約済みの方は再購入せず従来のログイン方法をご利用ください。海外Proと無制限の一般提供は未公開です。
+**ChatGPTアカウントをお持ちでない方へ：** 国内Proはメールログインから購入手続きに進めます（月額2,178円・税込）。[メールで登録・購入](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。既存のChatGPTでの契約は自動連携されないため、契約済みの方は再購入せず従来のログイン方法をご利用ください。海外Proは未公開です。
 
 **Pro — 海外向け：月額US$12.99（税別・予定）**
 
