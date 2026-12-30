@@ -24,6 +24,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 <a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/chatgpt-web-result-20261228.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
 
+**2026-12-30 Dedicated Pro AI preparation / Pro専用AI依頼文:** [日本語](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#pro-handoff) · [English](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#pro-handoff). 無料MCPを呼び出さず、Proへ手動で取り込むJSONだけを準備します。既存契約でログインし、確認後に実行してください。 / Prepare JSON only, without invoking Free MCP; import into the existing Pro email workspace and review before checking. Native Pro AI access remains unreleased.
+
 **2026-12-30 Pro imported check progress / 取り込み項目の進捗表示:** 読み込んだ照合依頼の項目別に実行結果（PASS・FAIL・UNKNOWN／要確認）を確認し、次の未実行項目を反映できます。結果が不明な項目の再実行には注意を表示します。自動実行はなく、ページを閉じると進捗表示は消えます。 / Track results per imported check, fill the next unattempted item and confirm before attempting a previously run item again. No automatic verification; progress labels are local to the open page.
 
 **2026-12-30 Pro mobile AI handoff / スマホでのAI連携改善:** AIの回答からJSON全体または単一のJSONコードブロックをコピーしてProへ読み込めます。形式や不足項目のエラーを具体的に表示し、編集中の内容は保持します。照合は内容の確認後に手動実行するため、貼り付けのみで利用枠は消費されません。 / Paste a complete raw JSON request or a single fenced JSON block from your AI into Pro. Specific input errors are shown without clearing your current work. Import alone does not consume checks; review and run manually. Native Pro in AI clients is not yet generally available.
