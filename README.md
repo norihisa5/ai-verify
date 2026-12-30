@@ -219,6 +219,7 @@ https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
 ```
 
 - `verify_source_text` — selected quotations, complete numeric values and dates. Numeric/date fields require unique before/after anchors.
+  - Numeric example (fictional): source “The trial enrolled 120 participants. The report was published in May.”; draft “150 participants”. Use `expected: "150 participants"`, `before: "The trial enrolled "`, `after: ". The report"`. Preserve the draft value and include the unit in it, not the anchors. / 数値は単位込みで指定し、前後指定に単位を混ぜず、下書きの値を置き換えない。 [Guide / 日英ガイド](https://verify.aiinfralab.dev/connect.html#tool-choice).
 - `verify_draft_quotes` — extract and check explicit quoted spans in a supplied draft, not unquoted claims.
 
 [Setup and protocol examples (English/Japanese)](docs/MCP_BETA.md) · [Connection choices (English/Japanese)](https://verify.aiinfralab.dev/connect.html?utm_source=github) · [Advanced client setup](https://verify.aiinfralab.dev/connect.html?utm_source=github#downloads) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.norihisa5%2Fai-verify)
