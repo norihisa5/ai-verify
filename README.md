@@ -24,6 +24,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 <a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/chatgpt-web-result-20261228.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
 
+**2026-12-30 Pro mobile paste / スマホでのJSON貼り付け:** 対応ブラウザでは「JSONを貼り付け」でコピー済みの依頼を入力欄へ移せます。許可されない場合は通常の長押し貼り付けを案内します。既存入力の置き換え前に確認し、貼り付けだけでは読み込み・照合・利用枠消費は発生しません。 / In supported browsers, Paste JSON fills the request field from the clipboard. If unavailable, use manual paste; replacing existing input requires confirmation. Pasting does not load, check or consume credits. Browser workflow only; native Pro AI access remains unreleased.
+
 **2026-12-30 Pro result handoff / Pro結果の一括コピー:** 今回取り込んだ複数項目の判定・対象値・確認できた値をまとめてコピーし、いつものAIへ貼り付けられます。未実行・結果未確認を区別し、コピーで利用枠を消費しません。原文全文の自動送信なし。 / Copy a summary of the latest imported checks, including expected and confirmed observed values, into your usual AI. Not-run and unconfirmed items stay distinct. Copying uses no checks; no automatic source transfer. Browser-only; native Pro AI access remains unreleased.
 
 **2026-12-30 Dedicated Pro AI preparation / Pro専用AI依頼文:** [日本語](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#pro-handoff) · [English](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#pro-handoff). 無料MCPを呼び出さず、Proへ手動で取り込むJSONだけを準備します。既存契約でログインし、確認後に実行してください。 / Prepare JSON only, without invoking Free MCP; import into the existing Pro email workspace and review before checking. Native Pro AI access remains unreleased.
