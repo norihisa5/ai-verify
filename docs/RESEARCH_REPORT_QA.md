@@ -84,7 +84,7 @@ The paid-plan hypothesis is easier follow-up, not more accurate verdicts. To tes
 
 1. **Session A:** using the [free review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github), time how long it takes to configure the selected checks and review the first result. Explicitly export your conditions and local result records, where supported.
 2. **Session B (another day):** with the updated fictional source, time how long it takes to restore the conditions, run the checks, locate the three mismatches, inspect their evidence and recheck after correction. Include time spent locating the saved files.
-3. Compare the two sessions. Do not count faster review as a benefit unless you observed it. Japan Pro offers 2,000 checks per UTC calendar month, result history and manual rechecks by re-entering public or fictional source text. It requires a ChatGPT account and is Japan-only. Saved conditions, condition-specific history, automatic monitoring and notifications are not included.
+3. Compare the two sessions. Do not count faster review as a benefit unless you observed it. Japan Pro offers 2,000 checks per UTC calendar month, result history and manual rechecks by re-entering public or fictional source text. Japan Pro is browser-only and available to customers in Japan through [email sign-in](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en); a ChatGPT account is not required. Existing ChatGPT subscriptions are not automatically linked, so do not purchase again. International Pro is not yet available. Saved conditions, condition-specific history, automatic monitoring and notifications are not included.
 
 Share only aggregate timing and workflow notes, never source text or credentials:
 
