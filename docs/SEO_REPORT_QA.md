@@ -77,7 +77,7 @@ Try three actual reporting cycles (or three distinct revisions of a public or fi
 
 Keep both samples and timings locally. Use the same selected items in the manual and tool-assisted review. Record UNKNOWN separately and investigate it; do not count it as a verified match. Include time to examine the original context and check the final draft. Do not extrapolate the result to unselected claims.
 
-If the free workflow already meets your needs, keep using it. If organizing check results or repeating a review remains a problem, compare that workflow with [Japan Pro's current terms](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans). Pro is ¥2,178/month including tax (Japan only), with 2,000 checks per UTC calendar month, result history and manual rechecks with newly supplied public source text. Pro requires a ChatGPT account; saved conditions, automatic monitoring and alerts are not included. The feedback form is optional; share only non-sensitive observations, not private client reports.
+If the free workflow already meets your needs, keep using it. If organizing check results or repeating a review remains a problem, compare that workflow with [Japan Pro's current terms](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans). Pro is ¥2,178/month including tax (Japan only), with 2,000 checks per UTC calendar month, result history and manual rechecks with newly supplied public source text. Japan Pro can be purchased through email sign-in without a ChatGPT account; it is browser-only. Saved conditions, automatic monitoring and alerts are not included. The feedback form is optional; share only non-sensitive observations, not private client reports.
 
 日本語：3回のレポート作業で、条件設定・原文確認・修正・再照合を含む時間を手動確認と比較します。UNKNOWN は未確定として記録し、実際に繰り返して使いたい機能を任意でお知らせください。
 
@@ -93,4 +93,4 @@ Try it on public or fictional data only. No confidential client reports.
 
 日本語：架空の月次SEOレポートで、10月のクリック数を11月に誤転記したケースと期間末日の誤りを照合します。修正前3 PASS／2 FAIL、修正後5 PASS（自社MCPの限定試験）。数値・日付の前後アンカーを指定して再確認。自動抽出、真偽・意味・網羅性の判定ではありません。[無料のレポート再検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github) · [任意の利用意向](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)。
 
-毎月の公開レポートに3〜5個の重要な数値・日付を選び、今回の照合→修正→次月の新しい原文で再照合を試してください。国内Pro（月額2,178円税込、UTC暦月2,000照合枠、結果履歴・原文を再入力する手動再照合、ChatGPTアカウント要）は[料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)から確認できます。無料ブラウザ/MCPは継続無料。照合条件保存・自動監視・通知のPro提供はありません。
+毎月の公開レポートに3〜5個の重要な数値・日付を選び、今回の照合→修正→次月の新しい原文で再照合を試してください。国内Pro（月額2,178円税込、UTC暦月2,000照合枠、結果履歴・原文を再入力する手動再照合、メールログインで購入可・ChatGPTアカウント不要・ブラウザ専用）は[料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)から確認できます。無料ブラウザ/MCPは継続無料。照合条件保存・自動監視・通知のPro提供はありません。

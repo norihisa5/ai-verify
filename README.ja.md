@@ -18,11 +18,9 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 <a href="https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example"><img src="docs/images/verify-mismatch-ja.jpg" width="540" alt="実際の照合結果：指定210人、原文120人。不一致（FAIL）"></a>
 
-**2026-12-28 更新：** 架空の数値不一致例を、拡大できる実画面とともに[公式トップ](https://verify.aiinfralab.dev/?utm_source=github#actual-example)に掲載。 [更新履歴](https://verify.aiinfralab.dev/updates.html?utm_source=github)。
+**SEO・月次レポート：** [架空レポートの再照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [SEOの実務例](docs/SEO_REPORT_QA.md)
 
-**2026-12-28 Proリンク修正：** ChatGPT内から開いた際に付加される参照元タグでエラーが発生する不具合を修正しました。[Pro専用サイト](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html)・[契約管理](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/account)。購入・利用条件は変更していません。
-
-**2026-12-28 Pro利用画面改善：** 照合の入力手順、月間残枠、PASS・FAIL・UNKNOWNの説明、照合対象と原文内の値（取得できる場合）の比較、手動再照合への動線を改善しました。判定処理・利用枠・購入条件は変更していません。
+[詳細な更新履歴](docs/RECENT_UPDATES.md) · [公式サイトの最新情報](https://verify.aiinfralab.dev/updates.html)
 
 [公式X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 

@@ -5,12 +5,14 @@ on:
       - '**/*.md'
       - 'docs/images/**'
       - 'scripts/check-doc-images.py'
+      - 'scripts/check-doc-plan-copy.py'
       - '.github/workflows/documentation-images.yml'
   pull_request:
     paths:
       - '**/*.md'
       - 'docs/images/**'
       - 'scripts/check-doc-images.py'
+      - 'scripts/check-doc-plan-copy.py'
       - '.github/workflows/documentation-images.yml'
   workflow_dispatch:
 permissions:
@@ -24,3 +26,5 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/check-doc-images.py
+      - run: python3 scripts/check-doc-plan-copy.py
+

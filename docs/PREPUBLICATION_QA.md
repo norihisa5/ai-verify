@@ -122,7 +122,7 @@ AIを使ってニュースレター・技術ブログ・記事を書く方向け
 1. 公開予定のAI原稿から、誤っていると訂正が必要になる引用・数値・日付を3〜5個選ぶ。出典URLが不明な場合は[出典候補を探すための準備](https://verify.aiinfralab.dev/?utm_source=github#url-guide)を利用し、候補の原文を自分で開いて確認する。
 2. [無料で原文照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)し、不一致は原文と文脈を確認して下書きを修正する。UNKNOWNと未照合部分は別途人が確認する。
 3. 次の公開予定の記事でも同様に照合し、準備から修正までの時間・修正した項目数・再利用したかを手元に残す。
-4. 反復利用が必要なら、[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)を確認。月額2,178円（税込）、月2,000照合枠（UTC暦月）、結果履歴・原文再入力の手動再照合に対応。ChatGPTアカウントが必要。毎月自動更新、次回更新前解約可。照合条件保存、自動監視・通知は未提供。無料ブラウザ・公開MCPは無料のまま。
+4. 反復利用が必要なら、[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)を確認。月額2,178円（税込）、月2,000照合枠（UTC暦月）、結果履歴・原文再入力の手動再照合に対応。メールログインで購入可（ChatGPTアカウント不要）、ブラウザ専用。毎月自動更新、次回更新前解約可。照合条件保存、自動監視・通知は未提供。無料ブラウザ・公開MCPは無料のまま。
 
 公開されている編集実務の参考：[日本ファクトチェックセンターのAI活用ガイドライン](https://www.factcheckcenter.jp/info/others/jfc-ai-guideline/)、[株式会社パンタグラフのAI記事制作工程](https://pantograph.co.jp/blog/seo/ai-content-flow.html)。原典確認・人による判断の重要性を理解するための参考であり、VERIFYの利用、提携、推奨または導入実績を意味しません。
 
