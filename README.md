@@ -26,6 +26,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 **2026-12-30 Visual Free demos / 用途別の無料体験:** [日本語](https://verify.aiinfralab.dev/?utm_source=github#use-cases) · [English](https://verify.aiinfralab.dev/en/?utm_source=github#use-cases). 記事の引用、月次レポートの数値、リリース情報の日付を、各カードのボタンですぐに照合できます。トップでAIの回答と原文の値を見比べ、AI連携ガイドでは実際の画面を拡大できます。利用シーンの写真はAI生成、照合例は架空資料です。 / Try three fictional verification examples directly: editorial quotes, monthly figures and release dates. Read the draft/source comparison and inspect actual screenshots; use-case scene photos are AI-generated.
 
+**2026-12-30 Pro clipboard feedback / スマホのコピー操作:** 指示文・単独の結果・一括結果のコピー状態を表示し、ブラウザが応答しない場合は長押しでの手動コピーを案内します。ログアウト後の遅延応答は画面に反映しません。 / Prompt, single-result and batch-result copy provide feedback and a manual-copy fallback when the browser does not respond. No credit consumption or automatic transfer; native Pro AI access remains unreleased.
+
 **2026-12-30 Pro mobile paste / スマホでのJSON貼り付け:** 対応ブラウザでは「JSONを貼り付け」でコピー済みの依頼を入力欄へ移せます。許可されない場合は通常の長押し貼り付けを案内します。既存入力の置き換え前に確認し、貼り付けだけでは読み込み・照合・利用枠消費は発生しません。 / In supported browsers, Paste JSON fills the request field from the clipboard. If unavailable, use manual paste; replacing existing input requires confirmation. Pasting does not load, check or consume credits. Browser workflow only; native Pro AI access remains unreleased.
 
 **2026-12-30 Pro result handoff / Pro結果の一括コピー:** 今回取り込んだ複数項目の判定・対象値・確認できた値をまとめてコピーし、いつものAIへ貼り付けられます。未実行・結果未確認を区別し、コピーで利用枠を消費しません。原文全文の自動送信なし。 / Copy a summary of the latest imported checks, including expected and confirmed observed values, into your usual AI. Not-run and unconfirmed items stay distinct. Copying uses no checks; no automatic source transfer. Browser-only; native Pro AI access remains unreleased.
