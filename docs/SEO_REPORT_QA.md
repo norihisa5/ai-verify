@@ -71,6 +71,12 @@ When the same source, confirmed conditions, check mode and manually paired items
 
 日本語：同じ原文・条件・確認モード・手動で対応付けた項目の再照合で、数値・日付の判定が変わった場合は、異なる前回・今回の手動指定値を並べて表示します。抽出した証拠ではなく、判定が変わらない値の差は対象外。共有概要・履歴ファイル・計測には含めません。[無料のレポート再検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github)。
 
+## Reporting period: an independent reminder (30 December 2026)
+
+A draft can match last month's source perfectly yet still cover the wrong month. On the [free review set](https://verify.aiinfralab.dev/review-set.html#report-period), select one configured date item that represents the reporting period (not the publication date), enter the intended inclusive start and end dates in ISO YYYY-MM-DD format, and run the optional date check. The reminder concerns your manually selected date only; it neither changes the source/draft verdict nor extracts or saves a date or period.
+
+日本語：古い原文と下書きが一致しても対象月を間違える可能性があります。今回の対象期間（開始日・終了日、両端を含む）と手動指定した対象期間の日付項目を別にチェックできます。公開日など別の意味の日付は選ばないでください。原文照合の判定・保存・自動抽出には変更ありません。
+
 ## Evaluate recurring use before choosing a paid plan
 
 Try three actual reporting cycles (or three distinct revisions of a public or fictional report). Include the time required to select and review checks, not just the time the engine takes.
