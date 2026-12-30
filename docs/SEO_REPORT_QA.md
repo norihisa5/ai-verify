@@ -77,6 +77,8 @@ A draft can match last month's source perfectly yet still cover the wrong month.
 
 日本語：古い原文と下書きが一致しても対象月を間違える可能性があります。今回の対象期間（開始日・終了日、両端を含む）と手動指定した対象期間の日付項目を別にチェックできます。公開日など別の意味の日付は選ばないでください。原文照合の判定・保存・自動抽出には変更ありません。
 
+Period reminders now stay visible after running the same unchanged checks and appear beside the selected results (without changing any PASS/FAIL status). Editing a date, condition, source, draft or confirmation clears the reminder; review it again. / 同じ入力で照合を実行しても対象期間の確認結果を保持し、照合結果の近くにも表示します。日付・条件・原文・下書き・確認欄を変更すると古い警告を消去し、再確認が必要になります。
+
 ## Evaluate recurring use before choosing a paid plan
 
 Try three actual reporting cycles (or three distinct revisions of a public or fictional report). Include the time required to select and review checks, not just the time the engine takes.
