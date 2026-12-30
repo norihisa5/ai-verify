@@ -24,6 +24,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 <a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/chatgpt-web-result-20261228.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
 
+**2026-12-30 Pro result handoff / Pro結果の一括コピー:** 今回取り込んだ複数項目の判定・対象値・確認できた値をまとめてコピーし、いつものAIへ貼り付けられます。未実行・結果未確認を区別し、コピーで利用枠を消費しません。原文全文の自動送信なし。 / Copy a summary of the latest imported checks, including expected and confirmed observed values, into your usual AI. Not-run and unconfirmed items stay distinct. Copying uses no checks; no automatic source transfer. Browser-only; native Pro AI access remains unreleased.
+
 **2026-12-30 Dedicated Pro AI preparation / Pro専用AI依頼文:** [日本語](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#pro-handoff) · [English](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#pro-handoff). 無料MCPを呼び出さず、Proへ手動で取り込むJSONだけを準備します。既存契約でログインし、確認後に実行してください。 / Prepare JSON only, without invoking Free MCP; import into the existing Pro email workspace and review before checking. Native Pro AI access remains unreleased.
 
 **2026-12-30 Pro imported check progress / 取り込み項目の進捗表示:** 読み込んだ照合依頼の項目別に実行結果（PASS・FAIL・UNKNOWN／要確認）を確認し、次の未実行項目を反映できます。結果が不明な項目の再実行には注意を表示します。自動実行はなく、ページを閉じると進捗表示は消えます。 / Track results per imported check, fill the next unattempted item and confirm before attempting a previously run item again. No automatic verification; progress labels are local to the open page.
