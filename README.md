@@ -24,6 +24,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 <a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/chatgpt-web-result-20261228.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
 
+**2026-12-30 Pro AI workflow / AI連携の操作改善:** 国内Proのメールログイン後、照合作業画面からAI向けの指示文を直接コピーできます。いつものAIで照合依頼JSONを作り、同じPro画面に貼り付けて確認・照合してください。AI内でのPro直接実行ではなく、原文の自動送信・自動照合はありません。 / In the Japan Pro email workspace, copy the built-in prompt, prepare a verification request JSON in your usual AI chat, and import it back into Pro for review and checking. This is a manual browser workflow, not native Pro execution in the AI; no automatic source transfer. 
+
 **2026-12-30 Japan Pro general email purchasing / 国内Proメール購入一般公開:** 新規3アカウントの先行枠を解除。日本国内の方はChatGPTアカウント不要でメール認証から購入できます。 / The three-account pilot cap is removed, and Japan customers can start Pro with email. ¥2,178/month including tax; browser-only. Existing ChatGPT subscriptions are not automatically linked. Singapore and Australia are still in preparation. [日英の更新情報 / Updates](https://verify.aiinfralab.dev/en/updates.html).
 
 **2026-12-29 Free → Pro handoff:** 無料照合の結果で「照合条件をAI・Proへ引き継ぐ」を開き、JSONをコピーして対象者向け国内Proへメールログイン（別タブ）。同じ条件を手動で読み込めます。原文の自動転送はありません。 / From a completed Free check, open “Reuse these checks with AI or Pro,” copy the JSON, and open the eligible Japan Pro email workspace in a new tab. Import the same checks manually; no automatic source transfer. [日英更新履歴 / Updates](https://verify.aiinfralab.dev/en/updates.html).
@@ -34,7 +36,7 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 **2026-12-28 Pro workspace usability:** clearer input steps, remaining monthly checks, PASS/FAIL/UNKNOWN explanations, expected-versus-observed values when available, and a more direct manual recheck action. No change to verification logic, credits, or purchase terms.
 
-**利用できる場所 / Where you can use VERIFY (2026-12-29)**
+**利用できる場所 / Where you can use VERIFY (2026-12-30)**
 
 | | ブラウザ / Web | ChatGPT・Claude等の対応AI / Compatible AI clients |
 |---|---|---|
@@ -43,7 +45,7 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 Pro契約をしてもChatGPTやClaude内のMCPにPro利用権限は付与されません。AIで利用するだけならFree連携から試せます。 / A Pro subscription does not unlock Pro tools in ChatGPT or Claude. Try the Free AI integration if you want to work inside your AI chat.
 
-**2026-12-29 workflow update / 操作体験改善:** Free の照合結果から公開・架空原文を含む照合依頼JSONを手動コピーでき、メールログインの限定検証中のPro作業画面で読み込み、1件ずつ選択して照合できます。Proの履歴・利用枠更新で編集中の入力を保持し、結果をコピー可能にしました。 / Free can copy a request JSON (including public or fictional source text). The limited email-login Pro workspace imports it, lets you choose one check at a time, preserves draft input on history/credit refresh and supports result copying. No automatic submission or generally available native AI Pro access; unrestricted email sales and overseas Pro remain unreleased.
+**2026-12-29 workflow update / 操作体験改善:** Free の照合結果から公開・架空原文を含む照合依頼JSONを手動コピーでき、メールログインの限定検証中のPro作業画面で読み込み、1件ずつ選択して照合できます。Proの履歴・利用枠更新で編集中の入力を保持し、結果をコピー可能にしました。 / Free can copy a request JSON (including public or fictional source text). The limited email-login Pro workspace imports it, lets you choose one check at a time, preserves draft input on history/credit refresh and supports result copying. No automatic submission or native AI Pro access. At the time of that update, unrestricted email sales and overseas Pro had not yet launched; Japan email sales opened on December 30.
 
 **2026-12-29 sign-in journey update / メールログイン導線改善:** 日英トップと無料照合後の案内から国内Proのメールログインに直接進めるようにしました。認証コード送信・確認中の表示、送信結果が不明でも受信したコードを入力できる動線を追加しました。 / The bilingual homepage and Free results now link directly to the Japan email pilot. Sign-in shows progress and lets users enter a received code even when delivery could not be confirmed. [困ったとき (JA)](https://verify.aiinfralab.dev/support.html#account) · [Account troubleshooting (EN)](https://verify.aiinfralab.dev/en/support.html#account). General availability, international sales, and Pro native AI access remain unchanged.
 
