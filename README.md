@@ -1,6 +1,6 @@
 # AI INFRA LAB / VERIFY
 
-<img src="https://verify.aiinfralab.dev/assets/ai-verify-icon.png" alt="VERIFY logo" width="72" height="72">
+<img src="docs/images/verify-icon.png" alt="VERIFY logo" width="72" height="72">
 
 AIが作った引用・数値・日付を公開原文と照合。 / Check AI-generated quotes, numbers and dates against the supplied public source.
 
@@ -22,7 +22,7 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 [ChatGPTの実際の利用画面（日本語）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example) · [Actual ChatGPT workflow (English)](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example) — 接続設定なしの使い方 / No connection setup required for this example.
 
-<a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="https://verify.aiinfralab.dev/assets/chatgpt-web-result-20261228.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
+<a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="docs/images/verify-mismatch-en.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
 
 **2026-12-30 Recurring report refresh / 月次レポートの再照合:** [Review set / 繰り返し検証](https://verify.aiinfralab.dev/review-set.html#current-report). 保存条件・必須文言は維持して、今回の下書きから手動で指定した値をCSV（item,value）で一括差し替え。旧原文・下書き・結果を消去し、確認後に再照合。同一原文・条件・確認モード・手動対応の前回比較では新たな未解決項目を先に表示し、指定した前後文言・必須文言を画面内だけに表示。 / Preview and replace manually selected draft values from a two-column CSV, keeping conditions and required wording; clear old source, draft and results before the new cycle. On eligible same-source, same-condition, same-mode, manually paired comparisons, newly unresolved checks appear before corrected ones, with reviewer-selected context visible locally (excluded from shareable summaries). Local browser-only, no automatic extraction, no source CSV mapping or period detection.
 
