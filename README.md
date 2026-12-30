@@ -127,6 +127,8 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [繰り返しレポートの架空例](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start)は初稿と修正版を2回のボタン操作で比較し、原文なしの結果概要を保存できます。
 
+**2026-12-30 Free MCP consent recovery / 無料AI連携の確認エラー改善:** 確認項目が不足した場合、AIに公開・架空資料かつ送信可能かを利用者へ質問する案内を返します。明示的に同意し適格な原文がある場合のみ再照合を案内し、いいえ・不明・機密なら未照合のままです。入力スキーマ・安全条件・判定は変更しません。 / Missing acknowledgement now returns guidance to ask for explicit confirmation in the user's language. Retry is offered only after explicit confirmation and an eligible source; false, unsafe or uncertain input remains unchecked. No schema, security gate or verdict change.
+
 **MCP照合エラー時：** 公開・架空の原文であることを確認し、`public_or_synthetic: true`（JSONの真偽値）を指定してください。原文未取得・機密の場合は呼び出さず、安全な公開資料をWebで試せます。
 
 **スマホ・AI連携の選び方：** [Webで無料照合](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)（設定不要）／[いつものAIと接続なしで使う](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection)（依頼文・JSON）／[対応環境でMCPを手動接続](https://verify.aiinfralab.dev/connect-ja.html?utm_source=github)。一般公開プラグインは未公開です。
