@@ -65,6 +65,12 @@ Observed provider QA: 2 PASS / 1 FAIL / 1 UNKNOWN → 4 PASS / 0 FAIL / 0 UNKNOW
 
 日本語：重複するクリック数のラベルは UNKNOWN のまま扱い、週次レポートの見出しを含む一意のアンカーで再照合。明示的な USD コードの前置・後置の一致もこの架空例で確認しました。為替換算や異通貨の同一視ではありません。
 
+## Revision review: see changed selections (30 December 2026)
+
+When the same source, confirmed conditions, check mode and manually paired items are rechecked in the free browser-local review set, newly unresolved items appear first. If a number or date judgment changes and the two manually selected values differ, the previous and current selections are shown side by side on the current page. These are **manual selections**, not extracted source evidence; same-status value changes are not displayed in this list. The values are not added to shareable summaries, history files or telemetry. A corrected number and a missing caveat can leave aggregate counts unchanged, so inspect individual results.
+
+日本語：同じ原文・条件・確認モード・手動で対応付けた項目の再照合で、数値・日付の判定が変わった場合は、異なる前回・今回の手動指定値を並べて表示します。抽出した証拠ではなく、判定が変わらない値の差は対象外。共有概要・履歴ファイル・計測には含めません。[無料のレポート再検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github)。
+
 ## Evaluate recurring use before choosing a paid plan
 
 Try three actual reporting cycles (or three distinct revisions of a public or fictional report). Include the time required to select and review checks, not just the time the engine takes.
