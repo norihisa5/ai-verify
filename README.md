@@ -79,7 +79,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 **Proは現在ブラウザ専用です。ChatGPT・Claude内でのPro機能・契約枠の利用には未対応です。** 国内のメール購入は一般提供中です。毎月自動更新、次回更新前に解約可能。アカウントへの条件保存・自動監視は未提供。
 
-[**Proを始める（購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
+[**Proを始める（メールでログイン・購入条件を確認）**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [契約・請求・解約の管理](https://verify.aiinfralab.dev/support.html?utm_source=github#account)
 
 **ChatGPTアカウントをお持ちでない方へ：** 国内Proのメールログイン・購入を一般公開しました（月額2,178円・税込）。[メールで登録・購入](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login)。既存のChatGPTでの契約は自動連携されないため、契約済みの方は再購入せず従来のログイン方法をご利用ください。海外Proは未公開です。
 
@@ -157,7 +157,7 @@ For recurring article and public-report reviews.
 - Compare two pasted versions of public or fictional source text (up to 8,000 characters and 200 lines each), and copy changed lines. No check credits are used and neither source is added to account history.
 - **Pro is currently browser-only. Pro tools and subscription credits are not available inside ChatGPT or Claude.** Email-based purchases are generally available in Japan. Monthly subscription; cancel before renewal.
 
-[**Get Japan Pro — review purchase terms (Japanese)**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pricing.html) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
+[**Get Japan Pro — email sign-in and purchase terms (English)**](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en) · [Manage subscription](https://verify.aiinfralab.dev/en/support.html?utm_source=github#account)
 
 **No ChatGPT account?** Japan Pro email sign-in and purchasing are now generally available (JPY 2,178/month, tax included). [Sign in with email and start Pro](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en). Existing ChatGPT-based subscriptions are not automatically linked; please use your original sign-in method rather than purchasing again. International Pro is not yet available.
 
