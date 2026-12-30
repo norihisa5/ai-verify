@@ -24,6 +24,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 <a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="docs/images/verify-mismatch-en.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
 
+**記事編集者向け / For editors:** [2操作の原文照合デモ（日本語）](https://verify.aiinfralab.dev/guides/editorial-demo-ja.html?utm_source=github) · [Two-step source-check demo (English)](https://verify.aiinfralab.dev/guides/editorial-demo-en.html?utm_source=github) — 架空の下書きの引用・数値・日付のずれを実照合し、修正版を再照合。登録・AI接続不要 / Run a real check on a fixed fictional draft, then recheck the corrected version. No sign-up or AI connection required.
+
 **SEO・月次レポートを確認する方へ / For recurring SEO and reporting work:** [架空レポートの再照合 / Try recurring checks](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [SEOの実務例 / SEO reporting example](docs/SEO_REPORT_QA.md)
 
 [更新履歴 / Detailed change history](docs/RECENT_UPDATES.md) · [日本語の最新情報](https://verify.aiinfralab.dev/updates.html) · [Latest updates in English](https://verify.aiinfralab.dev/en/updates.html)
