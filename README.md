@@ -107,7 +107,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 [海外Proの案内を希望](https://verify.aiinfralab.dev/support.html?utm_source=github#international)
 
-[シンガポール・オーストラリアの現地先行検証に協力](https://verify.aiinfralab.dev/support.html?utm_source=github#local-pilot) — 各国1名を募集中。応募だけでは契約・請求されません。
+[シンガポール・オーストラリアの現地先行検証に協力](https://verify.aiinfralab.dev/support.html?utm_source=github#local-pilot) — 各国1名を募集中。応募だけでは契約・請求されません。 メールアプリが起動しない場合は、普段のメールで contact@aiinfralab.dev 宛に「現地検証希望」と国名のみ送信できます。まず無料体験も可能です。
 
 ### 使い方
 
@@ -183,7 +183,7 @@ For recurring article and public-report reviews.
 
 - Not yet available. Planned price: US$12.99/month (before applicable tax).
 - Target launch: mid-January 2027, initially considering Singapore and Australia, subject to payment, tax, contract and end-to-end checks. Timing and markets may change. [Request launch updates](https://verify.aiinfralab.dev/en/support.html?utm_source=github#international).
-- [Help verify Pro locally in Singapore or Australia](https://verify.aiinfralab.dev/en/support.html?utm_source=github#local-pilot). Seeking one consenting local participant per market; expressing interest is not an order or charge.
+- [Help verify Pro locally in Singapore or Australia](https://verify.aiinfralab.dev/en/support.html?utm_source=github#local-pilot). Seeking one consenting local participant per market; expressing interest is not an order or charge. If your mail app does not open, email contact@aiinfralab.dev with “Local pilot interest” and your country. A free, no-sign-up trial is also available.
 
 Expert, Team and paid API: not yet available; pricing and timing undecided.
 
