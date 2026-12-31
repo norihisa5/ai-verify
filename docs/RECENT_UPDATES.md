@@ -6,6 +6,8 @@ These entries describe the status on the dates shown, not necessarily the curren
 
 ## Bilingual historical entries / 日英の過去の更新記録
 
+**2026-12-31 Free MCP connection test / 無料MCP接続の確認:** [日本語ガイド](https://verify.aiinfralab.dev/connect-ja.html#connection-test) · [English guide](https://verify.aiinfralab.dev/connect.html#connection-test). 接続URLと架空のテスト依頼文をコピーし、実際の照合IDと判定で接続可否を確認できます。コピーができない場合は手動コピー、接続できない場合は登録不要のWeb版へ。 / Copy the connection URL and a fictional test request; confirm the actual verification ID and verdicts. Manual copy and the no-setup browser route remain available. Copying does not run a check or charge you. This does not release direct Pro access or expand supported clients.
+
 **2026-12-30 From sample to real work / 体験から実務への導線:** [Review set / 繰り返し検証](https://verify.aiinfralab.dev/review-set.html#quick-start). 架空レポートの修正版照合が完了すると、空欄の作業画面と所要時間の記録を別タブで開けます。元の架空例は保持し、自動送信・購入は行いません。 / After completing the corrected fictional report, open a blank review workspace or the timing record in a new tab without replacing the example. No automatic submission or purchase.
 
 **2026-12-30 Changed-check count warning / 判定件数が同じ場合の差分表示:** [Review set](https://verify.aiinfralab.dev/review-set.html#selected-results). 同一原文・条件・確認モード・手動対応で比較可能な場合、個別判定の変化数、新たに未解決となった件数、今回PASSとなった件数を表示します。全判定の件数が同じでも個別判定が変わった場合は注意を表示。 / Eligible comparisons show changed checks, newly unresolved checks and checks now marked PASS. A warning appears even when aggregate status counts remain identical but individual checks change. Selected constraints only, not a semantic or overall verdict; browser-local display only.
