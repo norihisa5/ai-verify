@@ -10,7 +10,7 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 [無料サンプル（日本語）](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#quick-start) · [Try a sample (English)](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#quick-start)
 
-登録・インストール不要。リンクを開いて「サンプルで試す」を1回押すだけ。結果の上部から自分の原文用の空欄フォームを別タブで開けます。 / No signup or installation. Open the link and press “Try a sample” once. Start checking your own source from the result summary in a new tab.
+**次の原稿・月次レポート1件で試す / Try it on your next draft or monthly report:** [公開原文を使った実務手順（日本語）](https://verify.aiinfralab.dev/connect-ja.html?utm_source=github#real-work-mcp) · [Real-work AI checklist (English)](https://verify.aiinfralab.dev/connect.html?utm_source=github#real-work-mcp). 原文→確認項目→照合→修正後の再照合。 / Source → selected checks → review → recheck the revision. Free Web needs no signup, installation or AI connection. サンプルは1回押すだけ。 / Try a sample in one click.
 
 **国内Pro / Japan Pro email sign-in — ¥2,178/月・month（税込 / tax included）:** [メールで登録・購入 (JA)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [Email sign-in and purchase (EN)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en). ChatGPTアカウント不要・日本国内の一般販売（人数制限なし）。Proは現在ブラウザ専用、海外販売は準備中。 / No ChatGPT account needed; generally available to customers in Japan. Pro is currently browser-only; overseas sales are not yet available.
 
