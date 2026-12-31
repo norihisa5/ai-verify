@@ -18,6 +18,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 依頼文をコピー → いつものAIに貼り付け → 未接続の場合はJSONをVERIFYで読み込んで照合。 / Copy the request, paste into your AI chat, and if not connected, import its JSON into VERIFY. No automatic submission.
 
+[**無料MCPの接続・動作確認（日本語）**](https://verify.aiinfralab.dev/connect-ja.html?utm_source=github#connection-test) · [**Test your Free MCP connection (English)**](https://verify.aiinfralab.dev/connect.html?utm_source=github#connection-test) — 接続URLと架空の依頼文をコピーして、実際の照合IDで確認。未接続時はWeb版へ。 / Copy the connection URL and fictional request, then confirm the actual tool result ID. If unsupported, use the browser instead. No paid check is triggered by copying.
+
 [練習用JSONで試す（日本語）](https://verify.aiinfralab.dev/?mode=own&practice=ai&utm_source=github#request-import) · [Try a fictional JSON request (English)](https://verify.aiinfralab.dev/en/?mode=own&practice=ai&utm_source=github#request-import) — AIアカウント不要。内容を反映・確認してから照合 / No AI account needed; load, review and run the check.
 
 [ChatGPTの実際の利用画面（日本語）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example) · [Actual ChatGPT workflow (English)](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example) — 接続設定なしの使い方 / No connection setup required for this example.
@@ -28,7 +30,7 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 **SEO・月次レポートを確認する方へ / For recurring SEO and reporting work:** [架空レポートの再照合 / Try recurring checks](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [SEOの実務例 / SEO reporting example](docs/SEO_REPORT_QA.md)
 
-[更新履歴 / Detailed change history](docs/RECENT_UPDATES.md) · [日本語の最新情報](https://verify.aiinfralab.dev/updates.html) · [Latest updates in English](https://verify.aiinfralab.dev/en/updates.html)
+[更新履歴 / Detailed change history](docs/RECENT_UPDATES.md) · [日本語の最新情報](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [Latest updates in English](https://verify.aiinfralab.dev/en/updates.html?utm_source=github)
 
 **利用できる場所 / Where you can use VERIFY (2026-12-30)**
 
@@ -41,7 +43,7 @@ Pro契約をしてもChatGPTやClaude内のMCPにPro利用権限は付与され�
 
 [公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
-**第三者による無料版の実使用レビュー / Independent Free hands-on review:** [AI Hustle World](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review) / [Our response (English)](https://verify.aiinfralab.dev/en/updates.html#external-review)
+**第三者による無料版の実使用レビュー / Independent Free hands-on review:** [AI Hustle World](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [改善内容（日本語）](https://verify.aiinfralab.dev/updates.html?utm_source=github#external-review) / [Our response (English)](https://verify.aiinfralab.dev/en/updates.html?utm_source=github#external-review)
 
 ## 日本語
 
@@ -59,7 +61,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 ### 第三者レビュー・掲載実績
 
 - [AI Hustle World の実使用レビュー（英語）](https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test) — 無料版を4回・30項目で試用。誤った金額・日付・架空の引用の検出に加え、引用の文脈と入力形式の課題も報告。
-- [レビューへの対応・外部掲載一覧](https://verify.aiinfralab.dev/updates.html#external-review) — 改善内容と外部掲載先を確認できます。
+- [レビューへの対応・外部掲載一覧](https://verify.aiinfralab.dev/updates.html?utm_source=github#external-review) — 改善内容と外部掲載先を確認できます。
 
 レビュー公開後のリンク依頼に応じて掲載。報酬・アフィリエイト契約なし。架空資料を使った限定的な試用で、Proは未検証です。
 
@@ -137,7 +139,7 @@ Check AI-generated quotes, numbers and dates against the original text — befor
 ## Independent review and listings
 
 - [AI Hustle World hands-on review](https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test) — 30 checks across four runs on Free; the review reports detected mismatches and limitations around quote context and input formats.
-- [Our response and external listings](https://verify.aiinfralab.dev/en/updates.html#external-review) — see the improvements and directory links. Listings are not endorsements.
+- [Our response and external listings](https://verify.aiinfralab.dev/en/updates.html?utm_source=github#external-review) — see the improvements and directory links. Listings are not endorsements.
 
 Linked at the reviewer's request after publication. No payment or affiliate agreement. This was a limited test using fictional material; Pro was not tested.
 
@@ -216,7 +218,7 @@ Expected: PASS. Change only the expected quotation to "19 orders." to test FAIL.
 
 **Connected, but getting a tool error?** Confirm the supplied text is public or fictional and include `public_or_synthetic: true` as a JSON boolean in the tool arguments. Do not call with missing, private or confidential source text. Alternatively, [try a safe source in the free browser tool](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source).
 
-For fixed fictional connection and CI tests, add `params._meta["ai-verify/qa"] = true` to the JSON-RPC `tools/call` request, not the tool arguments. Omit it for real work. This is a self-reported QA marker, not user identification or proof of external usage. [Updated test steps / 日英の動作確認手順](https://verify.aiinfralab.dev/connect.html#updates).
+For fixed fictional connection and CI tests, add `params._meta["ai-verify/qa"] = true` to the JSON-RPC `tools/call` request, not the tool arguments. Omit it for real work. This is a self-reported QA marker, not user identification or proof of external usage. [Updated test steps / 日英の動作確認手順](https://verify.aiinfralab.dev/connect.html?utm_source=github#updates).
 
 固定の架空動作確認には上記のQA区分を指定し、実務利用では指定しません。MCP呼出回数は利用人数ではありません。
 
@@ -236,6 +238,6 @@ Use only public or fictional material; never submit personal data, secrets or co
 - [Recurring Japanese reports](docs/JP_RECURRING_PUBLIC_REPORT_QA.md) · [Editorial review](docs/PLOS_EDITORIAL_QA.md) · [Localization](docs/LOCALIZATION_QA.md) · [Public document revisions](docs/GRANT_REVISION_QA.md)
 - [CI quickstart](https://verify.aiinfralab.dev/guides/ci-gate.html) · [Public test fixtures](https://verify.aiinfralab.dev/guides/public-fixtures.html)
 - [Optional independent assessment (limited fictional workflow)](https://verify.aiinfralab.dev/en/#independent-functional-assessment)
-- [Beta feedback](https://github.com/norihisa5/ai-verify/issues/1) · [Updates & roadmap](https://verify.aiinfralab.dev/en/updates.html?utm_source=github) · [Technical release history (English/Japanese)](https://verify.aiinfralab.dev/connect.html#updates)
+- [Beta feedback](https://github.com/norihisa5/ai-verify/issues/1) · [Updates & roadmap](https://verify.aiinfralab.dev/en/updates.html?utm_source=github) · [Technical release history (English/Japanese)](https://verify.aiinfralab.dev/connect.html?utm_source=github#updates)
 
 This repository contains public documentation and examples, not the private verification engine. Maintained by AI INFRA LAB · [Email support](mailto:contact@aiinfralab.dev).
