@@ -6,6 +6,8 @@ These entries describe the status on the dates shown, not necessarily the curren
 
 ## Bilingual historical entries / 日英の過去の更新記録
 
+**2026-12-31 Free MCP result consistency / 接続テスト結果の整合性:** [日本語ガイド](https://verify.aiinfralab.dev/connect-ja.html?utm_source=github#connection-test) · [English guide](https://verify.aiinfralab.dev/connect.html?utm_source=github#connection-test). 架空接続テストの実際のJSON応答を任意で貼り付け、形式・入力指紋・判定の整合性を端末内で確認できます。署名付き実行証明ではなく、接続やIDの真正性を保証するものではありません。 / Optionally paste the actual fictional test JSON response to check format, input fingerprint and verdict consistency locally. This is unsigned and does not authenticate execution or the ID. No new charge or Pro release.
+
 **2026-12-31 Free MCP connection test / 無料MCP接続の確認:** [日本語ガイド](https://verify.aiinfralab.dev/connect-ja.html#connection-test) · [English guide](https://verify.aiinfralab.dev/connect.html#connection-test). 接続URLと架空のテスト依頼文をコピーし、実際の照合IDと判定で接続可否を確認できます。コピーができない場合は手動コピー、接続できない場合は登録不要のWeb版へ。 / Copy the connection URL and a fictional test request; confirm the actual verification ID and verdicts. Manual copy and the no-setup browser route remain available. Copying does not run a check or charge you. This does not release direct Pro access or expand supported clients.
 
 **2026-12-30 From sample to real work / 体験から実務への導線:** [Review set / 繰り返し検証](https://verify.aiinfralab.dev/review-set.html#quick-start). 架空レポートの修正版照合が完了すると、空欄の作業画面と所要時間の記録を別タブで開けます。元の架空例は保持し、自動送信・購入は行いません。 / After completing the corrected fictional report, open a blank review workspace or the timing record in a new tab without replacing the example. No automatic submission or purchase.
