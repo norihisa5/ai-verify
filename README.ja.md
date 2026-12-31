@@ -4,7 +4,7 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 [**手元の公開原文で無料照合（登録不要）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source) · [入力済みサンプルを試す](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#quick-start) · [**いつものAIで使う**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection) · [料金](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ](https://verify.aiinfralab.dev/support.html?utm_source=github) · [English](README.md#english)
 
-架空のサンプルはリンクを開き「サンプルで試す」を1回押すだけ。登録・インストールは不要です。結果の上部から、自分の原文用の空欄フォームを別タブで開けます。
+**次の原稿・月次レポート1件で試す：** [公開原文を使ったAI連携・実務手順](https://verify.aiinfralab.dev/connect-ja.html?utm_source=github#real-work-mcp)。原文→確認項目→照合→修正後の再照合。無料Web版は登録・インストール・AI接続不要。架空サンプルは1回押すだけで試せます。
 
 編集・調査担当の方： [月次・週次レポートの数値・日付・引用を改稿時に再照合する実務例（架空）](docs/JP_RECURRING_PUBLIC_REPORT_QA.md)
 
