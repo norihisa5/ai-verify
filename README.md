@@ -12,6 +12,8 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 **次の原稿・月次レポート1件で試す / Try it on your next draft or monthly report:** [公開原文を使った実務手順（日本語）](https://verify.aiinfralab.dev/connect-ja.html?utm_source=github#real-work-mcp) · [Real-work AI checklist (English)](https://verify.aiinfralab.dev/connect.html?utm_source=github#real-work-mcp). 原文→確認項目→照合→修正後の再照合。 / Source → selected checks → review → recheck the revision. Free Web needs no signup, installation or AI connection. サンプルは1回押すだけ。 / Try a sample in one click.
 
+**照合後の任意アンケート / Optional post-check survey:** 無料照合のあと、満足度・利用用途・再利用意向・改善希望を匿名で回答できます。登録不要、回答しなくても利用できます。原文や照合結果はアンケートに送信されません。 / After a Free web check, share satisfaction, use case, reuse intent and improvement needs. No sign-up, no obligation to respond; no source text or check results are sent with survey answers.
+
 **国内Pro / Japan Pro email sign-in — ¥2,178/月・month（税込 / tax included）:** [メールで登録・購入 (JA)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login) · [Email sign-in and purchase (EN)](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login/en). ChatGPTアカウント不要・日本国内の一般販売（人数制限なし）。Proは現在ブラウザ専用、海外販売は準備中。 / No ChatGPT account needed; generally available to customers in Japan. Pro is currently browser-only; overseas sales are not yet available.
 
 [**接続設定なしでAIと使う（日本語）**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection) · [**Use your AI without connection setup (English)**](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#without-connection)
