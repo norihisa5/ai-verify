@@ -12,6 +12,8 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 依頼文をコピー → ChatGPT・Claudeなどに貼り付け → 未接続なら返されたJSONをVERIFYで読み込んで照合。自動送信なし。
 
+[**無料MCPの接続・動作確認**](https://verify.aiinfralab.dev/connect-ja.html?utm_source=github#connection-test) — 接続URLと架空のテスト依頼文をコピーし、実際の照合IDで確認。対応しないAIでは無料Web版へ。コピーだけでは照合・課金は発生しません。
+
 [練習用JSONで試す](https://verify.aiinfralab.dev/?mode=own&practice=ai&utm_source=github#request-import) — AIアカウント不要。架空の照合依頼を反映し、内容を確認して実際の照合を試せます。
 
 [ChatGPTの実際の利用画面を見る（接続設定なしの使い方）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example)
@@ -20,11 +22,11 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 
 **SEO・月次レポート：** [架空レポートの再照合](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [SEOの実務例](docs/SEO_REPORT_QA.md)
 
-[詳細な更新履歴](docs/RECENT_UPDATES.md) · [公式サイトの最新情報](https://verify.aiinfralab.dev/updates.html)
+[詳細な更新履歴](docs/RECENT_UPDATES.md) · [公式サイトの最新情報](https://verify.aiinfralab.dev/updates.html?utm_source=github)
 
 [公式X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
-**第三者による無料版の実使用レビュー：** [AI Hustle World（英語）](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [指摘への対応・改善内容（日本語）](https://verify.aiinfralab.dev/updates.html#external-review)
+**第三者による無料版の実使用レビュー：** [AI Hustle World（英語）](<https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test>) · [指摘への対応・改善内容（日本語）](https://verify.aiinfralab.dev/updates.html?utm_source=github#external-review)
 
 **用途から選ぶ：** [AI下書きの引用・数値・日付候補（β）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes) · [PDF・CSVの原文](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source-file-panel) · [繰り返しレポート](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [複数資料](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AIの照合JSON](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)
 
@@ -33,7 +35,7 @@ AIが作成した記事・レポートの引用・数値・日付を、手元の
 ## 第三者レビュー・掲載実績
 
 - [AI Hustle World の実使用レビュー（英語）](https://aihustleworld.com/2026/07/a-practical-framework-for-checking-whether-ai-information-is-accurate.html#ai-verify-hands-on-test) — 無料版を4回・30項目で試用。誤った金額・日付・架空の引用の検出に加え、引用の文脈と入力形式の課題も報告。
-- [レビューへの対応・外部掲載一覧](https://verify.aiinfralab.dev/updates.html#external-review) — 改善内容と外部掲載先を確認できます。
+- [レビューへの対応・外部掲載一覧](https://verify.aiinfralab.dev/updates.html?utm_source=github#external-review) — 改善内容と外部掲載先を確認できます。
 
 レビュー公開後のリンク依頼に応じて掲載。報酬・アフィリエイト契約なし。架空資料を使った限定的な試用で、Proは未検証です。
 
@@ -93,7 +95,7 @@ Expert、Team、有料APIは未提供。料金・時期は未定です。
 
 **接続できても照合エラーになる場合：** 公開または架空の原文であることを確認し、`public_or_synthetic: true`（JSONの真偽値）をツール引数に含めてください。原文が未取得・機密の場合は呼び出さず、[無料Web版で安全な資料を試す](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)を選べます。
 
-固定の架空動作確認はJSON-RPC `tools/call` の `params._meta["ai-verify/qa"] = true` で自己申告のQAとして区分します（ツール引数には入れません）。実務利用では指定しません。呼出回数は利用人数ではありません。 [動作確認の更新情報](https://verify.aiinfralab.dev/connect.html#updates)。
+固定の架空動作確認はJSON-RPC `tools/call` の `params._meta["ai-verify/qa"] = true` で自己申告のQAとして区分します（ツール引数には入れません）。実務利用では指定しません。呼出回数は利用人数ではありません。 [動作確認の更新情報](https://verify.aiinfralab.dev/connect.html?utm_source=github#updates)。
 
 ```text
 https://ai-verify-web-beta.pointypivot1024.chatgpt.site/api/mcp
