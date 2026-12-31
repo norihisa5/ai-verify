@@ -79,6 +79,14 @@ A draft can match last month's source perfectly yet still cover the wrong month.
 
 Period reminders now stay visible after running the same unchanged checks and appear beside the selected results (without changing any PASS/FAIL status). Editing a date, condition, source, draft or confirmation clears the reminder; review it again. / 同じ入力で照合を実行しても対象期間の確認結果を保持し、照合結果の近くにも表示します。日付・条件・原文・下書き・確認欄を変更すると古い警告を消去し、再確認が必要になります。
 
+## Pro: compare the previous check results (31 December 2026)
+
+In the [email sign-in Pro workspace](https://ai-verify-pro-isolated.pointypivot1024.chatgpt.site/pro/email-login), users with active Pro access can import a request, run the selected checks, and copy a separate comparison JSON to keep locally. On the next run, import the request, execute the checks and paste the earlier comparison JSON. The comparison matches exact conditions (type, expected value and applicable anchors), not row order. It distinguishes PASS → FAIL, FAIL → PASS, unchanged, new, removed and results requiring review. Duplicate or unconfirmed conditions cannot be treated as proven improvements. A changed expected value or anchor is a changed condition, not an identical-condition verdict transition. Independently verify the reporting period.
+
+This is a manual, browser-based comparison; it doesn't consume additional checks, include full source text, automatically save to the server, verify the provenance of an imported prior result, monitor sources or send alerts. It is not CSV import or direct Pro execution in ChatGPT/Claude. The normal check quota still applies to actual verification. Use public or fictional material only.
+
+日本語：有効なPro権限のあるメールログイン利用者向けに、照合依頼JSONから実行した今回の判定と、手元に保管した前回の比較用JSONを比較する画面を追加しました。同一条件に限り悪化・改善・変化なし・要確認を区別し、条件の追加・削除も表示します。対象値やアンカーが異なる場合は別の条件です。比較だけでは利用枠を追加消費しません。期間は原文で別途確認し、前回JSON自体の真正性は保証しません。原文全文・サーバーへの自動保存・定期監視・通知・CSV直接取込・AI内のPro直接実行は含みません。
+
 ## Evaluate recurring use before choosing a paid plan
 
 Try three actual reporting cycles (or three distinct revisions of a public or fictional report). Include the time required to select and review checks, not just the time the engine takes.
