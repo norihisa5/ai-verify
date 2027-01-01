@@ -35,7 +35,7 @@ AI-assisted draft (intentionally incorrect):
 | Release date | 2026-12-01 | PASS | PASS |
 | Estimated review | 2026-12-03 | UNKNOWN — source 12/03 | UNKNOWN until the source is clarified |
 
-For the [public MCP beta](https://verify.aiinfralab.dev/connect.html), provide the original source as `text`, `public_or_synthetic: true`, and these manually selected checks:
+For the [public MCP beta](https://verify.aiinfralab.dev/connect.html?utm_source=github), provide the original source as `text`, `public_or_synthetic: true`, and these manually selected checks:
 
 ```json
 [
@@ -187,4 +187,4 @@ Paste this JSON in the source-pack import field, review the two sources and four
 
 Correct the draft and then the corresponding two expected values to the intended exact quote and 180 respectively. Recheck against the unchanged passages. Local provider test, 23 Dec 2026 JST, engine 0.4.7-beta: first 2 PASS / 2 FAIL; revised 4 PASS / 0 FAIL. This does not certify factual accuracy, independence, source authenticity, or publication readiness. It also cannot tell whether the editor chose the right source in the first place.
 
-For the next two editions, compare how often you need to locate the correct passage or restore the same source-specific checks. [Tell us which recurring step is worth simplifying](https://verify.aiinfralab.dev/usage-feedback.html?lang=en#workflow-note). No confidential, unpublished or personal material in this beta; no purchase or commitment.
+For the next two editions, compare how often you need to locate the correct passage or restore the same source-specific checks. [Tell us which recurring step is worth simplifying](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github#workflow-note). No confidential, unpublished or personal material in this beta; no purchase or commitment.
