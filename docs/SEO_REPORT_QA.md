@@ -6,7 +6,7 @@
 
 When an AI-assisted monthly SEO report mixes up two months, a number can exist in the original source but still be wrong in context. This is a **fictional** practice example, not customer data.
 
-Use the [free browser-local recurring review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github) to select the checks manually, save conditions locally, and recheck the next revision. Or use the [public MCP beta](https://verify.aiinfralab.dev/connect.html) for the selected source-text checks below.
+Use the [free browser-local recurring review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github) to select the checks manually, save conditions locally, and recheck the next revision. Or use the [public MCP beta](https://verify.aiinfralab.dev/connect.html?utm_source=github) for the selected source-text checks below.
 
 ## Source (fictional)
 
@@ -73,7 +73,7 @@ When the same source, confirmed conditions, check mode and manually paired items
 
 ## Reporting period: an independent reminder (30 December 2026)
 
-A draft can match last month's source perfectly yet still cover the wrong month. On the [free review set](https://verify.aiinfralab.dev/review-set.html#report-period), select one configured date item that represents the reporting period (not the publication date), enter the intended inclusive start and end dates in ISO YYYY-MM-DD format, and run the optional date check. The reminder concerns your manually selected date only; it neither changes the source/draft verdict nor extracts or saves a date or period.
+A draft can match last month's source perfectly yet still cover the wrong month. On the [free review set](https://verify.aiinfralab.dev/review-set.html?utm_source=github#report-period), select one configured date item that represents the reporting period (not the publication date), enter the intended inclusive start and end dates in ISO YYYY-MM-DD format, and run the optional date check. The reminder concerns your manually selected date only; it neither changes the source/draft verdict nor extracts or saves a date or period.
 
 日本語：古い原文と下書きが一致しても対象月を間違える可能性があります。今回の対象期間（開始日・終了日、両端を含む）と手動指定した対象期間の日付項目を別にチェックできます。公開日など別の意味の日付は選ばないでください。原文照合の判定・保存・自動抽出には変更ありません。
 
