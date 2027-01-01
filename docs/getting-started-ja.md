@@ -67,7 +67,7 @@ PASSは、指定した引用または対象の値が、渡された原文と対�
 
 例えば、否定文の中にある語句でも、指定した文字列が実在すれば引用はPASSになる場合があります。原文の意味・対象企業・対象期間・出典は別途確認が必要です。UNKNOWNは確認済みとして扱えません。
 
-URLからの自動取得は行いません。公開資料を自分で開いて本文を用意します。無料Web版では文字情報のある公開PDFの1ページ、TXT・MD・CSV・TSVを端末内に読み込む機能（β）もあります。スキャン画像のOCRや原文の真正性判断は行いません。[ファイル読み込み](https://verify.aiinfralab.dev/#source-file-panel)を確認してください。原文は1回60,000文字、確認項目は12個までです。
+URLからの自動取得は行いません。公開資料を自分で開いて本文を用意します。無料Web版では文字情報のある公開PDFの1ページ、TXT・MD・CSV・TSVを端末内に読み込む機能（β）もあります。スキャン画像のOCRや原文の真正性判断は行いません。[ファイル読み込み](https://verify.aiinfralab.dev/?utm_source=github#source-file-panel)を確認してください。原文は1回60,000文字、確認項目は12個までです。
 
 ## いつもの作業で、公開原文1件を試す
 
@@ -77,7 +77,7 @@ URLからの自動取得は行いません。公開資料を自分で開いて�
 - 入力準備と再確認を含めた時間が、従来の確認時間と比べてどう変わったか。
 - 確認できなかった項目や、別の日にも使いたい作業があるか。
 
-任意の[使い方・不便な点を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)、[問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github)、または[GitHub公開フォーム](https://github.com/norihisa5/ai-verify/issues/new/choose)をご利用ください。GitHubへ記入した内容は公開されます。個人情報・機密資料・認証情報は書かないでください。
+任意の[使い方・不便な点を伝える](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)、[問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github)、または[GitHub公開フォーム](https://github.com/norihisa5/ai-verify/issues/new/choose)をご利用ください。GitHubへ記入した内容は公開されます。個人情報・機密資料・認証情報は書かないでください。
 
 ## 料金と契約について
 
