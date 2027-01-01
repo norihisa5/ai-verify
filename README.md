@@ -10,6 +10,19 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 [無料サンプル（日本語）](https://verify.aiinfralab.dev/?example=outcomes&utm_source=github#quick-start) · [Try a sample (English)](https://verify.aiinfralab.dev/en/?example=outcomes&utm_source=github#quick-start)
 
+**まず実務に近い例で試す / Try a real workflow**
+
+- **記事・リサーチ / Articles & research:** [誤った引用・数値・日付を発見して修正（日本語）](https://verify.aiinfralab.dev/guides/editorial-demo-ja.html?utm_source=github) · [Find and correct mismatches (EN)](https://verify.aiinfralab.dev/guides/editorial-demo-en.html?utm_source=github)
+- **SEO・月次レポート / Recurring reporting:** [初稿と修正版を再照合 / Compare a fictional report and its revision](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [SEOの実務例 / SEO reporting example](docs/SEO_REPORT_QA.md)
+
+登録・AI接続不要。架空例を実際に照合してから、次の自分の公開原文1件で試せます。 / No signup or AI connection needed. Run a check on the fictional example, then try one item from your own public source.
+
+<a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="docs/images/verify-mismatch-en.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
+
+架空例：下書き210人、原文120人なら不一致。 / Fictional example: 210 visitors in the draft vs. 120 in the source is a mismatch.
+
+### 実務・AI連携の入口 / Work and AI integration
+
 **次の原稿・月次レポート1件で試す / Try it on your next draft or monthly report:** [公開原文を使った実務手順（日本語）](https://verify.aiinfralab.dev/connect-ja.html?utm_source=github#real-work-mcp) · [Real-work AI checklist (English)](https://verify.aiinfralab.dev/connect.html?utm_source=github#real-work-mcp). 原文→確認項目→照合→修正後の再照合。 / Source → selected checks → review → recheck the revision. Free Web needs no signup, installation or AI connection. サンプルは1回押すだけ。 / Try a sample in one click.
 
 **照合後の任意アンケート / Optional post-check survey:** 無料照合のあと、満足度・利用用途・再利用意向・改善希望を匿名で回答できます。登録不要、回答しなくても利用できます。原文や照合結果はアンケートに送信されません。 / After a Free web check, share satisfaction, use case, reuse intent and improvement needs. No sign-up, no obligation to respond; no source text or check results are sent with survey answers.
@@ -25,12 +38,6 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 [練習用JSONで試す（日本語）](https://verify.aiinfralab.dev/?mode=own&practice=ai&utm_source=github#request-import) · [Try a fictional JSON request (English)](https://verify.aiinfralab.dev/en/?mode=own&practice=ai&utm_source=github#request-import) — AIアカウント不要。内容を反映・確認してから照合 / No AI account needed; load, review and run the check.
 
 [ChatGPTの実際の利用画面（日本語）](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#chatgpt-example) · [Actual ChatGPT workflow (English)](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example) — 接続設定なしの使い方 / No connection setup required for this example.
-
-<a href="https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#chatgpt-example"><img src="docs/images/verify-mismatch-en.jpg" width="540" alt="Actual verification screen: AI draft 210 visitors, source 120 visitors, FAIL"></a>
-
-**記事編集者向け / For editors:** [2操作の原文照合デモ（日本語）](https://verify.aiinfralab.dev/guides/editorial-demo-ja.html?utm_source=github) · [Two-step source-check demo (English)](https://verify.aiinfralab.dev/guides/editorial-demo-en.html?utm_source=github) — 架空の下書きの引用・数値・日付のずれを実照合し、修正版を再照合。登録・AI接続不要 / Run a real check on a fixed fictional draft, then recheck the corrected version. No sign-up or AI connection required.
-
-**SEO・月次レポートを確認する方へ / For recurring SEO and reporting work:** [架空レポートの再照合 / Try recurring checks](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [SEOの実務例 / SEO reporting example](docs/SEO_REPORT_QA.md)
 
 [更新履歴 / Detailed change history](docs/RECENT_UPDATES.md) · [日本語の最新情報](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [Latest updates in English](https://verify.aiinfralab.dev/en/updates.html?utm_source=github)
 
