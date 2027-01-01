@@ -17,7 +17,7 @@ When a public product announcement or report is translated, a human reviewer may
 Delivery count: 120 items. Release date: 2026-12-05. Budget: 18000 JPY.
 ```
 
-3. Manually select the translated draft's three values. Use the **source-side** anchors; retain the entire numeric expression including units. The following JSON can also be used with the public MCP `verify_source_text` beta (see [connection guide](https://verify.aiinfralab.dev/connect.html#tool-choice)):
+3. Manually select the translated draft's three values. Use the **source-side** anchors; retain the entire numeric expression including units. The following JSON can also be used with the public MCP `verify_source_text` beta (see [connection guide](https://verify.aiinfralab.dev/connect.html?utm_source=github#tool-choice)):
 
 ```json
 {"public_or_synthetic":true,"text":"Delivery count: 120 items. Release date: 2026-12-05. Budget: 18000 JPY.","checks":[{"type":"number","expected":"108 items","before":"Delivery count: ","after":". Release date:"},{"type":"date","expected":"2026-05-12","before":"Release date: ","after":". Budget:"},{"type":"number","expected":"1800 JPY","before":"Budget: ","after":"."}]}
@@ -41,4 +41,4 @@ This is a synthetic workflow, not a customer result or a translation-quality ass
 
 翻訳後の公開資料に含まれる件数・日付・金額を、人が選んで原文と照合する無料の架空例です。上記の元資料を貼り、翻訳側の指定値を原文側のアンカーで照合します。誤った3値はFAIL、修正すると3件PASS。元資料の件数が140に改訂されれば前回条件はFAIL、日付が曖昧ならUNKNOWNです。数値には単位を含め、曖昧な日付は原文の担当者に確認してください。
 
-[無料で再検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github)・[継続利用の改善意向（任意）](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja#workflow-note)。翻訳・自動抽出・意味判断・為替換算・文書全体の品質保証は行いません。公開・架空資料のみ。国内Proは月額2,178円（税込）、UTC暦月2,000照合枠、照合結果履歴・原文再入力による手動再照合に対応（メールログインで購入可・ChatGPTアカウント不要・ブラウザ専用）。無料ブラウザ・公開MCPは無料のままです。[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)。照合条件保存・自動監視・通知はProの提供範囲外です。
+[無料で再検証](https://verify.aiinfralab.dev/review-set.html?utm_source=github)・[継続利用の改善意向（任意）](https://verify.aiinfralab.dev/usage-feedback.html?lang=ja&utm_source=github#workflow-note)。翻訳・自動抽出・意味判断・為替換算・文書全体の品質保証は行いません。公開・架空資料のみ。国内Proは月額2,178円（税込）、UTC暦月2,000照合枠、照合結果履歴・原文再入力による手動再照合に対応（メールログインで購入可・ChatGPTアカウント不要・ブラウザ専用）。無料ブラウザ・公開MCPは無料のままです。[国内Proの料金・購入条件](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans)。照合条件保存・自動監視・通知はProの提供範囲外です。
