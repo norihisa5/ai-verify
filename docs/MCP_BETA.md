@@ -49,6 +49,8 @@ Opening the MCP URL in a browser sends a GET request. This beta returns HTTP 405
 
 日本語：MCP URLをブラウザで開くGETは405が正常な場合があります。このβは単独SSEストリームを提供せず、Streamable HTTPのPOSTで接続・ツール一覧を確認します。ヘルス確認だけでは実機接続を証明できません。OAuthや旧プラグインの探索用URLは対応しない場合があり、秘密情報を入力しないでください。
 
+**Before any remote example or real check / リモート照合前の必須確認:** Confirm that every submitted passage is eligible public or fictional material, with no personal, confidential or credential data, and obtain the user's explicit permission to send the actual text. Set the JSON boolean `public_or_synthetic` to `true` only after both confirmations and only when the discovered schema supports it. Otherwise do not call the remote tool. / 公開・架空資料で個人情報・機密・認証情報を含まないことと、実際の入力を送信する本人の明示許可を確認してください。両方と対応ツール定義が揃った場合だけ `public_or_synthetic: true` を指定し、未確認・未対応ならリモート呼出をしません。
+
 ## One fictional check
 
 ### Check three fields and recheck the mismatch / 3項目の照合と修正再照合
@@ -105,13 +107,16 @@ If the intended selected value is instead `84 tickets`, keep the source and anch
 
 | What happened | Next action |
 |---|---|
-| Tool error: public/fictional attestation missing | Do not retry until every supplied passage is confirmed safe to share; then include JSON boolean `true`. Otherwise use no remote call. |
+| Tool error: public/fictional attestation missing | Before any remote call, confirm that every passage is public or fictional and safe to share, and obtain the user's explicit permission to send it. Only then, if the discovered tool schema supports `public_or_synthetic`, use JSON boolean `true`. Without both conditions, or if the field is missing, false or uncertain, do not call or retry. Never send confidential, personal or secret data. |
+| The connected client does not expose `public_or_synthetic` | Do not call the tool or manufacture permission. Refresh tool discovery using the client's supported procedure and check the schema again; if still unsupported, use a supported local workflow instead. |
 | Tool error: required input missing (for example the after anchor) | Supply both unique numeric/date anchors and a complete expected value. Do not send a private source to obtain a retry. |
 | `no_checks` / UNKNOWN from quote extraction | Inspect the draft for explicit quote delimiters. Use selected-field verification for an unquoted number or date; do not add fake quotation marks or interpret UNKNOWN as PASS. |
 
 All five cases above (two tool errors, UNKNOWN, PASS and FAIL) were reproduced using the local released-engine 0.4.7-beta Worker; they are not external-user evidence or a live-client test. A tool error may be returned inside HTTP 200; inspect the tool result, not HTTP status alone. [Try a free monthly browser example](https://verify.aiinfralab.dev/en/?example=monthly&utm_source=github#try), then give [optional usage feedback](https://verify.aiinfralab.dev/usage-feedback.html?lang=en&utm_source=github). No purchase or personal information is required.
 
 日本語：引用符なしの数値を引用抽出で確認すると未照合になることがあります。明示した数値・単位・前後アンカーを使い、指定項目照合へ切り替えてください。許可未確認・必須引数不足のエラーをPASSにしないでください。
+
+日本語：リモート呼出前に全入力が公開・架空資料で共有可能であることと、実際の送信について利用者本人の明示許可を確認し、両方が揃った場合だけ対応するツール定義に `public_or_synthetic: true`（JSONの真偽値）を指定します。機密・個人情報・秘密は送信しません。許可がない、不明、false、またはツール定義に項目がない場合は呼出・再試行しません。項目がない接続済みクライアントは、そのクライアントの正式手順でツール検出を更新して再確認し、未対応なら対応するローカル手順を利用してください。
 
 ## First numeric check: do not split the unit / 数値と単位は一緒に指定
 
