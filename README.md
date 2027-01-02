@@ -41,14 +41,16 @@ AIが作った引用・数値・日付を公開原文と照合。 / Check AI-gen
 
 [更新履歴 / Detailed change history](docs/RECENT_UPDATES.md) · [日本語の最新情報](https://verify.aiinfralab.dev/updates.html?utm_source=github) · [Latest updates in English](https://verify.aiinfralab.dev/en/updates.html?utm_source=github)
 
-**利用できる場所 / Where you can use VERIFY (2026-12-30)**
+**利用できる場所 / Where you can use VERIFY (2027-01-02)**
+
+[**Free・Proの機能比較（日本語）**](https://verify.aiinfralab.dev/pricing.html?utm_source=github#availability) · [**Compare Free and Pro (English)**](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#availability) — スマホ・PC・AI内の提供条件、履歴、再照合、海外販売の可否を確認。 / Check mobile, desktop, in-AI availability, history, rechecks and international availability.
 
 | | ブラウザ / Web | ChatGPT・Claude等の対応AI / Compatible AI clients |
 |---|---|---|
 | Free | 登録不要・複数項目 / No signup, multiple checks | 無料MCP β（接続対応環境のみ） / Free MCP beta (supported clients only) |
-| Pro | 国内向け・メール購入一般公開 / Japan; general email purchase | **未対応 / Not available** |
+| Pro | 国内向け・メール購入一般公開 / Japan; general email purchase | **一般提供前 / Not generally available** |
 
-Pro契約をしてもChatGPTやClaude内のMCPにPro利用権限は付与されません。AIで利用するだけならFree連携から試せます。 / A Pro subscription does not unlock Pro tools in ChatGPT or Claude. Try the Free AI integration if you want to work inside your AI chat.
+Pro契約だけでChatGPTやClaude内のMCPにPro利用権限が自動付与されるわけではありません。一般利用はまだ準備中です。AIではFree連携から試せます。 / A Pro subscription does not automatically unlock Pro tools in ChatGPT or Claude. General access is in preparation. Try the Free AI integration if you want to work inside your AI chat.
 
 [公式X / Official X (@AIInfraLab_)](https://x.com/AIInfraLab_)
 
@@ -60,7 +62,7 @@ AIが作った記事・資料・レポートの引用・数値・日付を、公
 
 - [**無料で始める（登録不要）**](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source)
 - [**いつものAIで使う（スマホの手順）**](https://verify.aiinfralab.dev/use-ai.html?utm_source=github#without-connection)
-- [料金・プラン比較](https://verify.aiinfralab.dev/pricing.html?utm_source=github#plans) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github)
+- [料金・プラン比較](https://verify.aiinfralab.dev/pricing.html?utm_source=github#availability) · [ヘルプ・お問い合わせ](https://verify.aiinfralab.dev/support.html?utm_source=github)
 
 
 **用途から選ぶ：** [AI下書きの引用・数値・日付候補（β）](https://verify.aiinfralab.dev/?mode=own&utm_source=github#draft-quotes) · [PDF・CSVの原文](https://verify.aiinfralab.dev/?mode=own&utm_source=github#source-file-panel) · [繰り返しレポート](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [複数資料](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AIの照合JSON](https://verify.aiinfralab.dev/?mode=own&utm_source=github#request-import)
@@ -138,7 +140,7 @@ Expert・Team・有料APIは未提供、料金・提供時期は未定です。
 
 Check AI-generated quotes, numbers and dates against the original text — before you publish or deliver your work.
 
-[**Start Free**](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source) · [**Use with your AI**](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#without-connection) · [Pricing](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#plans) · [Help](https://verify.aiinfralab.dev/en/support.html?utm_source=github) · [日本語](#日本語)
+[**Start Free**](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source) · [**Use with your AI**](https://verify.aiinfralab.dev/en/use-ai.html?utm_source=github#without-connection) · [Pricing](https://verify.aiinfralab.dev/en/pricing.html?utm_source=github#availability) · [Help](https://verify.aiinfralab.dev/en/support.html?utm_source=github) · [日本語](#日本語)
 
 
 **Choose a workflow:** [Find quotes, numbers and dates in drafts (beta)](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#draft-quotes) · [PDF/CSV source](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#source-file-panel) · [Recurring reports](https://verify.aiinfralab.dev/review-set.html?utm_source=github#quick-start) · [Multiple sources](https://verify.aiinfralab.dev/source-pack.html?utm_source=github) · [AI-prepared JSON](https://verify.aiinfralab.dev/en/?mode=own&utm_source=github#request-import)
